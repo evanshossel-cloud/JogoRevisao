@@ -6,20 +6,36 @@ Sniper de Lacunas — Câmara dos Deputados (RICD + Reconhecimento de Fala, Tran
 """
 from __future__ import annotations
 
+import contextvars
 import datetime as dt
 import json
 import math
+import os
 import random
 import sqlite3
+import time
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Set
 
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
 MATERIAIS_DIR = BASE_DIR / "Materiais"
-USERS_DIR = BASE_DIR / "usuarios"
+
+IS_VERCEL = bool(os.environ.get("VERCEL"))
+HAS_BLOB_CLOUD = bool(os.environ.get("BLOB_READ_WRITE_TOKEN"))
+
+USERS_DIR = Path("/tmp/sniper_usuarios") if IS_VERCEL else (BASE_DIR / "usuarios")
 ACTIVE_USER_FILE = USERS_DIR / "usuario_ativo.json"
 LEGACY_DB_PATH = BASE_DIR / "progresso_sniper.db"
+
+BRT_TZ = dt.timezone(dt.timedelta(hours=-3))
+
+REQ_USER_VAR: contextvars.ContextVar[Optional[str]] = contextvars.ContextVar("req_user", default=None)
+REQ_HAS_CHOICE_VAR: contextvars.ContextVar[Optional[bool]] = contextvars.ContextVar("req_has_choice", default=None)
+
+_INITIALIZED_USERS: Set[str] = set()
+_LOADED_BLOB_KEY: Dict[str, str] = {}
+_LAST_SYNC_CHECK_TS: Dict[str, float] = {}
 
 USERS_CATALOG: Dict[str, Dict[str, str]] = {
     "evans": {
@@ -97,8 +113,16 @@ ACHIEVEMENTS_CATALOG = [
 ]
 
 
+def now_brt() -> dt.datetime:
+    return dt.datetime.now(BRT_TZ).replace(tzinfo=None)
+
+
+def today_brt() -> dt.date:
+    return now_brt().date()
+
+
 def today_str() -> str:
-    return dt.date.today().isoformat()
+    return today_brt().isoformat()
 
 
 def parse_date(d_str: str) -> dt.date:
@@ -124,11 +148,28 @@ def parse_steps_list(raw_steps: Any) -> List[int]:
     return cleaned if len(cleaned) >= 2 else [1, 3, 7, 14, 21]
 
 
+def set_request_user_context(user_id: Optional[str], has_explicit_choice: bool) -> None:
+    if user_id and user_id in USERS_CATALOG:
+        REQ_USER_VAR.set(user_id)
+        REQ_HAS_CHOICE_VAR.set(has_explicit_choice)
+    else:
+        REQ_USER_VAR.set(None)
+        REQ_HAS_CHOICE_VAR.set(False if IS_VERCEL else None)
+
+
 def has_chosen_user_on_machine() -> bool:
+    ctx_choice = REQ_HAS_CHOICE_VAR.get()
+    if ctx_choice is not None:
+        return ctx_choice
+    if IS_VERCEL:
+        return False
     return ACTIVE_USER_FILE.exists()
 
 
 def get_active_user_id() -> str:
+    ctx_uid = REQ_USER_VAR.get()
+    if ctx_uid and ctx_uid in USERS_CATALOG:
+        return ctx_uid
     if ACTIVE_USER_FILE.exists():
         try:
             data = json.loads(ACTIVE_USER_FILE.read_text(encoding="utf-8"))
@@ -146,8 +187,8 @@ def get_user_db_path(user_id: Optional[str] = None) -> Path:
     return USERS_DIR / f"{uid}.db"
 
 
-def get_conn(user_id: Optional[str] = None) -> sqlite3.Connection:
-    db_file = get_user_db_path(user_id)
+def _raw_conn(uid: str) -> sqlite3.Connection:
+    db_file = get_user_db_path(uid)
     conn = sqlite3.connect(str(db_file))
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA journal_mode=WAL;")
@@ -155,8 +196,198 @@ def get_conn(user_id: Optional[str] = None) -> sqlite3.Connection:
     return conn
 
 
+def export_user_state_dict(uid: str) -> Dict[str, Any]:
+    with _raw_conn(uid) as conn:
+        prof = conn.execute("SELECT * FROM profile WHERE id = 1").fetchone()
+        prog_rows = conn.execute(
+            """
+            SELECT * FROM card_progress
+            WHERE total_reviews > 0 OR lapses > 0 OR is_blind_spot = 1 OR box > 0
+            """
+        ).fetchall()
+        ach_rows = conn.execute("SELECT * FROM unlocked_achievements").fetchall()
+        log_rows = conn.execute(
+            "SELECT * FROM review_logs ORDER BY id DESC LIMIT 3000"
+        ).fetchall()
+    return {
+        "version": 1,
+        "user_id": uid,
+        "updated_at": now_brt().isoformat(timespec="seconds"),
+        "profile": dict(prof) if prof else {},
+        "card_progress": [dict(r) for r in prog_rows],
+        "unlocked_achievements": [dict(r) for r in ach_rows],
+        "review_logs": [dict(r) for r in reversed(log_rows)],
+    }
+
+
+def apply_user_state_dict(uid: str, state: Dict[str, Any]) -> None:
+    if not isinstance(state, dict):
+        return
+    with _raw_conn(uid) as conn:
+        p = state.get("profile") or {}
+        if isinstance(p, dict) and p:
+            cols = [
+                "xp", "streak_days", "best_streak", "last_active_date",
+                "recess_shields", "best_combo", "total_headshots", "best_sprint_score",
+                "exam_date", "daily_goal_per_subject", "alert_times_json", "alerts_enabled",
+                "srs_preset", "srs_steps_json", "new_cards_per_day", "interleave_topics",
+                "requeue_errors", "compress_to_exam", "ui_palette", "ui_theme",
+                "ui_effects", "sound_fx",
+            ]
+            present = [c for c in cols if c in p]
+            if present:
+                set_sql = ", ".join(f"{c} = ?" for c in present)
+                conn.execute(
+                    f"UPDATE profile SET {set_sql} WHERE id = 1",
+                    tuple(p[c] for c in present),
+                )
+
+        conn.execute(
+            """
+            UPDATE card_progress
+            SET box = 0, ease = 2.1, interval_days = 0, reps = 0, lapses = 0,
+                total_reviews = 0, total_correct = 0, fastest_ms = NULL,
+                is_blind_spot = 0, blind_spot_rescued = 0, due_date = NULL, last_reviewed_at = NULL
+            """
+        )
+        for cp in state.get("card_progress") or []:
+            cid = cp.get("card_id")
+            if not cid:
+                continue
+            conn.execute(
+                """
+                UPDATE card_progress
+                SET box = ?, ease = ?, interval_days = ?, reps = ?, lapses = ?,
+                    total_reviews = ?, total_correct = ?, fastest_ms = ?,
+                    is_blind_spot = ?, blind_spot_rescued = ?, due_date = ?, last_reviewed_at = ?
+                WHERE card_id = ?
+                """,
+                (
+                    cp.get("box", 0),
+                    cp.get("ease", 2.1),
+                    cp.get("interval_days", 0),
+                    cp.get("reps", 0),
+                    cp.get("lapses", 0),
+                    cp.get("total_reviews", 0),
+                    cp.get("total_correct", 0),
+                    cp.get("fastest_ms"),
+                    cp.get("is_blind_spot", 0),
+                    cp.get("blind_spot_rescued", 0),
+                    cp.get("due_date"),
+                    cp.get("last_reviewed_at"),
+                    cid,
+                ),
+            )
+
+        conn.execute("DELETE FROM unlocked_achievements")
+        for ach in state.get("unlocked_achievements") or []:
+            if ach.get("achievement_id"):
+                conn.execute(
+                    "INSERT OR IGNORE INTO unlocked_achievements (achievement_id, unlocked_at) VALUES (?, ?)",
+                    (ach["achievement_id"], ach.get("unlocked_at", now_brt().isoformat(timespec="seconds"))),
+                )
+
+        conn.execute("DELETE FROM review_logs")
+        for lg in state.get("review_logs") or []:
+            if lg.get("card_id"):
+                conn.execute(
+                    """
+                    INSERT INTO review_logs (
+                        card_id, subject, mode, correct, hesitated, response_ms,
+                        xp_earned, reviewed_date, reviewed_at
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    """,
+                    (
+                        lg["card_id"],
+                        lg.get("subject", "ricd"),
+                        lg.get("mode", "daily"),
+                        lg.get("correct", 0),
+                        lg.get("hesitated", 0),
+                        lg.get("response_ms", 0),
+                        lg.get("xp_earned", 0),
+                        lg.get("reviewed_date", today_str()),
+                        lg.get("reviewed_at", now_brt().isoformat(timespec="seconds")),
+                    ),
+                )
+
+
+def _pull_user_state_from_blob(uid: str) -> None:
+    if not HAS_BLOB_CLOUD:
+        return
+    now_mono = time.monotonic()
+    if (now_mono - _LAST_SYNC_CHECK_TS.get(uid, 0.0)) < 2.5 and uid in _LOADED_BLOB_KEY:
+        return
+    try:
+        from vercel.blob import sync as vercel_blob
+
+        prefix = f"sniper-state/{uid}/"
+        items = list(vercel_blob.query_blobs(prefix=prefix))
+        _LAST_SYNC_CHECK_TS[uid] = now_mono
+        if not items:
+            _LOADED_BLOB_KEY[uid] = "__empty__"
+            return
+        latest = max(items, key=lambda x: x.pathname)
+        if _LOADED_BLOB_KEY.get(uid) == latest.pathname:
+            return
+        res = vercel_blob.get_blob(latest.url, access="private")
+        data = json.loads(res.body.decode("utf-8"))
+        apply_user_state_dict(uid, data)
+        _LOADED_BLOB_KEY[uid] = latest.pathname
+    except Exception as exc:
+        print(f"[WARN] Falha ao sincronizar estado da nuvem ({uid}): {exc}")
+
+
+def sync_user_to_cloud(user_id: Optional[str] = None) -> None:
+    if not HAS_BLOB_CLOUD:
+        return
+    uid = user_id if (user_id and user_id in USERS_CATALOG) else get_active_user_id()
+    try:
+        from vercel.blob import sync as vercel_blob
+
+        state = export_user_state_dict(uid)
+        payload = json.dumps(state, ensure_ascii=False).encode("utf-8")
+        ts_ms = int(time.time() * 1000)
+        key = f"sniper-state/{uid}/v_{ts_ms:015d}_{random.randint(100, 999)}.json"
+        vercel_blob.put_blob(
+            key,
+            payload,
+            access="private",
+            content_type="application/json",
+            add_random_suffix=False,
+        )
+        _LOADED_BLOB_KEY[uid] = key
+        _LAST_SYNC_CHECK_TS[uid] = time.monotonic()
+
+        # Mantém apenas os 2 snapshots mais recentes por usuário (backup rotativo enxuto)
+        items = sorted(vercel_blob.query_blobs(prefix=f"sniper-state/{uid}/"), key=lambda x: x.pathname)
+        if len(items) > 2:
+            old_urls = [it.url for it in items[:-2]]
+            vercel_blob.delete_blob(old_urls)
+    except Exception as exc:
+        print(f"[WARN] Falha ao salvar estado na nuvem ({uid}): {exc}")
+
+
+def ensure_user_ready(uid: str) -> None:
+    if uid not in _INITIALIZED_USERS:
+        _INITIALIZED_USERS.add(uid)
+        if not IS_VERCEL:
+            _migrate_legacy_db_to_evans()
+        _init_single_user_db(uid)
+        _load_cards_into_raw_uid(uid)
+    if HAS_BLOB_CLOUD:
+        _pull_user_state_from_blob(uid)
+
+
+def get_conn(user_id: Optional[str] = None) -> sqlite3.Connection:
+    uid = user_id if (user_id and user_id in USERS_CATALOG) else get_active_user_id()
+    ensure_user_ready(uid)
+    return _raw_conn(uid)
+
+
 def _migrate_legacy_db_to_evans() -> None:
     """Migra o banco original progresso_sniper.db para usuarios/evans.db sem perder dados."""
+    if IS_VERCEL:
+        return
     USERS_DIR.mkdir(parents=True, exist_ok=True)
     evans_db = USERS_DIR / "evans.db"
     if not evans_db.exists() and LEGACY_DB_PATH.exists():
@@ -175,7 +406,7 @@ def _migrate_legacy_db_to_evans() -> None:
 
 
 def _init_single_user_db(uid: str) -> None:
-    with get_conn(uid) as conn:
+    with _raw_conn(uid) as conn:
         conn.executescript(
             """
             CREATE TABLE IF NOT EXISTS cards (
@@ -289,7 +520,8 @@ def _init_single_user_db(uid: str) -> None:
 
 
 def init_db(user_id: Optional[str] = None) -> None:
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    if not IS_VERCEL:
+        DATA_DIR.mkdir(parents=True, exist_ok=True)
     USERS_DIR.mkdir(parents=True, exist_ok=True)
     _migrate_legacy_db_to_evans()
     targets = [user_id] if (user_id and user_id in USERS_CATALOG) else list(USERS_CATALOG.keys())
@@ -297,79 +529,85 @@ def init_db(user_id: Optional[str] = None) -> None:
         _init_single_user_db(uid)
 
 
-def load_json_cards_into_db(user_id: Optional[str] = None) -> Dict[str, int]:
-    """Carrega/atualiza cartões dos JSONs locais em data/ nos perfis sem nunca apagar progresso."""
-    targets = [user_id] if (user_id and user_id in USERS_CATALOG) else list(USERS_CATALOG.keys())
-    last_counts = {"ricd": 0, "fala_ia": 0, "extra": 0}
+def _load_cards_into_raw_uid(uid: str) -> Dict[str, int]:
     files = [
         ("ricd", DATA_DIR / "cards_ricd.json"),
         ("fala_ia", DATA_DIR / "cards_fala_ia.json"),
         ("extra", DATA_DIR / "cards_extra_sync.json"),
     ]
+    counts = {"ricd": 0, "fala_ia": 0, "extra": 0}
+    with _raw_conn(uid) as conn:
+        for key, path in files:
+            if not path.exists():
+                continue
+            try:
+                raw = json.loads(path.read_text(encoding="utf-8"))
+            except Exception as exc:
+                print(f"[WARN] Falha ao ler {path}: {exc}")
+                continue
+            if not isinstance(raw, list):
+                continue
+            for item in raw:
+                cid = str(item.get("id", "")).strip()
+                prompt = str(item.get("prompt", "")).strip()
+                answer = str(item.get("answer", "")).strip()
+                options = item.get("options", [])
+                if not cid or "{{lacuna}}" not in prompt or not answer or len(options) < 2:
+                    continue
+                if answer not in options:
+                    options = [answer] + [o for o in options if o != answer][:3]
+                subj = str(item.get("subject", key if key != "extra" else "ricd")).strip()
+                conn.execute(
+                    """
+                    INSERT INTO cards (
+                        id, subject, module, category, prompt, answer,
+                        options_json, explanation, source_pdf, source_page,
+                        source_ref, is_hot_update
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    ON CONFLICT(id) DO UPDATE SET
+                        subject=excluded.subject,
+                        module=excluded.module,
+                        category=excluded.category,
+                        prompt=excluded.prompt,
+                        answer=excluded.answer,
+                        options_json=excluded.options_json,
+                        explanation=excluded.explanation,
+                        source_pdf=excluded.source_pdf,
+                        source_page=excluded.source_page,
+                        source_ref=excluded.source_ref,
+                        is_hot_update=excluded.is_hot_update
+                    """,
+                    (
+                        cid,
+                        subj,
+                        str(item.get("module", "Geral")).strip(),
+                        str(item.get("category", "Regra / Exceção")).strip(),
+                        prompt,
+                        answer,
+                        json.dumps(options, ensure_ascii=False),
+                        str(item.get("explanation", "")).strip(),
+                        str(item.get("source_pdf", "")).strip(),
+                        int(item.get("source_page", 1) or 1),
+                        str(item.get("source_ref", "")).strip(),
+                        1 if item.get("is_hot_update") else 0,
+                    ),
+                )
+                conn.execute(
+                    "INSERT OR IGNORE INTO card_progress (card_id) VALUES (?)",
+                    (cid,),
+                )
+                counts[key] = counts.get(key, 0) + 1
+    return counts
+
+
+def load_json_cards_into_db(user_id: Optional[str] = None) -> Dict[str, int]:
+    """Carrega/atualiza cartões dos JSONs locais em data/ nos perfis sem nunca apagar progresso."""
+    targets = [user_id] if (user_id and user_id in USERS_CATALOG) else list(USERS_CATALOG.keys())
+    last_counts = {"ricd": 0, "fala_ia": 0, "extra": 0}
     for uid in targets:
-        counts = {"ricd": 0, "fala_ia": 0, "extra": 0}
-        with get_conn(uid) as conn:
-            for key, path in files:
-                if not path.exists():
-                    continue
-                try:
-                    raw = json.loads(path.read_text(encoding="utf-8"))
-                except Exception as exc:
-                    print(f"[WARN] Falha ao ler {path}: {exc}")
-                    continue
-                if not isinstance(raw, list):
-                    continue
-                for item in raw:
-                    cid = str(item.get("id", "")).strip()
-                    prompt = str(item.get("prompt", "")).strip()
-                    answer = str(item.get("answer", "")).strip()
-                    options = item.get("options", [])
-                    if not cid or "{{lacuna}}" not in prompt or not answer or len(options) < 2:
-                        continue
-                    if answer not in options:
-                        options = [answer] + [o for o in options if o != answer][:3]
-                    subj = str(item.get("subject", key if key != "extra" else "ricd")).strip()
-                    conn.execute(
-                        """
-                        INSERT INTO cards (
-                            id, subject, module, category, prompt, answer,
-                            options_json, explanation, source_pdf, source_page,
-                            source_ref, is_hot_update
-                        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-                        ON CONFLICT(id) DO UPDATE SET
-                            subject=excluded.subject,
-                            module=excluded.module,
-                            category=excluded.category,
-                            prompt=excluded.prompt,
-                            answer=excluded.answer,
-                            options_json=excluded.options_json,
-                            explanation=excluded.explanation,
-                            source_pdf=excluded.source_pdf,
-                            source_page=excluded.source_page,
-                            source_ref=excluded.source_ref,
-                            is_hot_update=excluded.is_hot_update
-                        """,
-                        (
-                            cid,
-                            subj,
-                            str(item.get("module", "Geral")).strip(),
-                            str(item.get("category", "Regra / Exceção")).strip(),
-                            prompt,
-                            answer,
-                            json.dumps(options, ensure_ascii=False),
-                            str(item.get("explanation", "")).strip(),
-                            str(item.get("source_pdf", "")).strip(),
-                            int(item.get("source_page", 1) or 1),
-                            str(item.get("source_ref", "")).strip(),
-                            1 if item.get("is_hot_update") else 0,
-                        ),
-                    )
-                    conn.execute(
-                        "INSERT OR IGNORE INTO card_progress (card_id) VALUES (?)",
-                        (cid,),
-                    )
-                    counts[key] = counts.get(key, 0) + 1
-        last_counts = counts
+        _init_single_user_db(uid)
+        last_counts = _load_cards_into_raw_uid(uid)
+        _INITIALIZED_USERS.add(uid)
     return last_counts
 
 
@@ -377,13 +615,22 @@ def set_active_user(user_id: str) -> Dict[str, Any]:
     uid = str(user_id).strip().lower()
     if uid not in USERS_CATALOG:
         raise ValueError(f"Usuário inválido: {user_id}")
-    USERS_DIR.mkdir(parents=True, exist_ok=True)
-    init_db(uid)
-    load_json_cards_into_db(uid)
-    ACTIVE_USER_FILE.write_text(
-        json.dumps({"active_user": uid}, ensure_ascii=False, indent=2),
-        encoding="utf-8",
-    )
+    set_request_user_context(uid, True)
+    ensure_user_ready(uid)
+    if not IS_VERCEL:
+        USERS_DIR.mkdir(parents=True, exist_ok=True)
+        ACTIVE_USER_FILE.write_text(
+            json.dumps({"active_user": uid}, ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+    return get_dashboard_stats()
+
+
+def import_user_backup(state: Dict[str, Any], user_id: Optional[str] = None) -> Dict[str, Any]:
+    uid = user_id if (user_id and user_id in USERS_CATALOG) else get_active_user_id()
+    ensure_user_ready(uid)
+    apply_user_state_dict(uid, state)
+    sync_user_to_cloud(uid)
     return get_dashboard_stats()
 
 
@@ -727,7 +974,7 @@ def get_session_cards(
     category_filter: Optional[str] = None,
     limit: int = 25,
 ) -> Dict[str, Any]:
-    today = dt.date.today()
+    today = today_brt()
 
     with get_conn() as conn:
         prof = conn.execute("SELECT * FROM profile WHERE id = 1").fetchone()
@@ -834,9 +1081,9 @@ def record_review(
     hardcore_typed: bool = False,
     is_requeue: bool = False,
 ) -> Dict[str, Any]:
-    today = dt.date.today()
+    today = today_brt()
     t_str = today.isoformat()
-    now_iso = dt.datetime.now().isoformat(timespec="seconds")
+    now_iso = now_brt().isoformat(timespec="seconds")
 
     with get_conn() as conn:
         card = conn.execute(
@@ -1014,6 +1261,7 @@ def record_review(
             best_sprint=prof["best_sprint_score"],
         )
 
+    sync_user_to_cloud()
     return {
         "card_id": card_id,
         "correct": correct,
@@ -1037,8 +1285,8 @@ def mark_last_review_hesitated(*, card_id: str) -> Dict[str, Any]:
     sem duplicar XP nem inflar contagem de revisões: zera a sequência confiante (reps=0),
     ativa o selo de reforço (is_blind_spot=1) e agenda retorno obrigatório no 1º degrau (+1 dia).
     """
-    today = dt.date.today()
-    now_iso = dt.datetime.now().isoformat(timespec="seconds")
+    today = today_brt()
+    now_iso = now_brt().isoformat(timespec="seconds")
 
     with get_conn() as conn:
         card = conn.execute(
@@ -1079,6 +1327,7 @@ def mark_last_review_hesitated(*, card_id: str) -> Dict[str, Any]:
                 (last_log["id"],),
             )
 
+    sync_user_to_cloud()
     return {
         "card_id": card_id,
         "hesitated": True,
@@ -1105,6 +1354,7 @@ def record_sprint_finish(score: int) -> Dict[str, Any]:
             total_headshots=prof["total_headshots"],
             best_sprint=best,
         )
+    sync_user_to_cloud()
     return {
         "best_sprint_score": best,
         "bonus_xp": bonus_xp,
@@ -1162,7 +1412,7 @@ def _check_and_unlock_achievements(
         "cover_fala_100": total_fala > 0 and unseen_fala == 0,
     }
 
-    now_iso = dt.datetime.now().isoformat(timespec="seconds")
+    now_iso = now_brt().isoformat(timespec="seconds")
     newly: List[Dict[str, Any]] = []
     catalog_map = {a["id"]: a for a in ACHIEVEMENTS_CATALOG}
 
@@ -1177,7 +1427,7 @@ def _check_and_unlock_achievements(
 
 
 def get_dashboard_stats() -> Dict[str, Any]:
-    today = dt.date.today()
+    today = today_brt()
     t_str = today.isoformat()
 
     with get_conn() as conn:
@@ -1349,6 +1599,7 @@ def get_dashboard_stats() -> Dict[str, Any]:
             )
 
         return {
+            "cloud_mode": IS_VERCEL,
             "active_user": USERS_CATALOG[active_uid],
             "users": users_summary,
             "needs_user_selection": not has_chosen_user_on_machine(),
@@ -1480,4 +1731,5 @@ def update_settings(payload: Dict[str, Any]) -> Dict[str, Any]:
                 sound_fx,
             ),
         )
+    sync_user_to_cloud()
     return get_dashboard_stats()

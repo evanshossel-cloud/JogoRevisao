@@ -83,8 +83,33 @@ function showToast(msg, duration = 3200) {
   }, duration);
 }
 
+function getSavedDeviceUser() {
+  try {
+    const u = (localStorage.getItem("sniper-user") || "").trim().toLowerCase();
+    if (u === "evans" || u === "carla") return u;
+  } catch (_) {}
+  return "";
+}
+
+function saveDeviceUser(uid) {
+  try { localStorage.setItem("sniper-user", uid); } catch (_) {}
+  try {
+    document.cookie = `sniper_user=${encodeURIComponent(uid)}; path=/; max-age=31536000; SameSite=Lax`;
+  } catch (_) {}
+}
+
+function buildAuthHeaders(extra = {}) {
+  const headers = { ...extra };
+  const u = getSavedDeviceUser();
+  if (u) headers["X-Sniper-User"] = u;
+  return headers;
+}
+
 async function apiGet(url) {
-  const r = await fetch(url, { cache: "no-store" });
+  const r = await fetch(url, {
+    cache: "no-store",
+    headers: buildAuthHeaders(),
+  });
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   return r.json();
 }
@@ -92,11 +117,27 @@ async function apiGet(url) {
 async function apiPost(url, body = {}) {
   const r = await fetch(url, {
     method: "POST",
-    headers: { "Content-Type": "application/json" },
+    headers: buildAuthHeaders({ "Content-Type": "application/json" }),
     body: JSON.stringify(body),
   });
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   return r.json();
+}
+
+async function fireBrowserAlert(title, body) {
+  sfx("headshot");
+  if ("Notification" in window) {
+    try {
+      if (Notification.permission === "default") {
+        await Notification.requestPermission();
+      }
+      if (Notification.permission === "granted") {
+        new Notification(title, { body, icon: "/logo-camara.png" });
+        return true;
+      }
+    } catch (_) {}
+  }
+  return false;
 }
 
 function sfx(kind) {
@@ -1042,7 +1083,17 @@ document.addEventListener("DOMContentLoaded", async () => {
   $("#btn-test-alert").addEventListener("click", async () => {
     sfx("click");
     const res = await apiPost("/api/test_alert");
-    showToast(res.message || "Alerta enviado ao Windows!");
+    if (res.cloud_mode && res.summary) {
+      const notified = await fireBrowserAlert(res.summary.title, res.summary.body);
+      showToast(
+        notified
+          ? "🔔 Notificação disparada no seu navegador!"
+          : `🔔 ${res.summary.title} — ${res.summary.body}`,
+        5200
+      );
+    } else {
+      showToast(res.message || "Alerta enviado ao Windows!");
+    }
   });
 
   $("#btn-sync-pdfs").addEventListener("click", async () => {
@@ -1115,6 +1166,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     btn.addEventListener("click", async () => {
       sfx("hit");
       const uid = btn.dataset.pickUser;
+      saveDeviceUser(uid);
       const res = await apiPost("/api/switch_user", { user_id: uid });
       state.dashboard = res.dashboard;
       if (res.dashboard.ui_config) {
@@ -1131,9 +1183,28 @@ document.addEventListener("DOMContentLoaded", async () => {
       renderTabDesempenho(res.dashboard);
       populateConfigTab(res.dashboard);
       $("#user-dialog")?.close();
-      showToast(`👤 Perfil ativo: ${res.dashboard.active_user.name} (estatísticas 100% separadas)`);
+      showToast(`👤 Perfil ativo neste dispositivo: ${res.dashboard.active_user.name}`);
     });
   });
+
+  // Vigia discreto de horário p/ disparar alerta no navegador quando a aba estiver aberta online
+  let lastFiredAlertMinute = "";
+  setInterval(() => {
+    const d = state.dashboard;
+    if (!d?.alerts_enabled || !Array.isArray(d.alert_times)) return;
+    const now = new Date();
+    const hhmm = `${String(now.getHours()).padStart(2, "0")}:${String(now.getMinutes()).padStart(2, "0")}`;
+    const key = `${now.toISOString().slice(0, 10)}_${hhmm}`;
+    if (key !== lastFiredAlertMinute && d.alert_times.includes(hhmm)) {
+      lastFiredAlertMinute = key;
+      const rTot = d.subjects?.ricd?.daily_plan?.total || 0;
+      const fTot = d.subjects?.fala_ia?.daily_plan?.total || 0;
+      const title = `🎯 Hora da Revisão (${d.active_user?.name || "Sniper"})`;
+      const body = `Treino pronto: ${rTot} de Regimento Interno e ${fTot} de Fala & IA!`;
+      fireBrowserAlert(title, body);
+      showToast(`${title} — ${body}`, 6500);
+    }
+  }, 30000);
 
   $("#btn-toggle-hardcore").addEventListener("click", () => {
     sfx("click");

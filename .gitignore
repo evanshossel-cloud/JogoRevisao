@@ -1,5 +1,7 @@
-# Ambiente Python local (cada PC usa ou cria o seu)
+# Ambiente Python local e saída de build da Vercel
 .venv/
+.vercel/
+public/
 __pycache__/
 *.py[cod]
 

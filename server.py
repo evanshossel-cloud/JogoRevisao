@@ -16,9 +16,10 @@ import threading
 import urllib.parse
 import webbrowser
 from http import HTTPStatus
+from http.cookies import SimpleCookie
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from typing import Any, Dict
+from typing import Any, Dict, Optional, Tuple
 
 import alertas_windows
 import engine
@@ -40,14 +41,50 @@ class SniperRequestHandler(BaseHTTPRequestHandler):
         if len(args) >= 2 and str(args[1]).startswith(("4", "5")):
             super().log_message(fmt, *args)
 
-    def _send_json(self, payload: Dict[str, Any], status: int = 200) -> None:
+    def _send_json(
+        self,
+        payload: Dict[str, Any],
+        status: int = 200,
+        extra_headers: Optional[Dict[str, str]] = None,
+    ) -> None:
         body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
         self.send_response(status)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(body)))
         self.send_header("Cache-Control", "no-store")
+        if extra_headers:
+            for hk, hv in extra_headers.items():
+                self.send_header(hk, hv)
         self.end_headers()
         self.wfile.write(body)
+
+    def _bind_request_user(self) -> None:
+        uid = (self.headers.get("X-Sniper-User") or "").strip().lower()
+        if uid not in engine.USERS_CATALOG:
+            raw_cookie = self.headers.get("Cookie") or ""
+            if raw_cookie:
+                try:
+                    ck = SimpleCookie()
+                    ck.load(raw_cookie)
+                    if "sniper_user" in ck:
+                        cand = ck["sniper_user"].value.strip().lower()
+                        if cand in engine.USERS_CATALOG:
+                            uid = cand
+                except Exception:
+                    pass
+        if uid in engine.USERS_CATALOG:
+            engine.set_request_user_context(uid, True)
+        else:
+            engine.set_request_user_context(None, False)
+
+    def _resolve_api_path(self) -> Tuple[str, Dict[str, list[str]]]:
+        parsed = urllib.parse.urlparse(self.path)
+        raw_path = urllib.parse.unquote(parsed.path)
+        qs = urllib.parse.parse_qs(parsed.query)
+        if raw_path in ("/api/index", "/api/index.py") and "__route" in qs:
+            sub = qs["__route"][0].lstrip("/")
+            raw_path = f"/api/{sub}"
+        return raw_path, qs
 
     def _send_file(self, file_path: Path, content_type: str | None = None, inline_pdf: bool = False) -> None:
         if not file_path.exists() or not file_path.is_file():
@@ -76,12 +113,17 @@ class SniperRequestHandler(BaseHTTPRequestHandler):
         return json.loads(raw) if raw else {}
 
     def do_GET(self) -> None:
-        parsed = urllib.parse.urlparse(self.path)
-        path = urllib.parse.unquote(parsed.path)
-        qs = urllib.parse.parse_qs(parsed.query)
+        self._bind_request_user()
+        path, qs = self._resolve_api_path()
 
         if path == "/api/dashboard":
             self._send_json(engine.get_dashboard_stats())
+            return
+
+        if path == "/api/backup":
+            uid = engine.get_active_user_id()
+            engine.ensure_user_ready(uid)
+            self._send_json(engine.export_user_state_dict(uid))
             return
 
         if path == "/api/session":
@@ -123,8 +165,8 @@ class SniperRequestHandler(BaseHTTPRequestHandler):
         self.send_error(HTTPStatus.NOT_FOUND, "Rota nao encontrada")
 
     def do_POST(self) -> None:
-        parsed = urllib.parse.urlparse(self.path)
-        path = parsed.path
+        self._bind_request_user()
+        path, _ = self._resolve_api_path()
 
         try:
             payload = self._read_json_body()
@@ -161,10 +203,26 @@ class SniperRequestHandler(BaseHTTPRequestHandler):
 
         if path == "/api/switch_user":
             try:
-                stats = engine.set_active_user(str(payload.get("user_id", "")))
-                alertas_windows.configure_scheduled_tasks(
-                    stats["alert_times"], stats["alerts_enabled"]
+                uid = str(payload.get("user_id", "")).strip().lower()
+                stats = engine.set_active_user(uid)
+                if not engine.IS_VERCEL:
+                    alertas_windows.configure_scheduled_tasks(
+                        stats["alert_times"], stats["alerts_enabled"]
+                    )
+                cookie = f"sniper_user={uid}; Path=/; Max-Age=31536000; SameSite=Lax"
+                self._send_json(
+                    {"ok": True, "dashboard": stats},
+                    extra_headers={"Set-Cookie": cookie},
                 )
+            except Exception as exc:
+                self._send_json({"ok": False, "error": str(exc)}, status=400)
+            return
+
+        if path == "/api/backup":
+            try:
+                target_uid = str(payload.get("user_id") or engine.get_active_user_id()).strip().lower()
+                state_obj = payload.get("state") if isinstance(payload.get("state"), dict) else payload
+                stats = engine.import_user_backup(state_obj, user_id=target_uid)
                 self._send_json({"ok": True, "dashboard": stats})
             except Exception as exc:
                 self._send_json({"ok": False, "error": str(exc)}, status=400)
@@ -179,7 +237,7 @@ class SniperRequestHandler(BaseHTTPRequestHandler):
         if path == "/api/settings":
             stats = engine.update_settings(payload)
             sched_info = {}
-            if "alert_times" in payload or "alerts_enabled" in payload:
+            if not engine.IS_VERCEL and ("alert_times" in payload or "alerts_enabled" in payload):
                 sched_info = alertas_windows.configure_scheduled_tasks(
                     stats["alert_times"], stats["alerts_enabled"]
                 )
@@ -188,12 +246,23 @@ class SniperRequestHandler(BaseHTTPRequestHandler):
 
         if path == "/api/test_alert":
             summary = alertas_windows.build_alert_summary()
+            if engine.IS_VERCEL:
+                self._send_json(
+                    {
+                        "ok": True,
+                        "cloud_mode": True,
+                        "message": "Alerta disparado no navegador!",
+                        "summary": summary,
+                    }
+                )
+                return
             ok = alertas_windows.show_windows_toast(
                 summary["title"], summary["body"], interactive_popup=False
             )
             self._send_json(
                 {
                     "ok": ok,
+                    "cloud_mode": False,
                     "message": "Alerta enviado ao Windows! Verifique o canto da tela / Central de Notificações.",
                     "summary": summary,
                 }
@@ -201,6 +270,17 @@ class SniperRequestHandler(BaseHTTPRequestHandler):
             return
 
         if path == "/api/sync_materiais":
+            if engine.IS_VERCEL:
+                counts = engine.load_json_cards_into_db()
+                self._send_json(
+                    {
+                        "ok": True,
+                        "sync": {"ok": True, "message": "Na versão online, os PDFs e questões já sincronizam automaticamente a cada atualização no GitHub!"},
+                        "counts": counts,
+                        "dashboard": engine.get_dashboard_stats(),
+                    }
+                )
+                return
             py_runner = sys.executable
             if VENV_PYTHON.exists():
                 chk = subprocess.run([str(VENV_PYTHON), "-c", "import sys"], capture_output=True)
@@ -223,6 +303,9 @@ class SniperRequestHandler(BaseHTTPRequestHandler):
             return
 
         self.send_error(HTTPStatus.NOT_FOUND, "Endpoint POST nao encontrado")
+
+
+handler = SniperRequestHandler
 
 
 def start_server(open_browser: bool = True, port: int = PORT) -> None:
