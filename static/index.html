@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light" data-palette="original" data-font="tech" data-effects="full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eef0f5" id="meta-theme-color">
+  <script>
+    try {
+      const root = document.documentElement;
+      const t = localStorage.getItem("evans-theme");
+      const p = localStorage.getItem("evans-palette");
+      const fx = localStorage.getItem("evans-effects");
+      if (t === "dark" || t === "light") {
+        root.dataset.theme = t;
+        document.getElementById("meta-theme-color").content = t === "dark" ? "#06070d" : "#eef0f5";
+      }
+      if (p) root.dataset.palette = p;
+      if (fx) root.dataset.effects = fx;
+    } catch (_) {}
+  </script>
+  <title>Sniper de Lacunas — Câmara dos Deputados</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <!-- Camadas de Ambiência Evans Page Studio -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="aurora" aria-hidden="true"><i></i><i></i></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- ==================== TOPBAR PRINCIPAL (OCULTA NA ARENA DE FOCO) ==================== -->
+  <header class="topbar" id="main-topbar">
+    <div class="wrap nav">
+      <button type="button" class="brand-btn" id="btn-brand-home" title="Ir para a revisão de hoje">
+        <img src="/logo-camara.png" alt="Logo da Câmara dos Deputados" class="brand-logo" width="136" height="38">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">Sniper de Lacunas</span>
+          <span class="brand-tag mono">17/01/27</span>
+        </span>
+      </button>
+
+      <!-- 4 Abas Limpas de Navegação -->
+      <nav class="nav-tabs" id="main-nav" aria-label="Seções do aplicativo">
+        <button type="button" class="tab-link active" data-tab="hoje" role="tab" aria-selected="true">
+          <span class="mono tab-idx">01</span> Hoje
+        </button>
+        <button type="button" class="tab-link" data-tab="trilha" role="tab" aria-selected="false">
+          <span class="mono tab-idx">02</span> Trilha
+        </button>
+        <button type="button" class="tab-link" data-tab="desempenho" role="tab" aria-selected="false">
+          <span class="mono tab-idx">03</span> Desempenho
+        </button>
+        <button type="button" class="tab-link" data-tab="config" role="tab" aria-selected="false">
+          <span class="mono tab-idx">04</span> Revisão &amp; Alertas
+        </button>
+      </nav>
+
+      <!-- Seletor Enxuto das 2 Matérias Separadas + Tema + Menu Mobile -->
+      <div class="nav-right">
+        <div class="subject-switcher" role="group" aria-label="Selecionar matéria">
+          <button type="button" class="subj-pill active" data-subject="ricd" id="pill-ricd">
+            <span>Regimento Interno</span>
+            <span class="pill-count mono" id="pill-count-ricd">0</span>
+          </button>
+          <button type="button" class="subj-pill" data-subject="fala_ia" id="pill-fala_ia">
+            <span>Fala &amp; IA</span>
+            <span class="pill-count mono" id="pill-count-fala">0</span>
+          </button>
+        </div>
+
+        <button type="button" class="user-pill" id="btn-switch-user" title="Trocar usuário (Evans / Carla)">
+          <span aria-hidden="true">👤</span>
+          <span id="active-user-name">Evans</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="btn-quick-theme" aria-label="Alternar tema claro ou escuro" title="Alternar tema claro/escuro">
+          <span class="ico-sun" aria-hidden="true">☀️</span>
+          <span class="ico-moon" aria-hidden="true">🌙</span>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="btn-mobile-menu" aria-label="Abrir navegação" aria-expanded="false" aria-controls="mobile-drawer">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <!-- Drawer Mobile Acessível (<= 1060px) -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="wrap mobile-drawer-inner">
+        <div class="mobile-subj-row">
+          <button type="button" class="subj-pill active" data-subject-mobile="ricd">Regimento Interno</button>
+          <button type="button" class="subj-pill" data-subject-mobile="fala_ia">Fala &amp; IA</button>
+          <button type="button" class="user-pill" id="btn-switch-user-mobile">👤 <span id="active-user-name-mobile">Evans</span></button>
+        </div>
+        <div class="mobile-tabs-row">
+          <button type="button" class="tab-link active" data-tab-mobile="hoje"><span class="mono">01</span> Hoje</button>
+          <button type="button" class="tab-link" data-tab-mobile="trilha"><span class="mono">02</span> Trilha</button>
+          <button type="button" class="tab-link" data-tab-mobile="desempenho"><span class="mono">03</span> Desempenho</button>
+          <button type="button" class="tab-link" data-tab-mobile="config"><span class="mono">04</span> Revisão &amp; Alertas</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap main-stage">
+    <!-- ==================== ABA 01: HOJE (FOCO LIMPO STITCH + EVANS) ==================== -->
+    <section id="tab-hoje" class="tab-panel">
+      <div class="hero-clean">
+        <div class="hero-left">
+          <div class="chip-row">
+            <span class="chip">
+              <span class="dot"><span class="pulse"></span></span>
+              <span id="hoje-countdown">36 dias até 17/01/27</span>
+            </span>
+            <span class="chip chip-subtle">
+              ⏱ <span id="hoje-est-time">~7 min</span>
+            </span>
+            <span class="chip chip-subtle" title="Ofensiva diária de revisões">
+              🔥 <span id="hoje-streak">0 dias</span>
+            </span>
+          </div>
+
+          <h1 class="display-title">
+            <span id="hoje-user-prefix">Evans</span>, sua Revisão de Hoje Está <em>Pronta.</em>
+          </h1>
+
+          <p class="hero-subtitle" id="hoje-subtitle">
+            Já separamos automaticamente o treino ideal de <strong>Regimento Interno</strong>: primeiro o que você errou, depois o que está na hora de relembrar e, por fim, perguntas novas.
+          </p>
+
+          <div class="cta-row">
+            <button type="button" class="btn primary btn-lg" id="btn-start-daily" data-magnetic>
+              <span id="btn-daily-label">Iniciar Revisão de Hoje</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </button>
+
+            <button type="button" class="btn ghost" id="btn-start-sprint" title="Desafio rápido de 60 segundos contra o relógio">
+              ⚡ Desafio 60s
+            </button>
+
+            <button type="button" class="btn ghost" id="btn-start-blind" title="Treinar apenas as perguntas que você já errou">
+              🛡️ O Que Já Errei <span class="mono subtle-count" id="hoje-blind-count">0</span>
+            </button>
+          </div>
+
+          <div class="minimal-hud">
+            <div>
+              <span class="mono">CONCLUÍDOS HOJE</span>
+              <strong id="hoje-done-ratio">0 / 25</strong>
+            </div>
+            <div>
+              <span class="mono">COBERTURA DA MATÉRIA</span>
+              <strong id="hoje-coverage">0%</strong>
+            </div>
+            <div>
+              <span class="mono">PATENTE ATUAL</span>
+              <strong id="hoje-rank">Nv. 01 · Candidato</strong>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-right">
+          <div class="card neuro-card" data-spotlight>
+            <div class="neuro-card-head">
+              <span class="mono">O QUE VAMOS TREINAR HOJE</span>
+              <span class="mono accent-txt" id="hoje-total-items">25 PERGUNTAS</span>
+            </div>
+
+            <div class="phase-stack">
+              <div class="phase-row">
+                <span class="phase-num mono active-num">01</span>
+                <div class="phase-copy">
+                  <h2>Reforçar o que Errei</h2>
+                  <p>Perguntas que você errou ou viu ontem, para não esquecer</p>
+                </div>
+                <span class="phase-pill mono" id="phase-1-count">0 itens</span>
+              </div>
+
+              <div class="phase-row">
+                <span class="phase-num mono">02</span>
+                <div class="phase-copy">
+                  <h2>Relembrar na Hora Certa</h2>
+                  <p>Assuntos já estudados que voltaram hoje misturados</p>
+                </div>
+                <span class="phase-pill mono" id="phase-2-count">0 itens</span>
+              </div>
+
+              <div class="phase-row">
+                <span class="phase-num mono">03</span>
+                <div class="phase-copy">
+                  <h2>Aprender Perguntas Novas</h2>
+                  <p>Questões inéditas dos seus PDFs para avançar no edital</p>
+                </div>
+                <span class="phase-pill mono" id="phase-3-count">0 itens</span>
+              </div>
+            </div>
+
+            <div class="neuro-card-foot">
+              <span class="mono foot-formula" id="hoje-formula-label">Acertou → volta em 1, 3, 7, 14, 21 dias</span>
+              <button type="button" class="link-btn" id="btn-jump-srs-config">Mudar ritmo →</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== ABA 02: TRILHA & TÓPICOS ==================== -->
+    <section id="tab-trilha" class="tab-panel" hidden>
+      <div class="page-head">
+        <div>
+          <span class="mono section-kicker">02 · MAPA FIEL AOS PDFs LOCAIS</span>
+          <h1 class="page-title" id="trilha-title">Trilha de Tópicos</h1>
+        </div>
+        <button type="button" class="btn ghost sm" id="btn-trilha-boost">
+          ➕ Estudar +15 Perguntas Novas
+        </button>
+      </div>
+
+      <!-- Filtro Cirúrgico por Tipo de Lacuna -->
+      <div class="filter-bar">
+        <span class="mono filter-lbl">TREINO RÁPIDO POR ALVO:</span>
+        <div class="filter-pills" id="category-list"></div>
+      </div>
+
+      <!-- Lista Limpa de Aulas / Capítulos -->
+      <div class="modules-bento" id="modules-grid"></div>
+    </section>
+
+    <!-- ==================== ABA 03: DESEMPENHO ==================== -->
+    <section id="tab-desempenho" class="tab-panel" hidden>
+      <div class="page-head">
+        <div>
+          <span class="mono section-kicker">03 · MÉTRICAS &amp; RETENÇÃO</span>
+          <h1 class="page-title">Desempenho &amp; Conquistas</h1>
+        </div>
+      </div>
+
+      <div class="bento">
+        <!-- Card Carreira & XP -->
+        <div class="card span-6" data-spotlight>
+          <span class="mono">CARREIRA LEGISLATIVA</span>
+          <div class="career-hero">
+            <span class="career-level mono" id="perf-rank-badge">01</span>
+            <div class="career-info">
+              <h2 id="perf-rank-title">Candidato Convocado</h2>
+              <p id="perf-xp-line">0 XP acumulados · Próxima patente em 350 XP</p>
+            </div>
+          </div>
+          <div class="progress-rail">
+            <div class="progress-fill" id="perf-xp-bar" style="width: 0%"></div>
+          </div>
+          <div class="mini-stats-row">
+            <div><span class="mono">OFENSIVA</span><strong id="perf-streak">0d</strong></div>
+            <div><span class="mono">ESCUDOS</span><strong id="perf-shields">1</strong></div>
+            <div><span class="mono">MAIOR COMBO</span><strong id="perf-combo">0x</strong></div>
+            <div><span class="mono">RECORDE SPRINT</span><strong id="perf-sprint">0</strong></div>
+          </div>
+        </div>
+
+        <!-- Card Retenção da Matéria Ativa -->
+        <div class="card span-6" data-spotlight>
+          <span class="mono" id="perf-subj-tag">MATÉRIA ATIVA</span>
+          <h2 class="card-h2" id="perf-subj-name">Regimento Interno</h2>
+          <div class="perf-kpi-grid">
+            <div class="perf-kpi">
+              <strong id="perf-seen">0/0</strong>
+              <span>Cartões Vistos</span>
+            </div>
+            <div class="perf-kpi">
+              <strong id="perf-mature">0</strong>
+              <span>Bem Fixados na Memória</span>
+            </div>
+            <div class="perf-kpi">
+              <strong id="perf-acc">--</strong>
+              <span>Taxa de Acertos</span>
+            </div>
+            <div class="perf-kpi">
+              <strong id="perf-blind" class="danger-txt">0</strong>
+              <span>Precisam de Reforço (Erros)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Radar de 7 Dias -->
+        <div class="card span-12" data-spotlight>
+          <div class="card-row-between">
+            <div>
+              <span class="mono">AGENDA DA SEMANA</span>
+              <h2 class="card-h2">Quantas Perguntas Voltam nos Próximos 7 Dias</h2>
+            </div>
+          </div>
+          <div class="forecast-chart" id="forecast-bars"></div>
+        </div>
+
+        <!-- Conquistas -->
+        <div class="card span-12" data-spotlight>
+          <span class="mono">MEDALHAS DESBLOQUEÁVEIS</span>
+          <h2 class="card-h2">Conquistas do Sniper</h2>
+          <div class="ach-grid" id="achievements-strip"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABA 04: REVISÃO ESPAÇADA & ALERTAS ==================== -->
+    <section id="tab-config" class="tab-panel" hidden>
+      <div class="page-head">
+        <div>
+          <span class="mono section-kicker">04 · AJUSTES SIMPLES E DIRETOS</span>
+          <h1 class="page-title">Configurar Revisão &amp; Alertas</h1>
+        </div>
+      </div>
+
+      <form id="settings-form" class="config-grid">
+        <!-- Bloco 1: Algoritmo de Revisão Espaçada -->
+        <div class="card span-7" data-spotlight>
+          <span class="mono">COMO O JOGO FAZ VOCÊ MEMORIZAR</span>
+          <h2 class="card-h2">Ritmo das Suas Revisões</h2>
+          <p class="card-desc">
+            A regra é simples: <strong>se você errar</strong>, a pergunta volta amanhã. <strong>Se você acertar</strong>, ela demora cada vez mais dias para aparecer de novo — bem na hora em que você começaria a esquecer. Escolha um ritmo pronto ou mude os dias abaixo:
+          </p>
+
+          <div class="preset-cards" id="preset-cards">
+            <button type="button" class="preset-btn active" data-preset="neuro_optimal">
+              <div class="preset-top">
+                <strong>Equilíbrio Ideal</strong>
+                <span class="mono badge-rec">Recomendado</span>
+              </div>
+              <span class="mono preset-steps">Volta em: 1 → 3 → 7 → 14 → 21 dias</span>
+              <small>O jeito que o cérebro melhor grava: revisa amanhã, depois em 3 dias, 1 semana e 2 semanas.</small>
+            </button>
+
+            <button type="button" class="preset-btn" data-preset="intensive_sprint">
+              <div class="preset-top">
+                <strong>Ritmo Intenso (Reta Final)</strong>
+              </div>
+              <span class="mono preset-steps">Volta em: 1 → 2 → 4 → 8 → 12 dias</span>
+              <small>As perguntas voltam mais rápido. Ótimo para decorar números, prazos e fórmulas.</small>
+            </button>
+
+            <button type="button" class="preset-btn" data-preset="classic_ebbinghaus">
+              <div class="preset-top">
+                <strong>Ritmo Mais Espaçado</strong>
+              </div>
+              <span class="mono preset-steps">Volta em: 1 → 4 → 10 → 20 → 30 dias</span>
+              <small>Dá um descanso maior entre uma revisão e outra quando você já estiver acertando quase tudo.</small>
+            </button>
+
+            <button type="button" class="preset-btn" data-preset="custom">
+              <div class="preset-top">
+                <strong>Do Meu Jeito</strong>
+              </div>
+              <span class="mono preset-steps">Você escolhe os dias</span>
+              <small>Digite abaixo quantos dias quer esperar a cada acerto e o tamanho do treino.</small>
+            </button>
+          </div>
+
+          <div class="fields-grid">
+            <div class="field">
+              <label for="inp-srs-steps">Depois de quantos dias cada acerto volta?</label>
+              <input type="text" id="inp-srs-steps" value="1, 3, 7, 14, 21" required>
+              <small class="field-hint">Ex.: 1º acerto volta em 1 dia, 2º em 3 dias, 3º em 7 dias...</small>
+            </div>
+            <div class="field">
+              <label for="inp-exam-date">Dia da Sua Prova</label>
+              <input type="date" id="inp-exam-date" value="2027-01-17" required>
+              <small class="field-hint">O jogo organiza tudo para você revisar até esta data.</small>
+            </div>
+            <div class="field">
+              <label for="inp-daily-goal">Total de Perguntas por Dia (por matéria)</label>
+              <input type="number" id="inp-daily-goal" min="5" max="150" step="1" value="25" required>
+              <small class="field-hint">Tamanho do seu treino diário quando clicar em Iniciar.</small>
+            </div>
+            <div class="field">
+              <label for="inp-new-per-day">Quantas Podem Ser Perguntas Novas por Dia</label>
+              <input type="number" id="inp-new-per-day" min="1" max="100" step="1" value="15" required>
+              <small class="field-hint">Questões inéditas que você ainda nunca viu.</small>
+            </div>
+          </div>
+
+          <div class="switches-stack">
+            <label class="switch-row">
+              <input type="checkbox" id="inp-interleave" checked>
+              <span><strong>Misturar aulas diferentes no mesmo treino</strong> — evita responder no automático e treina igual à prova real</span>
+            </label>
+            <label class="switch-row">
+              <input type="checkbox" id="inp-requeue" checked>
+              <span><strong>Repetir o que eu errar ainda hoje</strong> — se errar uma pergunta, ela aparece de novo minutos depois até acertar</span>
+            </label>
+            <label class="switch-row">
+              <input type="checkbox" id="inp-compress" checked>
+              <span><strong>Acelerar perto da prova</strong> — encurta os dias de espera automaticamente para revisar tudo antes de 17/01/27</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Bloco 2: Alertas Windows + Estilo Evans Studio + PDFs -->
+        <div class="side-config-stack span-5">
+          <div class="card" data-spotlight>
+            <span class="mono">AGENDADOR DO WINDOWS</span>
+            <h2 class="card-h2">Alertas Diários de Revisão</h2>
+            <label class="switch-row" style="margin-bottom: 14px;">
+              <input type="checkbox" id="inp-alerts-enabled" checked>
+              <span>Emitir alertas no Windows mesmo com o jogo fechado</span>
+            </label>
+
+            <div class="times-grid">
+              <div class="field">
+                <label for="inp-time-1">Alerta 1</label>
+                <input type="time" id="inp-time-1" value="09:00">
+              </div>
+              <div class="field">
+                <label for="inp-time-2">Alerta 2</label>
+                <input type="time" id="inp-time-2" value="19:30">
+              </div>
+              <div class="field">
+                <label for="inp-time-3">Alerta 3 (opc.)</label>
+                <input type="time" id="inp-time-3">
+              </div>
+            </div>
+
+            <div style="margin-top: 14px;">
+              <button type="button" class="btn ghost sm" id="btn-test-alert">
+                🔊 Testar Alerta no Windows Agora
+              </button>
+            </div>
+          </div>
+
+          <div class="card" data-spotlight>
+            <span class="mono">EVANS PAGE STUDIO</span>
+            <h2 class="card-h2">Aparência &amp; Efeitos de Clique</h2>
+
+            <div class="fields-grid">
+              <div class="field">
+                <label for="sel-palette">Paleta Visual</label>
+                <select id="sel-palette">
+                  <option value="original">Original Violeta</option>
+                  <option value="ocean">Oceano Azul</option>
+                  <option value="emerald">Esmeralda</option>
+                  <option value="indigo">Índigo e Lima</option>
+                  <option value="cyan">Ciano Digital</option>
+                  <option value="gold">Grafite e Ouro</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="sel-effects">Nível de Efeitos</label>
+                <select id="sel-effects">
+                  <option value="full">Completos (Todos)</option>
+                  <option value="balanced">Equilibrados</option>
+                  <option value="minimal">Mínimos</option>
+                </select>
+              </div>
+            </div>
+
+            <label class="switch-row" style="margin-top: 10px;">
+              <input type="checkbox" id="inp-sound-fx" checked>
+              <span>Efeitos sonoros táteis nos cliques e acertos</span>
+            </label>
+          </div>
+
+          <div class="card" data-spotlight>
+            <span class="mono">FUNCIONA EM QUALQUER COMPUTADOR</span>
+            <h2 class="card-h2">Seus PDFs (Subpasta Materiais)</h2>
+            <p class="card-desc">O jogo sempre usa a subpasta <strong>Materiais</strong> que está aqui dentro do projeto (funciona em qualquer unidade ou outro PC ao copiar a pasta toda). Se colocar PDFs novos lá dentro, clique abaixo:</p>
+            <button type="button" class="btn ghost sm" id="btn-sync-pdfs">🔄 Ler Novos PDFs da Pasta Materiais</button>
+          </div>
+        </div>
+
+        <div class="save-bar span-12">
+          <button type="submit" class="btn primary" data-magnetic>
+            <span>Salvar Configurações de Revisão &amp; Alertas</span>
+            <span class="arrow" aria-hidden="true">✓</span>
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <!-- ==================== VIEW FOCO TOTAL: ARENA SNIPER DE LACUNAS ==================== -->
+    <section id="view-arena" class="arena-section" hidden>
+      <!-- Barra de Foco Minimalista (Design Stitch) -->
+      <div class="arena-focus-bar">
+        <button type="button" class="btn ghost sm" id="btn-exit-arena">
+          ← Voltar <kbd class="mono">Esc</kbd>
+        </button>
+
+        <div class="arena-center-progress">
+          <div class="arena-prog-meta mono">
+            <span id="arena-counter">01 / 25</span>
+            <span>·</span>
+            <span id="arena-phase-label">01 · Reconsolidação Crítica</span>
+          </div>
+          <div class="progress-rail slim">
+            <div class="progress-fill" id="arena-progress-bar" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <div class="arena-pills-right">
+          <span class="chip chip-compact mono" id="arena-combo-badge">🔥 0x</span>
+          <span class="chip chip-compact mono" id="arena-timer-badge">⚡ 0.0s</span>
+          <button type="button" class="chip chip-action mono" id="btn-toggle-hardcore" title="Alternar entre 4 Alvos e Digitação Franco-Atirador (+40% XP)">
+            🎯 4 Alvos
+          </button>
+        </div>
+      </div>
+
+      <!-- Cartão de Estudo Central (28px, Espaçoso, Limpo) -->
+      <article class="card study-card" id="sniper-card" data-spotlight>
+        <div class="study-chips">
+          <span class="chip chip-subtle" id="card-module">Aula 01</span>
+          <span class="chip chip-accent mono" id="card-category">Quórum</span>
+          <span class="chip chip-hot mono" id="card-hot" hidden>🔥 Cai Muito</span>
+          <span class="chip chip-danger mono" id="card-blind" hidden>🛡️ Vai Repetir Mais</span>
+          <span class="chip chip-subtle mono" id="card-box">Novo</span>
+        </div>
+
+        <div class="cloze-sentence" id="card-prompt"></div>
+
+        <!-- Grade 2x2 de Alvos Táteis -->
+        <div class="targets-grid" id="options-grid"></div>
+
+        <!-- Modo Franco-Atirador (Digitação) -->
+        <form class="hardcore-form" id="hardcore-form" hidden>
+          <div class="hardcore-row">
+            <input type="text" id="hardcore-input" autocomplete="off" placeholder="Digite o termo exato da lacuna...">
+            <button type="submit" class="btn primary">Disparar ↵</button>
+            <button type="button" class="btn ghost" id="btn-reveal-opts">Ver 4 Alvos</button>
+          </div>
+        </form>
+
+        <!-- Feedback Pós-Disparo + Prova da Fonte no PDF -->
+        <div class="feedback-zone" id="feedback-panel" hidden>
+          <div class="fb-bar" id="feedback-banner">
+            <div class="fb-bar-left">
+              <span id="fb-status">🎯 Tiro Certeiro!</span>
+              <button type="button" class="fb-repeat-btn" id="btn-repeat-today" hidden title="Faz esta pergunta aparecer mais uma vez no treino de hoje, sem mudar nada na lógica nem na data de revisão (Atalho: R)">
+                🔁 Rever ainda hoje <kbd class="mono">R</kbd>
+              </button>
+            </div>
+            <span class="mono" id="fb-xp">+25 XP</span>
+          </div>
+
+          <p class="fb-copy" id="fb-explanation"></p>
+
+          <div class="fb-actions-bar">
+            <div class="source-wrap">
+              <span class="mono source-cite" id="fb-source-text">Fonte: PDF</span>
+              <button type="button" class="btn ghost sm" id="btn-open-pdf">
+                📖 Ver no PDF <kbd class="mono">P</kbd>
+              </button>
+            </div>
+
+            <div class="advance-wrap">
+              <button type="button" class="btn ghost sm" id="btn-mark-hesitated">
+                🤔 Chutei / Fiquei na dúvida <kbd class="mono">D</kbd>
+              </button>
+              <button type="button" class="btn primary sm" id="btn-next-card" data-magnetic>
+                <span>Próximo</span>
+                <span class="arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ==================== VIEW RESUMO DE FIM DE SESSÃO ==================== -->
+    <section id="view-summary" class="arena-section" hidden>
+      <div class="card summary-box" data-spotlight>
+        <span class="mono section-kicker">SESSÃO CONSOLIDADA</span>
+        <h1 class="summary-h1" id="sum-title">Revisão Concluída!</h1>
+        <p class="hero-subtitle" id="sum-sub">Seus intervalos espaçados até 17/01/2027 foram atualizados.</p>
+
+        <div class="summary-kpis">
+          <div><span class="mono">ACERTOS DE 1ª</span><strong id="sum-hits">0/0</strong></div>
+          <div><span class="mono">PRECISÃO</span><strong id="sum-acc">0%</strong></div>
+          <div><span class="mono">XP GANHO</span><strong id="sum-xp">+0</strong></div>
+          <div><span class="mono">MAIOR COMBO</span><strong id="sum-combo">0x</strong></div>
+        </div>
+
+        <div id="sum-unlocked-box" class="unlocked-banner" hidden></div>
+
+        <div class="cta-row" style="justify-content: center;">
+          <button type="button" class="btn primary" id="btn-sum-dashboard" data-magnetic>
+            <span>Voltar para Hoje</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </button>
+          <button type="button" class="btn ghost" id="btn-sum-again">
+            🔄 Repetir Rodada
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Toast interno discreto -->
+  <div id="app-toast" class="app-toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Modal Nativo para Visualização do PDF Original na Página Exata -->
+  <dialog id="pdf-dialog" class="pdf-dialog" closedby="any" aria-labelledby="pdf-title">
+    <div class="pdf-dialog-inner">
+      <div class="pdf-dialog-head">
+        <h1 id="pdf-title">📖 Fonte Original no PDF</h1>
+        <div class="pdf-head-btns">
+          <a id="pdf-external-link" href="#" target="_blank" rel="noopener" class="btn ghost sm">Abrir em Nova Aba ↗</a>
+          <form method="dialog">
+            <button type="submit" class="icon-btn" value="close" aria-label="Fechar visualizador de PDF">✕</button>
+          </form>
+        </div>
+      </div>
+      <iframe id="pdf-iframe" title="Página exata do PDF original" class="pdf-frame"></iframe>
+    </div>
+  </dialog>
+
+  <!-- Modal Nativo para Troca de Usuário (Evans / Carla) -->
+  <dialog id="user-dialog" class="user-dialog" closedby="any" aria-labelledby="user-dlg-title">
+    <div class="user-dialog-inner">
+      <div class="pdf-dialog-head">
+        <h1 id="user-dlg-title">👤 Quem está estudando neste computador?</h1>
+        <form method="dialog">
+          <button type="submit" class="icon-btn" value="close" aria-label="Fechar seletor de usuário">✕</button>
+        </form>
+      </div>
+      <p class="card-desc" style="margin-top: 12px;">
+        Cada usuário tem suas próprias estatísticas, revisões e configurações isoladas dentro da pasta <strong>usuarios/</strong>. Quando você atualizar o sistema, nada do que já foi estudado é alterado.
+      </p>
+      <div class="user-choice-grid">
+        <button type="button" class="user-choice-card" data-pick-user="evans" data-spotlight>
+          <span class="user-avatar">🎯</span>
+          <strong>Evans</strong>
+          <small>Perfil isolado do Evans (mantém seus testes e progresso separados)</small>
+        </button>
+        <button type="button" class="user-choice-card" data-pick-user="carla" data-spotlight>
+          <span class="user-avatar">📚</span>
+          <strong>Carla</strong>
+          <small>Perfil 100% separado para a Carla iniciar do zero com estatísticas próprias</small>
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="/efeitos.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

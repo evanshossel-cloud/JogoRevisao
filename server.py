@@ -1,0 +1,259 @@
+# -*- coding: utf-8 -*-
+"""
+Servidor Local Sniper de Lacunas — Câmara dos Deputados (17/01/2027)
+Roda 100% local em http://127.0.0.1:8765 usando biblioteca padrão do Python (zero lentidão).
+Serve a interface gamificada, a API de repetição espaçada e os PDFs originais na página exata.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import mimetypes
+import os
+import subprocess
+import sys
+import threading
+import urllib.parse
+import webbrowser
+from http import HTTPStatus
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from typing import Any, Dict
+
+import alertas_windows
+import engine
+
+BASE_DIR = Path(__file__).resolve().parent
+STATIC_DIR = BASE_DIR / "static"
+MATERIAIS_DIR = BASE_DIR / "Materiais"
+VENV_PYTHON = BASE_DIR / ".venv" / "Scripts" / "python.exe"
+
+HOST = "127.0.0.1"
+PORT = 8765
+
+
+class SniperRequestHandler(BaseHTTPRequestHandler):
+    server_version = "SniperLacunasLocal/1.0"
+
+    def log_message(self, fmt: str, *args: Any) -> None:
+        # Log enxuto apenas para erros ou ações principais
+        if len(args) >= 2 and str(args[1]).startswith(("4", "5")):
+            super().log_message(fmt, *args)
+
+    def _send_json(self, payload: Dict[str, Any], status: int = 200) -> None:
+        body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+        self.send_response(status)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(body)
+
+    def _send_file(self, file_path: Path, content_type: str | None = None, inline_pdf: bool = False) -> None:
+        if not file_path.exists() or not file_path.is_file():
+            self.send_error(HTTPStatus.NOT_FOUND, "Arquivo nao encontrado")
+            return
+        ctype = content_type or mimetypes.guess_type(str(file_path))[0] or "application/octet-stream"
+        if ctype.startswith(("text/", "application/javascript", "application/json")):
+            ctype += "; charset=utf-8"
+
+        data = file_path.read_bytes()
+        self.send_response(HTTPStatus.OK)
+        self.send_header("Content-Type", ctype)
+        self.send_header("Content-Length", str(len(data)))
+        if inline_pdf:
+            self.send_header("Content-Disposition", "inline")
+        else:
+            self.send_header("Cache-Control", "no-cache")
+        self.end_headers()
+        self.wfile.write(data)
+
+    def _read_json_body(self) -> Dict[str, Any]:
+        length = int(self.headers.get("Content-Length", "0") or "0")
+        if length <= 0:
+            return {}
+        raw = self.rfile.read(length).decode("utf-8")
+        return json.loads(raw) if raw else {}
+
+    def do_GET(self) -> None:
+        parsed = urllib.parse.urlparse(self.path)
+        path = urllib.parse.unquote(parsed.path)
+        qs = urllib.parse.parse_qs(parsed.query)
+
+        if path == "/api/dashboard":
+            self._send_json(engine.get_dashboard_stats())
+            return
+
+        if path == "/api/session":
+            subject = qs.get("subject", ["ricd"])[0]
+            mode = qs.get("mode", ["daily"])[0]
+            module_filter = qs.get("module", [None])[0] or None
+            category_filter = qs.get("category", [None])[0] or None
+            limit = int(qs.get("limit", ["25"])[0] or "25")
+            data = engine.get_session_cards(
+                subject=subject,
+                mode=mode,
+                module_filter=module_filter,
+                category_filter=category_filter,
+                limit=limit,
+            )
+            self._send_json(data)
+            return
+
+        if path.startswith("/materiais/"):
+            rel_name = path[len("/materiais/") :]
+            target = (MATERIAIS_DIR / rel_name).resolve()
+            if MATERIAIS_DIR.resolve() not in target.parents:
+                self.send_error(HTTPStatus.FORBIDDEN, "Acesso negado")
+                return
+            self._send_file(target, content_type="application/pdf", inline_pdf=True)
+            return
+
+        if path in ("/", "/index.html"):
+            self._send_file(STATIC_DIR / "index.html", content_type="text/html")
+            return
+
+        # Arquivos estáticos em static/
+        rel = path.lstrip("/")
+        candidate = (STATIC_DIR / rel).resolve()
+        if STATIC_DIR.resolve() in candidate.parents and candidate.is_file():
+            self._send_file(candidate)
+            return
+
+        self.send_error(HTTPStatus.NOT_FOUND, "Rota nao encontrada")
+
+    def do_POST(self) -> None:
+        parsed = urllib.parse.urlparse(self.path)
+        path = parsed.path
+
+        try:
+            payload = self._read_json_body()
+        except Exception as exc:
+            self._send_json({"ok": False, "error": f"JSON inválido: {exc}"}, status=400)
+            return
+
+        if path == "/api/review":
+            try:
+                res = engine.record_review(
+                    card_id=str(payload["card_id"]),
+                    correct=bool(payload["correct"]),
+                    hesitated=bool(payload.get("hesitated", False)),
+                    response_ms=int(payload.get("response_ms", 4000)),
+                    mode=str(payload.get("mode", "daily")),
+                    combo=int(payload.get("combo", 0)),
+                    hardcore_typed=bool(payload.get("hardcore_typed", False)),
+                    is_requeue=bool(payload.get("is_requeue", False)),
+                )
+                self._send_json({"ok": True, **res})
+            except Exception as exc:
+                self._send_json({"ok": False, "error": str(exc)}, status=400)
+            return
+
+        if path == "/api/hesitate":
+            try:
+                res = engine.mark_last_review_hesitated(
+                    card_id=str(payload["card_id"]),
+                )
+                self._send_json({"ok": True, **res})
+            except Exception as exc:
+                self._send_json({"ok": False, "error": str(exc)}, status=400)
+            return
+
+        if path == "/api/switch_user":
+            try:
+                stats = engine.set_active_user(str(payload.get("user_id", "")))
+                alertas_windows.configure_scheduled_tasks(
+                    stats["alert_times"], stats["alerts_enabled"]
+                )
+                self._send_json({"ok": True, "dashboard": stats})
+            except Exception as exc:
+                self._send_json({"ok": False, "error": str(exc)}, status=400)
+            return
+
+        if path == "/api/sprint_finish":
+            score = int(payload.get("score", 0))
+            res = engine.record_sprint_finish(score)
+            self._send_json({"ok": True, **res})
+            return
+
+        if path == "/api/settings":
+            stats = engine.update_settings(payload)
+            sched_info = {}
+            if "alert_times" in payload or "alerts_enabled" in payload:
+                sched_info = alertas_windows.configure_scheduled_tasks(
+                    stats["alert_times"], stats["alerts_enabled"]
+                )
+            self._send_json({"ok": True, "dashboard": stats, "schedule": sched_info})
+            return
+
+        if path == "/api/test_alert":
+            summary = alertas_windows.build_alert_summary()
+            ok = alertas_windows.show_windows_toast(
+                summary["title"], summary["body"], interactive_popup=False
+            )
+            self._send_json(
+                {
+                    "ok": ok,
+                    "message": "Alerta enviado ao Windows! Verifique o canto da tela / Central de Notificações.",
+                    "summary": summary,
+                }
+            )
+            return
+
+        if path == "/api/sync_materiais":
+            py_runner = sys.executable
+            if VENV_PYTHON.exists():
+                chk = subprocess.run([str(VENV_PYTHON), "-c", "import sys"], capture_output=True)
+                if chk.returncode == 0:
+                    py_runner = str(VENV_PYTHON)
+            proc = subprocess.run(
+                [py_runner, str(BASE_DIR / "sync_materiais.py")],
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+            )
+            sync_res: Dict[str, Any] = {"ok": False, "message": "Erro na sincronização."}
+            if proc.returncode == 0 and proc.stdout.strip():
+                try:
+                    sync_res = json.loads(proc.stdout.strip())
+                except Exception:
+                    sync_res = {"ok": True, "message": proc.stdout.strip()}
+            counts = engine.load_json_cards_into_db()
+            self._send_json({"ok": True, "sync": sync_res, "counts": counts, "dashboard": engine.get_dashboard_stats()})
+            return
+
+        self.send_error(HTTPStatus.NOT_FOUND, "Endpoint POST nao encontrado")
+
+
+def start_server(open_browser: bool = True, port: int = PORT) -> None:
+    engine.init_db()
+    counts = engine.load_json_cards_into_db()
+    stats = engine.get_dashboard_stats()
+    # Garante que os alertas agendados do Windows estejam sincronizados
+    alertas_windows.configure_scheduled_tasks(stats["alert_times"], stats["alerts_enabled"])
+
+    url = f"http://{HOST}:{port}"
+    print("=" * 68)
+    print("  SNIPER DE LACUNAS — CÂMARA DOS DEPUTADOS (PROVA: 17/01/2027)")
+    print(f"  Cartões carregados -> RICD: {counts.get('ricd', 0)} | Fala & IA: {counts.get('fala_ia', 0)}")
+    print(f"  Acesse localmente: {url}")
+    print("  (Mantenha esta janela aberta enquanto joga. Ctrl+C para encerrar.)")
+    print("=" * 68)
+
+    httpd = ThreadingHTTPServer((HOST, port), SniperRequestHandler)
+    if open_browser:
+        threading.Timer(0.45, lambda: webbrowser.open(url)).start()
+
+    try:
+        httpd.serve_forever()
+    except KeyboardInterrupt:
+        print("\nEncerrando servidor local Sniper de Lacunas...")
+        httpd.server_close()
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--no-browser", action="store_true", help="Inicia sem abrir navegador automaticamente")
+    parser.add_argument("--port", type=int, default=PORT)
+    args = parser.parse_args()
+    start_server(open_browser=not args.no_browser, port=args.port)

@@ -1,0 +1,18 @@
+# Ambiente Python local (cada PC usa ou cria o seu)
+.venv/
+__pycache__/
+*.py[cod]
+
+# Bancos de dados locais de cada usuário (nunca sobrescreve o progresso da Carla ou do Evans!)
+*.db
+*.db-wal
+*.db-shm
+usuarios/*.db
+usuarios/*.db-wal
+usuarios/*.db-shm
+usuarios/usuario_ativo.json
+
+# Arquivos temporários do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
