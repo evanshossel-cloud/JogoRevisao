@@ -142,6 +142,34 @@ class SniperRequestHandler(BaseHTTPRequestHandler):
         raw = self.rfile.read(length).decode("utf-8")
         return json.loads(raw) if raw else {}
 
+    def do_HEAD(self) -> None:
+        parsed = urllib.parse.urlparse(self.path)
+        path = urllib.parse.unquote(parsed.path)
+        if path.startswith("/materiais/"):
+            rel_name = path[len("/materiais/") :]
+            target = (MATERIAIS_DIR / rel_name).resolve()
+            if MATERIAIS_DIR.resolve() not in target.parents or not target.is_file():
+                self.send_error(HTTPStatus.NOT_FOUND)
+                return
+            self.send_response(HTTPStatus.OK)
+            self.send_header("Content-Type", "application/pdf")
+            self.send_header("Content-Length", str(target.stat().st_size))
+            self.send_header("Accept-Ranges", "bytes")
+            self.send_header("Content-Disposition", "inline")
+            self.end_headers()
+            return
+        rel = "index.html" if path in ("/", "/index.html") else path.lstrip("/")
+        cand = (STATIC_DIR / rel).resolve()
+        if STATIC_DIR.resolve() in cand.parents and cand.is_file():
+            mimetypes.add_type("application/javascript", ".mjs")
+            ctype = "application/javascript" if str(cand).lower().endswith(".mjs") else (mimetypes.guess_type(str(cand))[0] or "application/octet-stream")
+            self.send_response(HTTPStatus.OK)
+            self.send_header("Content-Type", ctype)
+            self.send_header("Content-Length", str(cand.stat().st_size))
+            self.end_headers()
+            return
+        self.send_error(HTTPStatus.NOT_FOUND)
+
     def do_GET(self) -> None:
         self._bind_request_user()
         path, qs = self._resolve_api_path()
