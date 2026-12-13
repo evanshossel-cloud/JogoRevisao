@@ -1,9 +1,8 @@
 # -*- coding: utf-8 -*-
 """
 Script de build para a Vercel:
-Copia static/* -> public/ e Materiais/*.pdf -> public/materiais/
-para que a interface e todos os PDFs (inclusive os > 25 MB) sejam servidos
-diretamente pela CDN estática da Vercel com suporte a #page=N, sem duplicar arquivos no Git.
+Copia static/* (incluindo subpastas como vendor/pdfjs/) -> public/
+e Materiais/*.pdf -> public/materiais/ para entrega via CDN estática da Vercel.
 """
 from pathlib import Path
 import shutil
@@ -24,6 +23,8 @@ def main() -> None:
     for item in STATIC_DIR.iterdir():
         if item.is_file():
             shutil.copy2(item, PUBLIC_DIR / item.name)
+        elif item.is_dir():
+            shutil.copytree(item, PUBLIC_DIR / item.name, dirs_exist_ok=True)
 
     if MATERIAIS_DIR.exists():
         for pdf in MATERIAIS_DIR.iterdir():
@@ -32,7 +33,7 @@ def main() -> None:
 
     print(
         f"[build_vercel] public/ pronto: "
-        f"{len(list(PUBLIC_DIR.glob('*')))} itens na raiz, "
+        f"{len(list(PUBLIC_DIR.glob('*')))} entradas na raiz, "
         f"{len(list(PUBLIC_MATERIAIS.glob('*.pdf')))} PDFs em public/materiais/"
     )
 

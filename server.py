@@ -90,15 +90,45 @@ class SniperRequestHandler(BaseHTTPRequestHandler):
         if not file_path.exists() or not file_path.is_file():
             self.send_error(HTTPStatus.NOT_FOUND, "Arquivo nao encontrado")
             return
+        mimetypes.add_type("application/javascript", ".mjs")
         ctype = content_type or mimetypes.guess_type(str(file_path))[0] or "application/octet-stream"
+        if str(file_path).lower().endswith(".mjs"):
+            ctype = "application/javascript"
         if ctype.startswith(("text/", "application/javascript", "application/json")):
             ctype += "; charset=utf-8"
+
+        total_size = file_path.stat().st_size
+        range_hdr = self.headers.get("Range")
+        if inline_pdf and range_hdr and range_hdr.startswith("bytes="):
+            try:
+                spec = range_hdr.split("=", 1)[1].split(",")[0].strip()
+                s_str, e_str = spec.split("-", 1)
+                start = int(s_str) if s_str else max(0, total_size - int(e_str))
+                end = int(e_str) if (s_str and e_str) else (total_size - 1)
+                start = max(0, min(start, total_size - 1))
+                end = max(start, min(end, total_size - 1))
+                length = end - start + 1
+                with file_path.open("rb") as fh:
+                    fh.seek(start)
+                    chunk = fh.read(length)
+                self.send_response(HTTPStatus.PARTIAL_CONTENT)
+                self.send_header("Content-Type", ctype)
+                self.send_header("Accept-Ranges", "bytes")
+                self.send_header("Content-Range", f"bytes {start}-{end}/{total_size}")
+                self.send_header("Content-Length", str(len(chunk)))
+                self.send_header("Content-Disposition", "inline")
+                self.end_headers()
+                self.wfile.write(chunk)
+                return
+            except Exception:
+                pass
 
         data = file_path.read_bytes()
         self.send_response(HTTPStatus.OK)
         self.send_header("Content-Type", ctype)
         self.send_header("Content-Length", str(len(data)))
         if inline_pdf:
+            self.send_header("Accept-Ranges", "bytes")
             self.send_header("Content-Disposition", "inline")
         else:
             self.send_header("Cache-Control", "no-cache")

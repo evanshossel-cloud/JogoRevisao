@@ -421,6 +421,8 @@ def _init_single_user_db(uid: str) -> None:
                 source_pdf TEXT NOT NULL,
                 source_page INTEGER NOT NULL DEFAULT 1,
                 source_ref TEXT NOT NULL DEFAULT '',
+                source_rect_json TEXT NOT NULL DEFAULT '',
+                source_snippet TEXT NOT NULL DEFAULT '',
                 is_hot_update INTEGER NOT NULL DEFAULT 0,
                 created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
             );
@@ -511,6 +513,16 @@ def _init_single_user_db(uid: str) -> None:
             if col_name not in existing_cols:
                 conn.execute(f"ALTER TABLE profile ADD COLUMN {col_name} {col_def};")
 
+        existing_card_cols = {
+            r["name"] for r in conn.execute("PRAGMA table_info(cards)").fetchall()
+        }
+        for c_name, c_def in [
+            ("source_rect_json", "TEXT NOT NULL DEFAULT ''"),
+            ("source_snippet", "TEXT NOT NULL DEFAULT ''"),
+        ]:
+            if c_name not in existing_card_cols:
+                conn.execute(f"ALTER TABLE cards ADD COLUMN {c_name} {c_def};")
+
         cur = conn.execute("SELECT id FROM profile WHERE id = 1").fetchone()
         if not cur:
             conn.execute(
@@ -562,8 +574,8 @@ def _load_cards_into_raw_uid(uid: str) -> Dict[str, int]:
                     INSERT INTO cards (
                         id, subject, module, category, prompt, answer,
                         options_json, explanation, source_pdf, source_page,
-                        source_ref, is_hot_update
-                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                        source_ref, source_rect_json, source_snippet, is_hot_update
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                     ON CONFLICT(id) DO UPDATE SET
                         subject=excluded.subject,
                         module=excluded.module,
@@ -575,6 +587,8 @@ def _load_cards_into_raw_uid(uid: str) -> Dict[str, int]:
                         source_pdf=excluded.source_pdf,
                         source_page=excluded.source_page,
                         source_ref=excluded.source_ref,
+                        source_rect_json=excluded.source_rect_json,
+                        source_snippet=excluded.source_snippet,
                         is_hot_update=excluded.is_hot_update
                     """,
                     (
@@ -589,6 +603,8 @@ def _load_cards_into_raw_uid(uid: str) -> Dict[str, int]:
                         str(item.get("source_pdf", "")).strip(),
                         int(item.get("source_page", 1) or 1),
                         str(item.get("source_ref", "")).strip(),
+                        json.dumps(item.get("source_rect") or []),
+                        str(item.get("source_snippet", "")).strip(),
                         1 if item.get("is_hot_update") else 0,
                     ),
                 )
@@ -783,6 +799,11 @@ def serialize_card(row: sqlite3.Row, phase_tag: str = "") -> Dict[str, Any]:
     opts = json.loads(row["options_json"])
     shuffled = list(opts)
     random.shuffle(shuffled)
+    raw_rect = row["source_rect_json"] if "source_rect_json" in row.keys() else ""
+    try:
+        parsed_rect = json.loads(raw_rect) if raw_rect else None
+    except Exception:
+        parsed_rect = None
     return {
         "id": row["id"],
         "subject": row["subject"],
@@ -795,6 +816,8 @@ def serialize_card(row: sqlite3.Row, phase_tag: str = "") -> Dict[str, Any]:
         "source_pdf": row["source_pdf"],
         "source_page": row["source_page"],
         "source_ref": row["source_ref"],
+        "source_rect": parsed_rect if (isinstance(parsed_rect, list) and len(parsed_rect) == 4) else None,
+        "source_snippet": (row["source_snippet"] if "source_snippet" in row.keys() else "") or "",
         "is_hot_update": bool(row["is_hot_update"]),
         "box": row["box"],
         "reps": row["reps"],

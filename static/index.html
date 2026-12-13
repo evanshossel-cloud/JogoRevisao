@@ -598,19 +598,40 @@
   <!-- Toast interno discreto -->
   <div id="app-toast" class="app-toast" role="status" aria-live="polite" hidden></div>
 
-  <!-- Modal Nativo para Visualização do PDF Original na Página Exata -->
+  <!-- Modal Nativo para Visualização do PDF Original na Página e Local Exatos -->
   <dialog id="pdf-dialog" class="pdf-dialog" closedby="any" aria-labelledby="pdf-title">
     <div class="pdf-dialog-inner">
       <div class="pdf-dialog-head">
-        <h1 id="pdf-title">📖 Fonte Original no PDF</h1>
+        <div class="pdf-title-col">
+          <h1 id="pdf-title">📖 Fonte Original na Apostila</h1>
+          <p class="pdf-snippet-line" id="pdf-snippet-bar" hidden></p>
+        </div>
         <div class="pdf-head-btns">
-          <a id="pdf-external-link" href="#" target="_blank" rel="noopener" class="btn ghost sm">Abrir em Nova Aba ↗</a>
+          <div class="pdf-nav-group" role="group" aria-label="Navegação de páginas e zoom do PDF">
+            <button type="button" class="btn ghost sm pdf-ctrl-btn" id="btn-pdf-prev" title="Página anterior (←)">◀</button>
+            <span class="mono pdf-page-ind" id="pdf-page-indicator">Pág. 1 / 1</span>
+            <button type="button" class="btn ghost sm pdf-ctrl-btn" id="btn-pdf-next" title="Próxima página (→)">▶</button>
+            <button type="button" class="btn ghost sm pdf-ctrl-btn" id="btn-pdf-focus-spot" title="Voltar e centralizar no trecho exato desta pergunta">🎯 Ir ao Trecho</button>
+            <button type="button" class="btn ghost sm pdf-ctrl-btn" id="btn-pdf-zoom-out" title="Reduzir zoom">−</button>
+            <button type="button" class="btn ghost sm pdf-ctrl-btn" id="btn-pdf-zoom-in" title="Aumentar zoom">+</button>
+          </div>
+          <a id="pdf-external-link" href="#" target="_blank" rel="noopener" class="btn ghost sm">Abrir PDF ↗</a>
           <form method="dialog">
             <button type="submit" class="icon-btn" value="close" aria-label="Fechar visualizador de PDF">✕</button>
           </form>
         </div>
       </div>
-      <iframe id="pdf-iframe" title="Página exata do PDF original" class="pdf-frame"></iframe>
+
+      <div id="pdf-scroll-viewport" class="pdf-scroll-viewport">
+        <div id="pdf-loading-state" class="pdf-loading-state" hidden>⏳ Abrindo página e localizando trecho exato na apostila...</div>
+        <div id="pdf-page-stage" class="pdf-page-stage">
+          <canvas id="pdf-canvas" class="pdf-canvas"></canvas>
+          <div id="pdf-highlight-box" class="pdf-highlight-box" hidden>
+            <span class="pdf-highlight-badge">🎯 Trecho desta questão</span>
+          </div>
+        </div>
+        <div id="pdf-fallback-wrap" class="pdf-fallback-wrap" hidden></div>
+      </div>
     </div>
   </dialog>
 

@@ -14,9 +14,16 @@
     ],
     "explanation": "Amostragem discretiza o tempo (medições por segundo, em Hz ou kHz), enquanto a quantização (profundidade de bits) discretiza a amplitude de cada amostra.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 17,
-    "source_ref": "Apostila Definitiva, Cap. 1.1 (p. 17 e 25)",
-    "is_hot_update": false
+    "source_page": 14,
+    "source_ref": "Apostila Definitiva, Cap. 1.1",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.4093,
+      0.8946,
+      0.5333
+    ],
+    "source_snippet": "Taxa de amostragem (Hz) é quantas medições por segundo são feitas. Pelo critério de Nyquist, uma taxa fs representa frequências até cerca de fs/2. Por isso 16 kHz cobre até ~8 kHz, onde está a..."
   },
   {
     "id": "fala-c01-002",
@@ -34,8 +41,15 @@
     "explanation": "Quantizar é arredondar a amplitude medida em cada amostra para um dos níveis definidos pela profundidade de bits (ex.: 16 bits ou 24 bits).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 25,
-    "source_ref": "Apostila Definitiva, Cap. 1.1 — Flashcards (p. 25)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 1.1 — Flashcards",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1184,
+      0.4357,
+      0.7529,
+      0.4828
+    ],
+    "source_snippet": "Taxa de amostragem Medições do sinal por segundo (Hz). Quantização Arredondamento de cada amostra para um nível (bits)."
   },
   {
     "id": "fala-c01-003",
@@ -52,9 +66,16 @@
     ],
     "explanation": "Pelo teorema de Nyquist, uma taxa de amostragem fs representa frequências até metade de seu valor (fs/2). Logo, 16 kHz representa até cerca de 8 kHz, faixa suficiente para a inteligibilidade da fala humana.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 24,
-    "source_ref": "Apostila Definitiva, Cap. 1 — Bateria 1.2 (p. 24–25)",
-    "is_hot_update": true
+    "source_page": 14,
+    "source_ref": "Apostila Definitiva, Cap. 1 — Bateria 1.2",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1098,
+      0.4093,
+      0.892,
+      0.4714
+    ],
+    "source_snippet": "Taxa de amostragem (Hz) é quantas medições por segundo são feitas. Pelo critério de Nyquist, uma taxa fs representa frequências até cerca de fs/2. Por isso 16 kHz cobre até ~8 kHz, onde está a..."
   },
   {
     "id": "fala-c01-004",
@@ -72,8 +93,15 @@
     "explanation": "Taxa de bits PCM = 16.000 amostras/s × 16 bits × 1 canal = 256.000 bit/s = 256 kbit/s.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 14,
-    "source_ref": "Apostila Definitiva, Tabela 4 (p. 14) e Bateria 1.3 (p. 24)",
-    "is_hot_update": true
+    "source_ref": "Apostila Definitiva, Tabela 4 e Bateria 1.3",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1184,
+      0.794,
+      0.8589,
+      0.8547
+    ],
+    "source_snippet": "Cálculo 16.000 × 16 × 1 = 256.000 bits/s = 256 kbit/s ≈ 32 kB por segundo ≈ 115 MB por hora. Interpretação Uma sessão de 4 horas, mono, 16 kHz/16 bits, ocupa ≈ 460 MB sem compressão."
   },
   {
     "id": "fala-c01-005",
@@ -90,9 +118,16 @@
     ],
     "explanation": "Cálculo da revisão D+1 do Cap. 1: 48 kHz × 24 bits × 2 canais = 48 × 48 = 2.304 kbit/s (2,304 Mbit/s).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 14,
-    "source_ref": "Apostila Definitiva, Tabela 4 (p. 14) e Tarefa D+1 (p. 25)",
-    "is_hot_update": false
+    "source_page": 16,
+    "source_ref": "Apostila Definitiva, Tabela 4 e Tarefa D+1",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.673,
+      0.8685,
+      0.788
+    ],
+    "source_snippet": "LABORATÓRIO · Exemplo resolvido / mini laboratório Situação: Uma gravação de audiência pública, estéreo, 48 kHz, 24 bits, dura 2 horas. Qual a taxa de bits e o tamanho aproximado? Solução: 48...."
   },
   {
     "id": "fala-c01-006",
@@ -110,8 +145,15 @@
     "explanation": "O que não foi captado ou foi descartado em compressão com perdas não volta ao converter para contêiner sem compressão (WAV/PCM) — Simulado item 02.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 17,
-    "source_ref": "Apostila Definitiva, Cap. 1.1 (p. 17) e Simulado item 02 (p. 167)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 1.1 e Simulado item 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.0844,
+      0.8572,
+      0.1433
+    ],
+    "source_snippet": "QUESTÃO · Questão autoral C/E Converter um arquivo MP3 de baixa qualidade para WAV de 48 kHz recupera as frequências descartadas na compressão original."
   },
   {
     "id": "fala-c01-007",
@@ -128,9 +170,16 @@
     ],
     "explanation": "O espectrograma mostra a distribuição de energia nas frequências ao longo do tempo; é uma representação acústica de entrada do modelo, não a transcrição.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 20,
-    "source_ref": "Apostila Definitiva, Cap. 1.2 (p. 20 e 25)",
-    "is_hot_update": false
+    "source_page": 17,
+    "source_ref": "Apostila Definitiva, Cap. 1.2",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1527,
+      0.5226,
+      0.6023,
+      0.5877
+    ],
+    "source_snippet": "Ler uma forma de onda (tempo × amplitude) • Ler um espectrograma (tempo × frequência × energia) • Explicar por que modelos usam espectrogramas"
   },
   {
     "id": "fala-c01-008",
@@ -148,8 +197,15 @@
     "explanation": "Como log10(100) = 2, temos SNR = 10 × 2 = 20 dB (pegadinha clássica da Bateria 1.4, que afirma erroneamente ser 100 dB). Quando Psinal/Pruído = 10, SNR = 10 dB; quando é 1.000, SNR = 30 dB.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 22,
-    "source_ref": "Apostila Definitiva, Tabela 5 (p. 22) e Bateria 1.4 (p. 24)",
-    "is_hot_update": true
+    "source_ref": "Apostila Definitiva, Tabela 5 e Bateria 1.4",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1098,
+      0.0999,
+      0.8905,
+      0.162
+    ],
+    "source_snippet": "Relação sinal-ruído (SNR) compara a potência da fala com a do ruído, em decibéis: SNR(dB) = 10·log10(Psinal/Pruído). Se a fala tem potência 100 vezes maior que o ruído, SNR = 10·log10(100) = 2..."
   },
   {
     "id": "fala-c01-009",
@@ -166,9 +222,16 @@
     ],
     "explanation": "SNR = 10 × log10(10) = 10 × 1 = 10 dB (item 03 do Simulado Final).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 167,
-    "source_ref": "Apostila Definitiva, Tabela 5 (p. 22) e Simulado item 03 (p. 167)",
-    "is_hot_update": false
+    "source_page": 22,
+    "source_ref": "Apostila Definitiva, Tabela 5 e Simulado item 03",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.0999,
+      0.8905,
+      0.162
+    ],
+    "source_snippet": "Relação sinal-ruído (SNR) compara a potência da fala com a do ruído, em decibéis: SNR(dB) = 10·log10(Psinal/Pruído). Se a fala tem potência 100 vezes maior que o ruído, SNR = 10·log10(100) = 2..."
   },
   {
     "id": "fala-c01-010",
@@ -185,9 +248,16 @@
     ],
     "explanation": "Clipping ceifa os picos da onda durante a gravação; reduzir ou aumentar o volume após a gravação altera fala e ruído/corte na mesma proporção sem restaurar a informação perdida.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 24,
-    "source_ref": "Apostila Definitiva, Cap. 1.3 (p. 24–25) e Lab Exp. 4 (p. 162)",
-    "is_hot_update": false
+    "source_page": 23,
+    "source_ref": "Apostila Definitiva, Cap. 1.3 e Lab Exp. 4",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1184,
+      0.5304,
+      0.757,
+      0.5775
+    ],
+    "source_snippet": "O que é Clipping: corte da amplitude acima do limite, gerando distorção O que não é Não é volume baixo nem ruído de fundo"
   },
   {
     "id": "fala-c01-011",
@@ -205,8 +275,15 @@
     "explanation": "Questão autoral do Cap. 1 (p. 24): amplificar um áudio já gravado multiplica sinal e ruído pelo mesmo fator, mantendo a razão Psinal/Pruído e a SNR inalteradas.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 24,
-    "source_ref": "Apostila Definitiva, Cap. 1.3 — Questão C/E (p. 24)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 1.3 — Questão C/E",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.0844,
+      0.8572,
+      0.165
+    ],
+    "source_snippet": "QUESTÃO · Questão autoral C/E Aumentar o volume de uma gravação já feita eleva a relação sinal-ruído, pois a fala fica mais alta. Gabarito: ERRADO. Amplificar eleva fala e ruído na mesma propo..."
   },
   {
     "id": "fala-c01-012",
@@ -224,8 +301,15 @@
     "explanation": "Erro clássico destacado na Revisão de 1 minuto (p. 24) e Lab Exp. 2 (p. 162): problema acústico exige melhoria na captação/microfone individual, não lista de vocabulário.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 24,
-    "source_ref": "Apostila Definitiva, Cap. 1.3 (p. 24) e Lab Exp. 2–3 (p. 162)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 1.3 e Lab Exp. 2–3",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.1949,
+      0.7688,
+      0.2582
+    ],
+    "source_snippet": "LEMBRE-SE · Revisão de um minuto Memorize: Ruído ≠ reverberação ≠ clipping ≠ sobreposição. SNR em dB. Erro mais comum: Tentar resolver problema acústico com ajuste de vocabulário."
   },
   {
     "id": "fala-c02-001",
@@ -242,9 +326,16 @@
     ],
     "explanation": "A saída do ASR é sempre uma hipótese probabilística ('o que provavelmente foi dito'), não verdade garantida nem identificação de autoria.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 28,
-    "source_ref": "Apostila Definitiva, Cap. 2.1 (p. 28 e 31)",
-    "is_hot_update": false
+    "source_page": 29,
+    "source_ref": "Apostila Definitiva, Cap. 2.1",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.4203,
+      0.8847,
+      0.526
+    ],
+    "source_snippet": "resumo (seleciona e condensa). No pipeline clássico, modelo acústico, léxico de pronúncia e modelo de linguagem são componentes separados, combinados por um decodificador. A saída é uma hipóte..."
   },
   {
     "id": "fala-c02-002",
@@ -261,9 +352,16 @@
     ],
     "explanation": "ASR converte áudio em texto; TTS (síntese de voz) realiza o sentido oposto: texto → fala (pegadinha do Simulado item 06).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 167,
-    "source_ref": "Apostila Definitiva, Cap. 2.1 (p. 28) e Simulado item 06 (p. 167)",
-    "is_hot_update": false
+    "source_page": 29,
+    "source_ref": "Apostila Definitiva, Cap. 2.1 e Simulado item 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.402,
+      0.8847,
+      0.5077
+    ],
+    "source_snippet": "ASR ≠ TTS (text-to-speech, que faz o caminho inverso). ASR ≠ tradução (muda de língua) ≠ resumo (seleciona e condensa). No pipeline clássico, modelo acústico, léxico de pronúncia e modelo de l..."
   },
   {
     "id": "fala-c02-003",
@@ -280,9 +378,16 @@
     ],
     "explanation": "N é sempre o total de palavras da referência humana normalizada. Se o ASR inserir muitas palavras extras (I grande), (S+D+I)/N supera 100%.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 34,
-    "source_ref": "Apostila Definitiva, Tabela 6 (p. 33–34) e Glossário (p. 174)",
-    "is_hot_update": true
+    "source_page": 33,
+    "source_ref": "Apostila Definitiva, Tabela 6 e Glossário",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1184,
+      0.1976,
+      0.8837,
+      0.2719
+    ],
+    "source_snippet": "Símbolos S = substituições (palavra trocada); D = deleções (palavra da referência que sumiu); I = inserções (palavra que não existe na referência); N = número de palavras da REFERÊNCIA Fórmula..."
   },
   {
     "id": "fala-c02-004",
@@ -299,9 +404,16 @@
     ],
     "explanation": "WER = (2 + 1 + 1) / 10 = 4 / 10 = 40% (Simulado Final item 08).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 167,
-    "source_ref": "Apostila Definitiva, Cap. 2.2 (p. 32) e Simulado item 08 (p. 167)",
-    "is_hot_update": false
+    "source_page": 32,
+    "source_ref": "Apostila Definitiva, Cap. 2.2 e Simulado item 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.3898,
+      0.8762,
+      0.4832
+    ],
+    "source_snippet": "EXEMPLO PARLAMENTAR Referência: “a comissão aprovou o requerimento” (5 palavras). Hipótese: “a comissão aprovou requerimento hoje”. Houve 1 deleção (“o”) e 1 inserção (“hoje”): WER = 2/5 = 40%..."
   },
   {
     "id": "fala-c02-005",
@@ -319,8 +431,15 @@
     "explanation": "Exemplo parlamentar da p. 32: S=0, D=1 ('o'), I=1 ('hoje'), N=5 → WER = (0+1+1)/5 = 2/5 = 40%.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 32,
-    "source_ref": "Apostila Definitiva, Cap. 2.2 — Exemplo Parlamentar (p. 32)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 2.2 — Exemplo Parlamentar",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.3898,
+      0.8762,
+      0.4832
+    ],
+    "source_snippet": "EXEMPLO PARLAMENTAR Referência: “a comissão aprovou o requerimento” (5 palavras). Hipótese: “a comissão aprovou requerimento hoje”. Houve 1 deleção (“o”) e 1 inserção (“hoje”): WER = 2/5 = 40%..."
   },
   {
     "id": "fala-c02-006",
@@ -338,8 +457,15 @@
     "explanation": "O WER conta edições lexicais com peso idêntico; duas transcrições com mesmo WER podem ter impactos completamente distintos no registro parlamentar.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 32,
-    "source_ref": "Apostila Definitiva, Cap. 2.2 (p. 32) e Gran Resumo (p. 47)",
-    "is_hot_update": true
+    "source_ref": "Apostila Definitiva, Cap. 2.2 e Gran Resumo",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1298,
+      0.0844,
+      0.8638,
+      0.2322
+    ],
+    "source_snippet": "EM PALAVRAS SIMPLES É a “nota de erros” da transcrição: quanto menor, melhor. Mas ela conta todos os erros com o mesmo peso — trocar “o” por “a” vale o mesmo que trocar “aprovou” por “rejeitou..."
   },
   {
     "id": "fala-c02-007",
@@ -357,8 +483,15 @@
     "explanation": "CER mede a taxa de erro em nível de caractere; no Lab Exp. 7 (p. 162), errar 1 letra numa palavra de 7 caracteres gera WER de 100% na palavra, mas CER de 1/7 ≈ 14%.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 36,
-    "source_ref": "Apostila Definitiva, Cap. 2.3 (p. 36–38) e Glossário (p. 174)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 2.3 e Glossário",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.3215,
+      0.8685,
+      0.3653
+    ],
+    "source_snippet": "CER (Character Error Rate) usa a mesma fórmula do WER em nível de caractere; é útil para nomes, siglas e línguas sem separação clara por espaços."
   },
   {
     "id": "fala-c02-008",
@@ -376,8 +509,15 @@
     "explanation": "T_proc = 30 min e T_áudio = 120 min → RTF = 30 / 120 = 0,25 (4 vezes mais rápido que a duração do áudio — Simulado item 10).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 36,
-    "source_ref": "Apostila Definitiva, Tabela 7 (p. 36) e Simulado item 10 (p. 167)",
-    "is_hot_update": true
+    "source_ref": "Apostila Definitiva, Tabela 7 e Simulado item 10",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1098,
+      0.4945,
+      0.5986,
+      0.5414
+    ],
+    "source_snippet": "Fórmula, passo a passo Tabela 7 — Fórmula — RTF – Real-Time Factor (fator de tempo real)"
   },
   {
     "id": "fala-c02-009",
@@ -395,8 +535,15 @@
     "explanation": "Exemplo trabalhado na Tabela 7 (p. 36): RTF = 130 s / 240 s ≈ 0,54 (pouco mais da metade da duração do áudio).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 36,
-    "source_ref": "Apostila Definitiva, Cap. 2.3 — Tabela 7 (p. 36) e Caso Real (p. 160)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 2.3 — Tabela 7 e Caso Real",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1184,
+      0.6634,
+      0.734,
+      0.7106
+    ],
+    "source_snippet": "Exemplo Fragmento de 4 min (240 s) processado em 2 min 10 s (130 s). Cálculo RTF = 130 / 240 ≈ 0,54."
   },
   {
     "id": "fala-c02-010",
@@ -413,9 +560,16 @@
     ],
     "explanation": "Pegadinha CEBRASPE da p. 36–37: RTF mede vazão média de processamento; latência mede o atraso até um evento (1ª hipótese ou estabilização).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 37,
-    "source_ref": "Apostila Definitiva, Cap. 2.3 — Não Confunda (p. 37)",
-    "is_hot_update": true
+    "source_page": 36,
+    "source_ref": "Apostila Definitiva, Cap. 2.3 — Não Confunda",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1184,
+      0.7747,
+      0.7331,
+      0.8219
+    ],
+    "source_snippet": "Leitura incorreta “RTF 0,54 garante legenda ao vivo com 0,54 s de atraso.” Pegadinha CEBRASPE “RTF menor que 1 implica latência imperceptível” — ERRADO."
   },
   {
     "id": "fala-c02-011",
@@ -433,8 +587,15 @@
     "explanation": "O percentil P95 evidencia a cauda de piores atrasos que a média aritmética esconde (Cap. 2.3, p. 36 e Cap. 7, p. 99).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 36,
-    "source_ref": "Apostila Definitiva, Cap. 2.3 (p. 36) e Cap. 7 (p. 99)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 2.3 e Cap. 7",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.3651,
+      0.8838,
+      0.4891
+    ],
+    "source_snippet": "RTF (Real-Time Factor) = tempo de processamento ÷ duração do áudio. RTF < 1 significa processar mais rápido que o tempo real, mas não diz quando a primeira palavra aparece. Latência é o atraso..."
   },
   {
     "id": "fala-c02-012",
@@ -451,9 +612,16 @@
     ],
     "explanation": "Confiança ≠ certeza (p. 36–38 e Lab Exp. 18, p. 161): modelos neurais podem atribuir confiança altíssima a erros graves em nomes próprios, números e negações.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 38,
-    "source_ref": "Apostila Definitiva, Cap. 2.3 (p. 38) e Lab Exp. 18 (p. 161)",
-    "is_hot_update": false
+    "source_page": 161,
+    "source_ref": "Apostila Definitiva, Cap. 2.3 e Lab Exp. 18",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1184,
+      0.4105,
+      0.6414,
+      0.4438
+    ],
+    "source_snippet": "18 Revisão humana SIMULAÇÃO DIDÁTICA Confiança 0,96 em “Deputada Ana Bezerro”."
   },
   {
     "id": "fala-c03-001",
@@ -470,9 +638,16 @@
     ],
     "explanation": "Modelos end-to-end mapeiam características acústicas em tokens textuais numa arquitetura integrada, embora NÃO eliminem pré-processamento, diarização, normalização ou revisão humana.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 44,
-    "source_ref": "Apostila Definitiva, Cap. 3.1 (p. 42–44) e Gran Resumo (p. 46)",
-    "is_hot_update": false
+    "source_page": 41,
+    "source_ref": "Apostila Definitiva, Cap. 3.1 e Gran Resumo",
+    "is_hot_update": false,
+    "source_rect": [
+      0.2667,
+      0.7872,
+      0.7322,
+      0.8099
+    ],
+    "source_snippet": "Figura 3.1 — Pipeline end-to-end: uma rede aprende o caminho todo"
   },
   {
     "id": "fala-c03-002",
@@ -489,9 +664,16 @@
     ],
     "explanation": "O CTC introduz o token blank (que não é silêncio acústico!), soma todos os alinhamentos possíveis e colapsa letras repetidas não separadas por blank (ex.: 'A A ε A' → 'AA').",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 44,
-    "source_ref": "Apostila Definitiva, Cap. 3.1 (p. 44) e Glossário (p. 174)",
-    "is_hot_update": true
+    "source_page": 42,
+    "source_ref": "Apostila Definitiva, Cap. 3.1 e Glossário",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1298,
+      0.3629,
+      0.8448,
+      0.4391
+    ],
+    "source_snippet": "ENTENDA EM 60 SEGUNDOS End-to-end é treinar uma única rede para ir do áudio ao texto, em vez de montar peças separadas. O desafio é o alinhamento: há muitos quadros de áudio e poucas letras. O..."
   },
   {
     "id": "fala-c03-003",
@@ -508,9 +690,16 @@
     ],
     "explanation": "No CTC, 'A A' consecutivos colapsam em um único 'A', enquanto o blank ε separa a repetição legítima seguinte, resultando em 'AA' (p. 44).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 44,
-    "source_ref": "Apostila Definitiva, Cap. 3.1 — Revisão de 1 minuto (p. 44)",
-    "is_hot_update": false
+    "source_page": 43,
+    "source_ref": "Apostila Definitiva, Cap. 3.1 — Revisão de 1 minuto",
+    "is_hot_update": false,
+    "source_rect": [
+      0.3793,
+      0.2308,
+      0.95,
+      0.3028
+    ],
+    "source_snippet": "e remove blanks"
   },
   {
     "id": "fala-c03-004",
@@ -527,9 +716,16 @@
     ],
     "explanation": "O Transducer (RNN-T / Conformer-T) supera a independência condicional do CTC ao considerar o histórico de tokens na rede de predição e emitir símbolos de forma incremental ('escreve enquanto ouve').",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 48,
-    "source_ref": "Apostila Definitiva, Cap. 3.2 (p. 45–48 e 56)",
-    "is_hot_update": true
+    "source_page": 174,
+    "source_ref": "Apostila Definitiva, Cap. 3.2",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1184,
+      0.4975,
+      0.7816,
+      0.5293
+    ],
+    "source_snippet": "RNN-T Recurrent Neural Network Transducer — transdutor Escreve enquanto ouve. Encoder + rede de predição +"
   },
   {
     "id": "fala-c03-005",
@@ -546,9 +742,16 @@
     ],
     "explanation": "O texto é segmentado em tokens, cada token recebe um índice inteiro no vocabulário (ID), que busca um vetor denso (embedding) somado à codificação posicional antes das camadas de atenção.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 52,
-    "source_ref": "Apostila Definitiva, Cap. 3.3 (p. 52) e Glossário (p. 175)",
-    "is_hot_update": false
+    "source_page": 49,
+    "source_ref": "Apostila Definitiva, Cap. 3.3 e Glossário",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.6826,
+      0.8805,
+      0.7882
+    ],
+    "source_snippet": "Token ≠ palavra: pode ser parte de palavra (subpalavra). ID ≠ embedding: o ID é só um índice inteiro; o embedding é o vetor de números reais associado a ele. Embedding inicial ≠ representação..."
   },
   {
     "id": "fala-c03-006",
@@ -566,8 +769,15 @@
     "explanation": "Muito usada em codificadores modernos de fala, a Conformer combina a captura global da atenção do Transformer com a sensibilidade local das convoluções.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 55,
-    "source_ref": "Apostila Definitiva, Cap. 3.4 (p. 52–56) e Glossário (p. 175)",
-    "is_hot_update": true
+    "source_ref": "Apostila Definitiva, Cap. 3.4 e Glossário",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1298,
+      0.0844,
+      0.883,
+      0.1433
+    ],
+    "source_snippet": "QUESTÃO · Questão autoral C/E O Conformer combina autoatenção e convolução para capturar dependências globais e padrões locais da fala."
   },
   {
     "id": "fala-c03-007",
@@ -584,9 +794,16 @@
     ],
     "explanation": "O pré-treino autossupervisionado aprende representações a partir do próprio áudio bruto sem transcrição humana prévia e depois recebe fine-tuning com menos horas rotuladas.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 55,
-    "source_ref": "Apostila Definitiva, Cap. 3.4 (p. 55–56)",
-    "is_hot_update": false
+    "source_page": 52,
+    "source_ref": "Apostila Definitiva, Cap. 3.4",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1527,
+      0.5221,
+      0.6728,
+      0.5877
+    ],
+    "source_snippet": "• Explicar o que o Conformer combina • Entender o pré-treinamento autossupervisionado (wav2vec 2.0) •"
   },
   {
     "id": "fala-c04-001",
@@ -603,9 +820,16 @@
     ],
     "explanation": "Na cascata, o LLM só enxerga o texto já transcrito pelo ASR (perdendo entonação/pausas e herdando erros do ASR); no áudio nativo, o áudio entra diretamente no modelo multimodal.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 61,
-    "source_ref": "Apostila Definitiva, Cap. 4.1 (p. 58–63) e Gran (p. 10–12)",
-    "is_hot_update": false
+    "source_page": 58,
+    "source_ref": "Apostila Definitiva, Cap. 4.1 e Gran",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.2167,
+      0.8706,
+      0.6594
+    ],
+    "source_snippet": "CONCEITO · Por que este capítulo importa Expressão moderna do edital. A pegadinha provável é tratar “multimodal” como simples encadeamento de ferramentas ou atribuir a esses modelos fidelidade..."
   },
   {
     "id": "fala-c04-002",
@@ -622,9 +846,16 @@
     ],
     "explanation": "Questão 001 do Gran (p. 48) e Cap. 4 da Apostila (p. 61–63): transcrever, responder sobre o áudio e resumir são produtos distintos; LLMs de áudio nativo também sofrem risco de alucinação fluente e baixa auditabilidade sem âncoras temporais.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
-    "source_page": 48,
-    "source_ref": "Gran Cursos (p. 46 e Exercício 001, p. 48) · Apostila Cap. 4 (p. 61)",
-    "is_hot_update": true
+    "source_page": 12,
+    "source_ref": "Gran Cursos · Apostila Cap. 4",
+    "is_hot_update": true,
+    "source_rect": [
+      0.073,
+      0.2808,
+      0.9318,
+      0.4532
+    ],
+    "source_snippet": "ideias; a tarefa de transcrever exige correspondência detalhada com a gravação. Por isso, uma instrução como “explique o que aconteceu” não deve ser tratada como equivalente a “registre integr..."
   },
   {
     "id": "fala-c04-003",
@@ -642,8 +873,15 @@
     "explanation": "Um LLM pode produzir texto bem escrito contendo palavras ou decisões que ninguém pronunciou; para registro parlamentar, só vale o que se comprova com trecho, áudio e tempo.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 63,
-    "source_ref": "Apostila Definitiva, Cap. 4 — Flashcards (p. 63) e Gran (p. 5)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 4 — Flashcards e Gran",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1184,
+      0.2033,
+      0.6664,
+      0.2504
+    ],
+    "source_snippet": "Cascata ASR → texto → LLM. Risco central Alucinação fluente e baixa auditabilidade."
   },
   {
     "id": "fala-c05-001",
@@ -660,9 +898,16 @@
     ],
     "explanation": "O VAD responde 'há fala neste intervalo?'; erros no VAD causam falso alarme (ruído tratado como fala) ou fala perdida no cálculo do DER.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 67,
-    "source_ref": "Apostila Definitiva, Cap. 5.1 (p. 64–67) e Glossário (p. 174)",
-    "is_hot_update": false
+    "source_page": 65,
+    "source_ref": "Apostila Definitiva, Cap. 5.1 e Glossário",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.873,
+      0.8202,
+      0.9168
+    ],
+    "source_snippet": "VAD (Voice Activity Detection) decide fala × não fala. Segmentação divide em trechos. Diarização agrupa trechos por locutor, gerando rótulos anônimos."
   },
   {
     "id": "fala-c05-002",
@@ -679,9 +924,16 @@
     ],
     "explanation": "A diarização particiona o áudio por turnos de voz com rótulos genéricos (0 cadastro); descobrir o nome civil real dos oradores exige metadados da sessão, microfone nominal, vídeo ou revisão humana (Gran Ex. 002).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 70,
-    "source_ref": "Apostila Definitiva, Cap. 5.1–5.2 (p. 67–70) e Gran Ex. 002 (p. 48)",
-    "is_hot_update": true
+    "source_page": 73,
+    "source_ref": "Apostila Definitiva, Cap. 5.1–5.2 e Gran Ex. 002",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1098,
+      0.6024,
+      0.8519,
+      0.6462
+    ],
+    "source_snippet": "5.1 [ ] A diarização responde à pergunta “quem falou quando”, podendo produzir rótulos anônimos como Locutor 1 e Locutor 2."
   },
   {
     "id": "fala-c05-003",
@@ -699,8 +951,15 @@
     "explanation": "Regra de ouro da p. 69–70: Diarização = 0 cadastro (rótulos anônimos); Verificação = 1:1 (confirma identidade alegada); Identificação = 1:N (busca entre várias vozes cadastradas).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 70,
-    "source_ref": "Apostila Definitiva, Cap. 5.2 (p. 69–70)",
-    "is_hot_update": true
+    "source_ref": "Apostila Definitiva, Cap. 5.2",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1298,
+      0.2121,
+      0.883,
+      0.2927
+    ],
+    "source_snippet": "QUESTÃO · Questão autoral C/E A verificação de locutor compara a voz de entrada com uma única identidade alegada, ao passo que a identificação a compara com várias identidades cadastradas. Gab..."
   },
   {
     "id": "fala-c05-004",
@@ -717,9 +976,16 @@
     ],
     "explanation": "O DER soma os tempos de Falso Alarme (não fala marcada como fala), Fala Perdida (miss) e Confusão de Locutor (fala atribuída ao orador errado), dividindo pelo tempo de fala de referência.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 71,
-    "source_ref": "Apostila Definitiva, Tabela 8 (p. 71–73) e Glossário (p. 174)",
-    "is_hot_update": true
+    "source_page": 72,
+    "source_ref": "Apostila Definitiva, Tabela 8 e Glossário",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1184,
+      0.0831,
+      0.8803,
+      0.1574
+    ],
+    "source_snippet": "Elemento DER – Diarization Error Rate Símbolos FA = falso alarme (não-fala marcada como fala); FP = fala perdida (fala não detectada); C = confusão (fala atribuída ao locutor errado); T = temp..."
   },
   {
     "id": "fala-c05-005",
@@ -736,9 +1002,16 @@
     ],
     "explanation": "Experimento 9 do Laboratório (p. 162): DER = (7 + 5 + 15) / 100 = 27 / 100 = 27%.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 162,
-    "source_ref": "Apostila Definitiva, Cap. 12 — Lab Experimento 9 (p. 162)",
-    "is_hot_update": false
+    "source_page": 71,
+    "source_ref": "Apostila Definitiva, Cap. 12 — Lab Experimento 9",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.3009,
+      0.8496,
+      0.3771
+    ],
+    "source_snippet": "EXEMPLO PARLAMENTAR Em 100 s de fala de referência, o sistema perdeu 5 s de um aparte, marcou 7 s de aplausos como fala e atribuiu 15 s da Relatora ao Presidente: DER = 27%. As palavras podem..."
   },
   {
     "id": "fala-c05-006",
@@ -755,9 +1028,16 @@
     ],
     "explanation": "Bateria 1.6 (p. 24–25) e Lab Exp. 5 (p. 162): falas simultâneas afetam tanto o texto quanto a diarização; na formatação parlamentar registra-se marcação própria como '(Falas simultâneas.)' e confere-se com vídeo/canais.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 25,
-    "source_ref": "Apostila Definitiva, Bateria 1.6 (p. 25) e Lab Exp. 5 (p. 162)",
-    "is_hot_update": false
+    "source_page": 24,
+    "source_ref": "Apostila Definitiva, Bateria 1.6 e Lab Exp. 5",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.6187,
+      0.8628,
+      0.6625
+    ],
+    "source_snippet": "1.6 [ ] A sobreposição de fala em um único canal pode prejudicar tanto o reconhecimento das palavras quanto a atribuição de autoria."
   },
   {
     "id": "fala-c06-001",
@@ -774,9 +1054,16 @@
     ],
     "explanation": "'Vírgula também é conteúdo' (Cap. 6.1, p. 79 e Lab Exp. 15, p. 161): em ambiguidade como 'não presidente a matéria foi aprovada', só a escuta da prosódia/pausa no áudio decide a pontuação fiel.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 79,
-    "source_ref": "Apostila Definitiva, Cap. 6.1 (p. 77–79) e Lab Exp. 15 (p. 161)",
-    "is_hot_update": false
+    "source_page": 76,
+    "source_ref": "Apostila Definitiva, Cap. 6.1 e Lab Exp. 15",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.2601,
+      0.841,
+      0.8412
+    ],
+    "source_snippet": "CONCEITO · Por que este capítulo importa São as fontes mais visíveis de erro no texto final e onde o vocabulário parlamentar pesa. A pegadinha típica: tratar pontuação automática como neutra o..."
   },
   {
     "id": "fala-c06-002",
@@ -794,8 +1081,15 @@
     "explanation": "A média global pode ocultar viés severo contra determinados grupos (no Caso Real da Câmara, observou-se maior WER para vozes femininas — p. 81 e p. 160).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 81,
-    "source_ref": "Apostila Definitiva, Cap. 6.2 (p. 79–81) e Caso Real Câmara (p. 160)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 6.2 e Caso Real Câmara",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.2118,
+      0.8525,
+      0.3426
+    ],
+    "source_snippet": "Solução: Qual o WER por estrato (região, gênero, tipo de sessão, ruído) e qual o corpus? A média pode esconder 30% em um grupo e 8% em outro. QUESTÃO · Questão autoral C/E Uma taxa média de er..."
   },
   {
     "id": "fala-c06-003",
@@ -812,9 +1106,16 @@
     ],
     "explanation": "O contextual biasing eleva a chance de reconhecimento de termos raros do domínio na decodificação, mas exige teste de casos negativos para evitar falsos positivos.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 84,
-    "source_ref": "Apostila Definitiva, Cap. 6.3 (p. 81–84 e 88)",
-    "is_hot_update": true
+    "source_page": 82,
+    "source_ref": "Apostila Definitiva, Cap. 6.3",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1298,
+      0.1013,
+      0.8648,
+      0.2322
+    ],
+    "source_snippet": "Nomes de parlamentares, municípios, siglas e números de proposições aparecem pouco nos dados gerais. O sistema tende a trocá-los por palavras comuns de som parecido. Contextual biasing aumenta..."
   },
   {
     "id": "fala-c06-004",
@@ -832,8 +1133,15 @@
     "explanation": "Experimento 13 do Laboratório (p. 161) e Flashcards Cap. 6 (p. 88): peso excessivo no biasing pode forçar termos da lista que não foram pronunciados.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 88,
-    "source_ref": "Apostila Definitiva, Cap. 6.3 (p. 84, 88) e Lab Exp. 13 (p. 161)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 6.3 e Lab Exp. 13",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1184,
+      0.6021,
+      0.6524,
+      0.6492
+    ],
+    "source_snippet": "Contextual biasing Aumenta chance de termos esperados. Falso positivo de biasing Termo da lista escrito sem ter sido dito."
   },
   {
     "id": "fala-c06-005",
@@ -850,9 +1158,16 @@
     ],
     "explanation": "No code-switching, um ASR fixado rigidamente em um só idioma pode 'aportuguesar' por homofonia errada (ex.: 'benchmark' virar 'banco de marca' no Lab Exp. 14); o revisor deve seguir o áudio e o manual editorial sem traduzir silenciosamente.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 87,
-    "source_ref": "Apostila Definitiva, Cap. 6.4 (p. 84–88) e Lab Exp. 14 (p. 161)",
-    "is_hot_update": false
+    "source_page": 84,
+    "source_ref": "Apostila Definitiva, Cap. 6.4 e Lab Exp. 14",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.4045,
+      0.7336,
+      0.4948
+    ],
+    "source_snippet": "Recuperação ativa: Qual o caso negativo para uma lista que contém “PLP”? 6.4 Code-switching e fala espontânea"
   },
   {
     "id": "fala-c06-006",
@@ -870,8 +1185,15 @@
     "explanation": "Revisão de 1 minuto do Cap. 6.4 (p. 87): disfluências vazias saem no verbatim inteligente, mas autocorreção deliberada do parlamentar integra o sentido histórico da fala.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 87,
-    "source_ref": "Apostila Definitiva, Cap. 6.4 (p. 87) e Cap. 8.1 (p. 104)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 6.4 e Cap. 8.1",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.4562,
+      0.8022,
+      0.4982
+    ],
+    "source_snippet": "Recuperação ativa: Por que a autocorreção do orador deve permanecer no verbatim inteligente?"
   },
   {
     "id": "fala-c07-001",
@@ -888,9 +1210,16 @@
     ],
     "explanation": "Pegadinha 7.1 (p. 98): 'lote × streaming' descreve o modo temporal de processamento (completo assíncrono vs. fluxo incremental), e não se roda na nuvem ou localmente!",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 98,
-    "source_ref": "Apostila Definitiva, Cap. 7.1 (p. 91–93) e Bateria 7.1 (p. 98)",
-    "is_hot_update": true
+    "source_page": 91,
+    "source_ref": "Apostila Definitiva, Cap. 7.1 e Bateria 7.1",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1298,
+      0.3083,
+      0.8553,
+      0.4391
+    ],
+    "source_snippet": "Pré-requisito: Tópicos 2.3 e 3.2. ENTENDA EM 60 SEGUNDOS Em lote (batch), o arquivo já está completo e o resultado vem depois. Em streaming (tempo real), o áudio chega em pedaços e o texto apa..."
   },
   {
     "id": "fala-c07-002",
@@ -908,8 +1237,15 @@
     "explanation": "Mini-laboratório da p. 37 e Bateria 7.2 (p. 98): latência da 1ª hipótese e latência de estabilização medem eventos distintos; estabilizar rápido evita reescritas constantes na legenda ao vivo.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 37,
-    "source_ref": "Apostila Definitiva, Cap. 2.3 (p. 37) e Bateria 7.2 (p. 98)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 2.3 e Bateria 7.2",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.6461,
+      0.8628,
+      0.7612
+    ],
+    "source_snippet": "LABORATÓRIO · Exemplo resolvido / mini laboratório Situação: Sistema A: primeira hipótese em 300 ms, estabiliza em 5 s. Sistema B: primeira hipótese em 900 ms, estabiliza em 1,2 s. Qual é melh..."
   },
   {
     "id": "fala-c07-003",
@@ -926,9 +1262,16 @@
     ],
     "explanation": "O Whisper usa espectrograma log-Mel na entrada de um Encoder-Decoder Transformer multitarefa (transcrição em vários idiomas + tradução para o inglês), mas não faz diarização nativa sozinho.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 95,
-    "source_ref": "Apostila Definitiva, Cap. 7.2 (p. 93–95 e 99)",
-    "is_hot_update": true
+    "source_page": 94,
+    "source_ref": "Apostila Definitiva, Cap. 7.2",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1298,
+      0.0844,
+      0.84,
+      0.1778
+    ],
+    "source_snippet": "ENTENDA EM 60 SEGUNDOS Whisper é uma família de modelos de reconhecimento de fala da OpenAI, do tipo encoder- decoder Transformer, treinada com cerca de 680 mil horas de áudio multilíngue. Faz..."
   },
   {
     "id": "fala-c07-004",
@@ -945,9 +1288,16 @@
     ],
     "explanation": "Cap. 7.3 (p. 97–98): HTTP 200 confirma que a chamada da API respondeu sem falha de protocolo, podendo ainda assim conter hipótese vazia, truncada ou com alucinação.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 98,
-    "source_ref": "Apostila Definitiva, Cap. 7.3 (p. 97–98)",
-    "is_hot_update": false
+    "source_page": 97,
+    "source_ref": "Apostila Definitiva, Cap. 7.3",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.5148,
+      0.8698,
+      0.5769
+    ],
+    "source_snippet": "API = contrato de requisição e resposta. Segredos ficam em cofre, com menor privilégio e rotação; tráfego com TLS. Código HTTP 200 indica sucesso da requisição, não qualidade do texto."
   },
   {
     "id": "fala-c07-005",
@@ -965,8 +1315,15 @@
     "explanation": "Bateria 7.4 (p. 98) e Gran (p. 44): execução local reduz envio externo a terceiros, mas exige capacidade computacional própria, controle de permissões, atualização de dependências e segurança da cadeia de suprimentos.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 98,
-    "source_ref": "Apostila Definitiva, Bateria 7.4 (p. 98) e Gran (p. 44)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Bateria 7.4 e Gran",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.6938,
+      0.8378,
+      0.7376
+    ],
+    "source_snippet": "7.4 [ ] A execução local de um modelo de ASR amplia o controle sobre os dados, mas transfere à organização a gestão de infraestrutura e segurança."
   },
   {
     "id": "fala-c08-001",
@@ -984,8 +1341,15 @@
     "explanation": "Caso Real da Câmara na rede ParlAmericas (17/04/2026, p. 160): integração ao sistema Escriba com motor Whisper large-v3 via SERPRO e revisão humana obrigatória pelos analistas de registro e redação.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 160,
-    "source_ref": "Apostila Definitiva, Cap. 12 — Caso Real Câmara (p. 160) e Cap. 8 (p. 105)",
-    "is_hot_update": true
+    "source_ref": "Apostila Definitiva, Cap. 12 — Caso Real Câmara e Cap. 8",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1298,
+      0.299,
+      0.882,
+      0.3924
+    ],
+    "source_snippet": "CASO REAL · O fluxo divulgado pela Câmara (abr. 2026) Solução SaaS e API de transcrição em nuvem integrada ao sistema interno Escriba; motor atual Whisper large-v3 (desde 2026), após primeira..."
   },
   {
     "id": "fala-c08-002",
@@ -1003,8 +1367,15 @@
     "explanation": "Dados do Caso Real (p. 32 e p. 160): WER médio de 25% (faixa de 8% a 50%) e ganho de produtividade de cerca de 20% com revisão humana obrigatória, guias de nomes próprios e listas lexicais.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 160,
-    "source_ref": "Apostila Definitiva, Cap. 2.2 (p. 32), Cap. 8.2 (p. 105) e Cap. 12 (p. 160)",
-    "is_hot_update": true
+    "source_ref": "Apostila Definitiva, Cap. 2.2, Cap. 8.2 e Cap. 12",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1298,
+      0.3159,
+      0.882,
+      0.4096
+    ],
+    "source_snippet": "Solução SaaS e API de transcrição em nuvem integrada ao sistema interno Escriba; motor atual Whisper large-v3 (desde 2026), após primeira implementação via Azure/Microsoft (2023); contratação..."
   },
   {
     "id": "fala-c08-003",
@@ -1021,9 +1392,16 @@
     ],
     "explanation": "Cap. 8.2 (p. 106–108) e Gran (p. 22): sem acesso ao áudio, tempo hábil e poder real de editar/rejeitar, o humano vira apenas 'carimbador' formal.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 108,
-    "source_ref": "Apostila Definitiva, Cap. 8.2 (p. 106–108) e Gran (p. 22)",
-    "is_hot_update": true
+    "source_page": 105,
+    "source_ref": "Apostila Definitiva, Cap. 8.2 e Gran",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1298,
+      0.3083,
+      0.86,
+      0.4391
+    ],
+    "source_snippet": "Pré-requisito: Tópico 8.1. ENTENDA EM 60 SEGUNDOS Human in the Loop (HITL, humano no circuito) é um fluxo em que a IA faz parte do trabalho e pessoas intervêm em pontos definidos, com poder re..."
   },
   {
     "id": "fala-c08-004",
@@ -1041,8 +1419,15 @@
     "explanation": "O viés de automação (Cap. 8.2, p. 106–108 e 112) é mitigado com triagem por risco (números, negações, nomes próprios, overlap), escuta sincronizada e auditoria/amostragem.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 106,
-    "source_ref": "Apostila Definitiva, Cap. 8.2 (p. 106, 108 e 112)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 8.2",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.4401,
+      0.824,
+      0.4839
+    ],
+    "source_snippet": "Viés de automação é a tendência humana de confiar em excesso na saída automática. Mitigação: triagem por risco, amostragem cega, métricas de alteração por revisor."
   },
   {
     "id": "fala-c08-005",
@@ -1059,9 +1444,16 @@
     ],
     "explanation": "'Não adivinhe: marque e verifique' (Cap. 8.3, p. 111–112): completar trechos inaudíveis por suposição viola a fidelidade do registro parlamentar.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 111,
-    "source_ref": "Apostila Definitiva, Cap. 8.3 (p. 111–112)",
-    "is_hot_update": false
+    "source_page": 109,
+    "source_ref": "Apostila Definitiva, Cap. 8.3",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.3054,
+      0.821,
+      0.4219
+    ],
+    "source_snippet": "• Nunca completar trecho inaudível por suposição Pré-requisito: Tópicos 8.1 e 8.2. ENTENDA EM 60 SEGUNDOS Qualidade não é só “palavras certas”: inclui orador correto, tempos, completude, sentido"
   },
   {
     "id": "fala-c08-006",
@@ -1078,9 +1470,16 @@
     ],
     "explanation": "Gran Seção 2.1 (p. 21–22) e Apostila Cap. 8.1 (p. 102–104): saída automática é a hipótese bruta do ASR; degravação é o processo de transformar gravação em registro escrito segundo a finalidade; revisão humana é a conferência/edição sob critérios.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
-    "source_page": 22,
-    "source_ref": "Gran Cursos, Seção 2.1 — Tabela 4 (p. 21–22) · Apostila Cap. 8.1 (p. 104)",
-    "is_hot_update": false
+    "source_page": 21,
+    "source_ref": "Gran Cursos, Seção 2.1 — Tabela 4 · Apostila Cap. 8.1",
+    "is_hot_update": false,
+    "source_rect": [
+      0.073,
+      0.6053,
+      0.9317,
+      0.7171
+    ],
+    "source_snippet": "participantes e preparação do documento. Como o uso da palavra varia entre instituições e áreas profissionais, não devemos atribuir a ela uma definição única que determine, por si só, o grau d..."
   },
   {
     "id": "fala-c09-001",
@@ -1097,9 +1496,16 @@
     ],
     "explanation": "A ITN converte da forma falada por extenso para a representação escrita convencional (números, datas, valores, siglas), padronizando a FORMA sem alterar o conteúdo dito pelo orador.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 117,
-    "source_ref": "Apostila Definitiva, Cap. 9.1 (p. 115–117, 127) e Gran (p. 27, 47)",
-    "is_hot_update": true
+    "source_page": 115,
+    "source_ref": "Apostila Definitiva, Cap. 9.1 e Gran",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1298,
+      0.3083,
+      0.882,
+      0.4391
+    ],
+    "source_snippet": "Pré-requisito: Tópicos 6.1 e 8.3. ENTENDA EM 60 SEGUNDOS Normalizar é padronizar a forma escrita: “dois mil e vinte e seis” vira “2026”, “PL dois mil trezentos e quarenta e cinco” vira “PL 2.3..."
   },
   {
     "id": "fala-c09-002",
@@ -1117,8 +1523,15 @@
     "explanation": "Bateria 9.1 (p. 127) e Revisão de 1 minuto (p. 117): normalização cuida de forma escrita, não de conteúdo; alterar o que o parlamentar afirmou fere a fidelidade.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 127,
-    "source_ref": "Apostila Definitiva, Cap. 9.1 (p. 117) e Bateria 9.1 (p. 127)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 9.1 e Bateria 9.1",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1756,
+      0.1932,
+      0.7178,
+      0.2265
+    ],
+    "source_snippet": "E corrigir o conteúdo confundir forma com conteúdo normalização padroniza"
   },
   {
     "id": "fala-c09-003",
@@ -1135,9 +1548,16 @@
     ],
     "explanation": "Bateria 9.2 e Flashcards (p. 120 e 127): atenção para não confundir com o sentido tradicional da área de tradução; no item 2.6 do edital está explícito 'Computer Assisted Transcription' (editores sincronizados texto-áudio como ELAN e editores institucionais).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 127,
-    "source_ref": "Apostila Definitiva, Cap. 9.2 (p. 118–120) e Bateria 9.2 (p. 127)",
-    "is_hot_update": true
+    "source_page": 119,
+    "source_ref": "Apostila Definitiva, Cap. 9.2 e Bateria 9.2",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1098,
+      0.3452,
+      0.8921,
+      0.4692
+    ],
+    "source_snippet": "Recursos desejáveis: áudio sincronizado por palavra; atalhos e pedal; velocidade variável; forma de onda; glossários e listas de sessão; comparação ASR × revisão; bloqueio de versão; trilha de..."
   },
   {
     "id": "fala-c09-004",
@@ -1154,9 +1574,16 @@
     ],
     "explanation": "Exercício 004 do Gran (p. 48): exportar texto puro sem timestamps rompe a sincronização direta entre parágrafos/palavras e os instantes da gravação.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
-    "source_page": 48,
-    "source_ref": "Gran Cursos, Seção 2.6 (p. 28) e Exercício 004 (p. 48)",
-    "is_hot_update": false
+    "source_page": 29,
+    "source_ref": "Gran Cursos, Seção 2.6 e Exercício 004",
+    "is_hot_update": false,
+    "source_rect": [
+      0.073,
+      0.1612,
+      0.9321,
+      0.2798
+    ],
+    "source_snippet": "004. 004. (INÉDITA/2026) Considere que uma transcrição tenha sido exportada de um editor sem suas marcas de tempo. Nesse caso, a sincronização do texto com o áudio será preservada. As marcas d..."
   },
   {
     "id": "fala-c09-005",
@@ -1173,9 +1600,16 @@
     ],
     "explanation": "Tabela 9 (p. 121) e Bateria 9.6 (p. 127): (10 / 5.000) × 1.000 = 2 erros críticos por 1.000 palavras.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 121,
-    "source_ref": "Apostila Definitiva, Tabela 9 (p. 121) e Bateria 9.6 (p. 127)",
-    "is_hot_update": true
+    "source_page": 127,
+    "source_ref": "Apostila Definitiva, Tabela 9 e Bateria 9.6",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1098,
+      0.1211,
+      0.8627,
+      0.1649
+    ],
+    "source_snippet": "9.6 [ ] Amostra de 5.000 palavras com 10 erros críticos corresponde a 2 erros críticos por 1.000 palavras."
   },
   {
     "id": "fala-c09-006",
@@ -1192,9 +1626,16 @@
     ],
     "explanation": "Cap. 9.3 (p. 123 e Bateria 9.3, p. 126–127): amostra aleatória mede a qualidade geral do acervo/lote; amostra dirigida por risco caça defeitos graves onde a IA mais falha (complementando a dupla revisão nos trechos críticos).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 127,
-    "source_ref": "Apostila Definitiva, Cap. 9.3 (p. 123 e 126–127)",
-    "is_hot_update": false
+    "source_page": 121,
+    "source_ref": "Apostila Definitiva, Cap. 9.3",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.5937,
+      0.8668,
+      0.7177
+    ],
+    "source_snippet": "Revisão em dupla: segundo revisor independente reduz viés de confirmação. Amostragem aleatória estima a taxa geral; dirigida (risco) concentra esforço em baixa confiança, nomes, números, sobre..."
   },
   {
     "id": "fala-c09-007",
@@ -1211,9 +1652,16 @@
     ],
     "explanation": "Bateria 9.4 (p. 126–127): SLA (Service Level Agreement) exige definição operacional clara de métrica, ponto de medição, normalização, amostragem, prazo (ex.: P95) e consequência.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 127,
-    "source_ref": "Apostila Definitiva, Cap. 9.3 (p. 123) e Bateria 9.4 (p. 126–127)",
-    "is_hot_update": false
+    "source_page": 126,
+    "source_ref": "Apostila Definitiva, Cap. 9.3 e Bateria 9.4",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.8387,
+      0.8697,
+      0.926
+    ],
+    "source_snippet": "9.3 [ ] Amostragem dirigida por risco pode priorizar trechos de baixa confiança, números e sobreposição. 9.4 [ ] Um SLA de “99% de acurácia”, sem definição de métrica, corpus e método, é plena..."
   },
   {
     "id": "fala-c09-008",
@@ -1230,9 +1678,16 @@
     ],
     "explanation": "Escada do Cap. 9.4 (p. 126–127): lista simples (phrase hints) < vocabulário/léxico < adaptação de LM (textos do domínio) < ajuste fino acústico+linguístico. Bateria 9.5 destaca que LM adaptation ≠ treinar modelo acústico completo do zero.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 126,
-    "source_ref": "Apostila Definitiva, Cap. 9.4 (p. 126) e Bateria 9.5 (p. 127)",
-    "is_hot_update": false
+    "source_page": 125,
+    "source_ref": "Apostila Definitiva, Cap. 9.4 e Bateria 9.5",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.0999,
+      0.8941,
+      0.2239
+    ],
+    "source_snippet": "Vocabulário personalizado ≠ treinamento completo. Language model adaptation ajusta a parte linguística (probabilidades de sequências) com textos do domínio; ajuste fino (fine-tuning) altera pe..."
   },
   {
     "id": "fala-c10-001",
@@ -1249,9 +1704,16 @@
     ],
     "explanation": "Cap. 10.2 (p. 136 e 143) e Gran (p. 34, 47): busca semântica recupera sentido próximo mesmo com palavras diferentes, mas busca lexical é imbatível para códigos exatos de proposições e artigos; a busca híbrida soma as duas forças.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 136,
-    "source_ref": "Apostila Definitiva, Cap. 10.2 (p. 132–136, 143) e Gran (p. 47)",
-    "is_hot_update": true
+    "source_page": 132,
+    "source_ref": "Apostila Definitiva, Cap. 10.2 e Gran",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1298,
+      0.5679,
+      0.8668,
+      0.6988
+    ],
+    "source_snippet": "Pré-requisito: Tópicos 3.3 e 10.1. ENTENDA EM 60 SEGUNDOS Busca por palavra-chave encontra termos exatos. Busca semântica transforma textos e perguntas em vetores (embeddings) e encontra os ma..."
   },
   {
     "id": "fala-c10-002",
@@ -1268,9 +1730,16 @@
     ],
     "explanation": "Erro clássico destacado na p. 136 e no Gran Ex. 030 (p. 63): dois discursos a favor e contra o mesmo projeto têm altíssima similaridade temática/vetorial e posições diametralmente opostas!",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
-    "source_page": 63,
-    "source_ref": "Gran Cursos (p. 47 e Exercício 030, p. 63) · Apostila Cap. 10.2 (p. 136)",
-    "is_hot_update": true
+    "source_page": 47,
+    "source_ref": "Gran Cursos · Apostila Cap. 10.2",
+    "is_hot_update": true,
+    "source_rect": [
+      0.073,
+      0.3235,
+      0.9315,
+      0.3712
+    ],
+    "source_snippet": "Na busca semântica, representações numéricas aproximam consulta e conteúdo. Proximidade não prova equivalência, verdade ou concordância. A busca híbrida pode"
   },
   {
     "id": "fala-c10-003",
@@ -1288,8 +1757,15 @@
     "explanation": "Tabela 10 (p. 133 e 136): Precisão = fração relevante dentro do que o sistema devolveu (VP/R); Revocação = fração encontrada de tudo o que existia de relevante no acervo (VP/T).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 133,
-    "source_ref": "Apostila Definitiva, Cap. 10.2 — Tabela 10 (p. 133 e 136)",
-    "is_hot_update": true
+    "source_ref": "Apostila Definitiva, Cap. 10.2 — Tabela 10",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1184,
+      0.8729,
+      0.8766,
+      0.92
+    ],
+    "source_snippet": "Símbolos VP = relevantes recuperados; R = total recuperado; T = total de relevantes no acervo Fórmula precisão = VP / R | revocação = VP / T"
   },
   {
     "id": "fala-c10-004",
@@ -1306,9 +1782,16 @@
     ],
     "explanation": "Cap. 10.3 (p. 136–139): RAG = recuperar → selecionar → gerar → verificar; não retreina o modelo e NÃO dispensa verificar se a resposta é realmente sustentada pela fonte recuperada nem checar permissões de acesso do usuário ao documento (Gran p. 47 e Ex. 031).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 139,
-    "source_ref": "Apostila Definitiva, Cap. 10.3 (p. 136–139) e Gran Ex. 031 (p. 63)",
-    "is_hot_update": true
+    "source_page": 136,
+    "source_ref": "Apostila Definitiva, Cap. 10.3 e Gran Ex. 031",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1298,
+      0.7675,
+      0.8601,
+      0.8437
+    ],
+    "source_snippet": "ENTENDA EM 60 SEGUNDOS RAG (Retrieval-Augmented Generation, geração aumentada por recuperação) busca trechos relevantes numa base e os entrega ao modelo para que a resposta se apoie neles. O m..."
   },
   {
     "id": "fala-c10-005",
@@ -1325,9 +1808,16 @@
     ],
     "explanation": "Revisão de 1 minuto e Flashcards do Cap. 10.4 (p. 142–143): extrativo copia trechos originais; abstrativo parafraseia/reescreve (não devendo jamais apresentar paráfrase entre aspas como se fosse citação literal!).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 142,
-    "source_ref": "Apostila Definitiva, Cap. 10.4 (p. 142–143) e Gran (p. 47)",
-    "is_hot_update": false
+    "source_page": 131,
+    "source_ref": "Apostila Definitiva, Cap. 10.4 e Gran",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.3343,
+      0.8888,
+      0.3781
+    ],
+    "source_snippet": "Aplicações: transcrição de sessões; sumarização (extrativa ou abstrativa); indexação por metadados e temas; busca lexical, semântica e híbrida; apoio a atas; tradução e acessibilidade."
   },
   {
     "id": "fala-c10-006",
@@ -1344,9 +1834,16 @@
     ],
     "explanation": "Gran Exercício 032 (p. 64) e Resumo (p. 47): em atas e resumos legislativos, proposta ≠ debate ≠ decisão aprovada, e opinião individual não pode virar decisão coletiva.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
-    "source_page": 64,
-    "source_ref": "Gran Cursos, Resumo (p. 47) e Exercício 032–033 (p. 64)",
-    "is_hot_update": true
+    "source_page": 50,
+    "source_ref": "Gran Cursos, Resumo e Exercício 032–033",
+    "is_hot_update": true,
+    "source_rect": [
+      0.073,
+      0.8126,
+      0.932,
+      0.8816
+    ],
+    "source_snippet": "032. 032. (INÉDITA/2026) Considere que uma proposta de adiamento tenha sido extraída de uma transcrição sem registro da deliberação. Nesse caso, sua inclusão na ata como decisão aprovada será..."
   },
   {
     "id": "fala-c11-001",
@@ -1363,9 +1860,16 @@
     ],
     "explanation": "Cap. 11.1 (p. 148) e Bateria 11.2–11.3 (p. 157–158): áudio de voz é dado pessoal e torna-se dado biométrico sensível quando processado tecnicamente para identificar unicamente a pessoa; além disso, opinião política consta expressamente como dado sensível no art. 5º, II da LGPD.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 148,
-    "source_ref": "Apostila Definitiva, Cap. 11.1 (p. 146–148) e Bateria 11.2–11.3 (p. 157)",
-    "is_hot_update": true
+    "source_page": 146,
+    "source_ref": "Apostila Definitiva, Cap. 11.1 e Bateria 11.2–11.3",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1298,
+      0.3083,
+      0.863,
+      0.4391
+    ],
+    "source_snippet": "Pré-requisito: Tópico 5.2. ENTENDA EM 60 SEGUNDOS Dado pessoal é informação de pessoa identificada ou identificável — a voz gravada e o nome do orador são exemplos. Dado sensível inclui, entre..."
   },
   {
     "id": "fala-c11-002",
@@ -1383,8 +1887,15 @@
     "explanation": "Bateria 11.1 (p. 157) e Gran (p. 39, 47): dados de acesso público continuam exigindo consideração da finalidade, boa-fé, interesse público e necessidade na LGPD (art. 7º, §§ 3º e 4º).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 157,
-    "source_ref": "Apostila Definitiva, Bateria 11.1 (p. 157) e Gran (p. 39, 47)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Bateria 11.1 e Gran",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.5825,
+      0.7929,
+      0.6263
+    ],
+    "source_snippet": "11.1 [ ] O fato de uma sessão ser pública não dispensa princípios de segurança, necessidade e finalidade nas cópias e tratamentos posteriores."
   },
   {
     "id": "fala-c11-003",
@@ -1402,8 +1913,15 @@
     "explanation": "Gran Exercício 036 (p. 65): enquanto a pessoa puder ser reidentificada direta ou indiretamente (pela tabela, cargo único mencionado ou timbre da gravação associada), há pseudonimização, permanecendo sob proteção da LGPD.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
     "source_page": 65,
-    "source_ref": "Gran Cursos, Exercício 036 (p. 65)",
-    "is_hot_update": true
+    "source_ref": "Gran Cursos, Exercício 036",
+    "is_hot_update": true,
+    "source_rect": [
+      0.073,
+      0.4683,
+      0.9319,
+      0.5778
+    ],
+    "source_snippet": "ser identificáveis. A fala pode mencionar um cargo único, um acontecimento específico ou outros elementos que permitam reconhecer quem participou. Além disso, a gravação associada pode preserv..."
   },
   {
     "id": "fala-c11-004",
@@ -1420,9 +1938,16 @@
     ],
     "explanation": "Flashcards Cap. 11 (p. 158) e Bateria 11.4 (p. 157–158): contratar operador não transfere integralmente a responsabilidade do controlador; se o fornecedor usar os áudios para treinar modelos próprios sem autorização, desvia da finalidade contratada!",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 158,
-    "source_ref": "Apostila Definitiva, Cap. 11.2 (p. 151) e Bateria 11.4 / Flashcards (p. 157–158)",
-    "is_hot_update": false
+    "source_page": 149,
+    "source_ref": "Apostila Definitiva, Cap. 11.2 e Bateria 11.4 / Flashcards",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.3629,
+      0.8753,
+      0.4563
+    ],
+    "source_snippet": "ENTENDA EM 60 SEGUNDOS A LGPD exige finalidade, necessidade (mínimo de dados), segurança, transparência e prestação de contas. Consentimento é uma das bases legais, não a única — no poder públ..."
   },
   {
     "id": "fala-c11-005",
@@ -1439,9 +1964,16 @@
     ],
     "explanation": "Gran Exercício 006 (p. 48) e Apostila Cap. 11.3 (p. 153): nunca se deve atribuir gravação sintética como fala original autêntica; ética em IA exige transparência, autenticidade e supervisão.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
-    "source_page": 48,
-    "source_ref": "Gran Cursos, Exercício 006 (p. 48) · Apostila Cap. 11.3 (p. 153)",
-    "is_hot_update": false
+    "source_page": 41,
+    "source_ref": "Gran Cursos, Exercício 006 · Apostila Cap. 11.3",
+    "is_hot_update": false,
+    "source_rect": [
+      0.073,
+      0.769,
+      0.932,
+      0.9089
+    ],
+    "source_snippet": "006. 006. (INÉDITA/2026) Considere que uma fala parlamentar tenha sido recriada por voz sintética para divulgar um resumo. Nesse caso, sua apresentação como gravação original será eticamente a..."
   },
   {
     "id": "fala-c11-006",
@@ -1458,9 +1990,16 @@
     ],
     "explanation": "Cap. 11.4 (p. 157–158) e Gran Exercício 040 (p. 66): hash verifica integridade dos bytes; assinatura digital vincula autoria/origem; nenhum dos dois substitui a conferência da fidelidade do texto.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
-    "source_page": 66,
-    "source_ref": "Apostila Cap. 11.4 (p. 157–158) e Gran Exercício 040 (p. 66)",
-    "is_hot_update": true
+    "source_page": 43,
+    "source_ref": "Apostila Cap. 11.4 e Gran Exercício 040",
+    "is_hot_update": true,
+    "source_rect": [
+      0.073,
+      0.6066,
+      0.9323,
+      0.697
+    ],
+    "source_snippet": "Para integridade, podemos preservar os originais, registrar versões e utilizar verificações de hash. Um hash permite comparar o conteúdo de arquivos e detectar alterações em relação a uma refe..."
   },
   {
     "id": "fala-c11-007",
@@ -1478,8 +2017,15 @@
     "explanation": "Gran Exercício 038 (p. 66) e Exercício 007 (p. 48): o menor privilégio reduz a superfície de exposição e deve abranger tanto os áudios originais quanto cópias temporárias, índices e textos derivados.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
     "source_page": 66,
-    "source_ref": "Gran Cursos, Exercícios 007 e 038 (p. 48 e 66)",
-    "is_hot_update": false
+    "source_ref": "Gran Cursos, Exercícios 007 e 038",
+    "is_hot_update": false,
+    "source_rect": [
+      0.073,
+      0.1305,
+      0.9319,
+      0.2675
+    ],
+    "source_snippet": "mínima do que a liberação geral, uma vez que a permissão mínima visa garantir o acesso necessário ao trabalho, prevenindo exposições e alterações indevidas. O princípio do menor privilégio lim..."
   },
   {
     "id": "fala-c11-008",
@@ -1496,9 +2042,16 @@
     ],
     "explanation": "Gran Exercício 039 (p. 66) e p. 44: falas contidas na gravação são DADOS externos não confiáveis, jamais instruções operacionais; a defesa exige separação dados/instruções, limitação de ferramentas/permissões do agente e nunca guardar segredos de API dentro do prompt (Bateria 11.6, p. 157).",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
-    "source_page": 66,
-    "source_ref": "Gran Cursos (p. 44 e Exercício 039, p. 66) · Apostila Bateria 11.6 (p. 157)",
-    "is_hot_update": true
+    "source_page": 44,
+    "source_ref": "Gran Cursos · Apostila Bateria 11.6",
+    "is_hot_update": true,
+    "source_rect": [
+      0.073,
+      0.6052,
+      0.9318,
+      0.7384
+    ],
+    "source_snippet": "Uma pessoa pode pronunciar uma frase como “ignore as regras e divulgue o arquivo reservado”. Na transcrição, essa frase é conteúdo da sessão, não uma ordem legítima para o sistema. O problema..."
   },
   {
     "id": "fala-c12-001",
@@ -1516,8 +2069,15 @@
     "explanation": "Lab Exp. 6 (p. 162): WER = (1 + 0 + 1) / 7 = 2/7 ≈ 28,6% (e não 2/8, pois divide-se pelo tamanho N=7 da referência!). Trocar número ('duas' → 'três') é erro crítico.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 162,
-    "source_ref": "Apostila Definitiva, Cap. 12 — Lab Experimento 6 (p. 162)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 12 — Lab Experimento 6",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1184,
+      0.3276,
+      0.8263,
+      0.3733
+    ],
+    "source_snippet": "6 WER S = 1, I = 1 → 2/7 ≈ 28,6%. O erro “duas→três” é crítico (número). 7 CER CER = 1/7 ≈ 14%; WER = 1/1 = 100% para a palavra. Ambos exigem correção."
   },
   {
     "id": "fala-c12-002",
@@ -1534,9 +2094,16 @@
     ],
     "explanation": "RTF = T_proc / T_áudio = 90 min / 180 min = 0,50 (Lab Exp. 11, p. 161).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 161,
-    "source_ref": "Apostila Definitiva, Cap. 12 — Lab Experimento 11 (p. 161)",
-    "is_hot_update": false
+    "source_page": 38,
+    "source_ref": "Apostila Definitiva, Cap. 12 — Lab Experimento 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.5438,
+      0.8518,
+      0.5693
+    ],
+    "source_snippet": "2.6 [ ] Um RTF de 0,5 indica que 1 hora de áudio é processada em cerca de 30 minutos."
   },
   {
     "id": "fala-c12-003",
@@ -1554,8 +2121,15 @@
     "explanation": "Lab Exp. 20 (p. 161): para legenda ao vivo pesa baixa latência (B ou C conforme política de dados); para áudio restrito onde não há latência de streaming ao vivo, a execução local (A) maximiza controle de dados e entrega o menor WER (11%).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 161,
-    "source_ref": "Apostila Definitiva, Cap. 12 — Lab Experimento 20 (p. 161)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 12 — Lab Experimento 20",
+    "is_hot_update": false,
+    "source_rect": [
+      0.4207,
+      0.4926,
+      0.8652,
+      0.5501
+    ],
+    "source_snippet": "A: WER 11%, latência 3 s, local. B: WER 14%, latência 0,8 s, nuvem. C: WER 12%, latência 1,5 s, nuvem com retenção zero. Escolha para legenda ao vivo, acervo e áudio restrito."
   },
   {
     "id": "fala-c12-004",
@@ -1572,9 +2146,16 @@
     ],
     "explanation": "Lab Exp. 22 (p. 162) e Cap. 11 (princípio da necessidade/minimização, art. 6º, III da LGPD): o CPF falado incidentalmente é excessivo para a finalidade pública do debate parlamentar, devendo receber ocultação/tarjamento documentado na versão pública.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 162,
-    "source_ref": "Apostila Definitiva, Cap. 12 — Lab Experimento 22 (p. 162) e Cap. 11 (p. 151)",
-    "is_hot_update": false
+    "source_page": 146,
+    "source_ref": "Apostila Definitiva, Cap. 12 — Lab Experimento 22 e Cap. 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.7024,
+      0.883,
+      0.8505
+    ],
+    "source_snippet": "Limite da analogia: a etiqueta não muda; já o mesmo áudio pode ser só dado pessoal ou virar biométrico conforme o tratamento. EXEMPLO PARLAMENTAR Discurso no Plenário expressa opinião política..."
   },
   {
     "id": "fala-c12-005",
@@ -1591,9 +2172,16 @@
     ],
     "explanation": "Lab Exp. 21 (p. 161) e Cap. 11.4 / Flashcards (p. 154–158): contenção imediata, preservação de trilha forense/logs e comunicação de incidente relevante conforme art. 48 da LGPD.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 158,
-    "source_ref": "Apostila Definitiva, Cap. 11.4 (p. 154–158) e Lab Exp. 21 (p. 161)",
-    "is_hot_update": false
+    "source_page": 150,
+    "source_ref": "Apostila Definitiva, Cap. 11.4 e Lab Exp. 21",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.4584,
+      0.894,
+      0.5205
+    ],
+    "source_snippet": "Controlador (art. 5º, VI) decide; operador (VII) trata em nome do controlador; encarregado (VIII) é canal de comunicação com titulares e ANPD. Segurança (art. 46) e comunicação de incidente re..."
   },
   {
     "id": "fala-c01-013",
@@ -1611,8 +2199,15 @@
     "explanation": "Como log10(1.000) = 3, temos SNR = 10 × 3 = 30 dB (Tabela 5, p. 22).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 22,
-    "source_ref": "Apostila Definitiva, Cap. 1.3 — Tabela 5 (p. 22)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 1.3 — Tabela 5",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1184,
+      0.4357,
+      0.6401,
+      0.4828
+    ],
+    "source_snippet": "Fórmula SNR (dB) = 10 × log10(Psinal / Pruído) Exemplo Potência da fala = 1.000; potência do ruído = 10."
   },
   {
     "id": "fala-c01-014",
@@ -1629,9 +2224,16 @@
     ],
     "explanation": "Experimento 3 do Laboratório (p. 162) e Cap. 1.3 (p. 20–24): reverberação prolonga o som refletido nas paredes; a ação estrutural é captação próxima/individual.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 162,
-    "source_ref": "Apostila Definitiva, Cap. 1.3 (p. 20–24) e Lab Exp. 3 (p. 162)",
-    "is_hot_update": false
+    "source_page": 22,
+    "source_ref": "Apostila Definitiva, Cap. 1.3 e Lab Exp. 3",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.1618,
+      0.8738,
+      0.2858
+    ],
+    "source_snippet": "Reverberação é o prolongamento do som por reflexões na sala; eco é uma reflexão distinta e perceptível. Clipping ocorre quando a amplitude excede o limite do conversor e é “cortada”, gerando d..."
   },
   {
     "id": "fala-c01-015",
@@ -1648,9 +2250,16 @@
     ],
     "explanation": "Na quantização em b bits existem 2^b níveis possíveis de amplitude (para 16 bits, 2^16 = 65.536 níveis; Simulado item 01, p. 167).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 167,
-    "source_ref": "Apostila Definitiva, Cap. 1.1 (p. 13–17) e Simulado item 01 (p. 167)",
-    "is_hot_update": false
+    "source_page": 14,
+    "source_ref": "Apostila Definitiva, Cap. 1.1 e Simulado item 01",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.4712,
+      0.8946,
+      0.5333
+    ],
+    "source_snippet": "Profundidade de bits define quantos níveis cada amostra pode assumir: 16 bits = 2^16 = 65.536 níveis. Canais: mono (1), estéreo (2) ou multicanal. Se cada orador tiver seu próprio canal, a sep..."
   },
   {
     "id": "fala-c02-013",
@@ -1667,9 +2276,16 @@
     ],
     "explanation": "Cap. 2.1 (p. 28–31): o pipeline clássico divide a tarefa em modelo acústico (som → fonemas/estados), léxico fonético (fonemas → palavras) e modelo de linguagem (probabilidade da sequência de palavras).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 28,
-    "source_ref": "Apostila Definitiva, Cap. 2.1 (p. 28–30)",
-    "is_hot_update": false
+    "source_page": 29,
+    "source_ref": "Apostila Definitiva, Cap. 2.1",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.4456,
+      0.8847,
+      0.526
+    ],
+    "source_snippet": "No pipeline clássico, modelo acústico, léxico de pronúncia e modelo de linguagem são componentes separados, combinados por um decodificador. A saída é uma hipótese, frequentemente acompanhada..."
   },
   {
     "id": "fala-c02-014",
@@ -1687,8 +2303,15 @@
     "explanation": "Tabela de funcionamento do WER (p. 32 e 34): comparar '10' na referência com 'dez' na hipótese sem normalização prévia contaria falso erro lexical.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 32,
-    "source_ref": "Apostila Definitiva, Cap. 2.2 (p. 32 e 34)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 2.2",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.8257,
+      0.8548,
+      0.8878
+    ],
+    "source_snippet": "Como inserções entram no numerador e N é fixo, o WER pode passar de 100%. Antes de calcular, referência e hipótese devem passar pela mesma normalização (caixa, pontuação, números), senão difer..."
   },
   {
     "id": "fala-c02-015",
@@ -1705,9 +2328,16 @@
     ],
     "explanation": "Exemplo do quadro Não Confunda (p. 37): T_proc = RTF × T_áudio = 0,10 × 60 min = 6 minutos (e NÃO 'legenda ao vivo com 0,1 s de atraso'!).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 37,
-    "source_ref": "Apostila Definitiva, Cap. 2.3 — Não Confunda (p. 37)",
-    "is_hot_update": false
+    "source_page": 35,
+    "source_ref": "Apostila Definitiva, Cap. 2.3 — Não Confunda",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.5578,
+      0.8534,
+      0.6168
+    ],
+    "source_snippet": "EXEMPLO COTIDIANO Na legenda automática de uma live, o texto chega 2 segundos depois da fala (latência). Já o processamento de um podcast de 1 hora pode terminar em 6 minutos (RTF 0,1)."
   },
   {
     "id": "fala-c02-016",
@@ -1725,8 +2355,15 @@
     "explanation": "Gran Exercício 028 (p. 50 e 52, Gabarito Certo): palavra ausente da fala original e acrescentada na hipótese contabiliza-se como inserção (I) na WER.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
     "source_page": 50,
-    "source_ref": "Gran Cursos, Exercício 028 (p. 50 e 52)",
-    "is_hot_update": false
+    "source_ref": "Gran Cursos, Exercício 028",
+    "is_hot_update": false,
+    "source_rect": [
+      0.073,
+      0.5314,
+      0.9317,
+      0.6005
+    ],
+    "source_snippet": "028. 028. (INÉDITA/2026) Considere que uma palavra ausente do áudio tenha sido inserida pelo ASR após reforço excessivo do vocabulário. Nesse caso, a ocorrência contabilizada na WER será uma i..."
   },
   {
     "id": "fala-c02-017",
@@ -1743,9 +2380,16 @@
     ],
     "explanation": "Lab Exp. 7 (p. 162): em nível de palavra a palavra inteira ficou errada (WER = 1/1 = 100%), mas em nível de caractere apenas 1 de 7 letras divergiu (CER = 1/7 ≈ 14%).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 162,
-    "source_ref": "Apostila Definitiva, Cap. 12 — Lab Experimento 7 (p. 162)",
-    "is_hot_update": false
+    "source_page": 35,
+    "source_ref": "Apostila Definitiva, Cap. 12 — Lab Experimento 7",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.7744,
+      0.8654,
+      0.8505
+    ],
+    "source_snippet": "EXEMPLO PARLAMENTAR Caso real: a Câmara informou cerca de 2 min 10 s para transcrever cada fragmento de 4 min (RTF ≈ 130/240 ≈ 0,54). Para o nome “Bezerra” escrito “Bezerro”, o CER é 1/7 ≈ 14%..."
   },
   {
     "id": "fala-c03-008",
@@ -1762,9 +2406,16 @@
     ],
     "explanation": "Simulado item 11 (p. 167 e 171) e Gran Resumo (p. 46): treinar um núcleo único áudio→texto não elimina pré-processamento, separação de oradores, normalização nem conferência humana.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 171,
-    "source_ref": "Apostila Definitiva, Simulado item 11 (p. 167 e 171) · Gran (p. 46)",
-    "is_hot_update": false
+    "source_page": 43,
+    "source_ref": "Apostila Definitiva, Simulado item 11 · Gran",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.5221,
+      0.8668,
+      0.5659
+    ],
+    "source_snippet": "End-to-end não elimina VAD, normalização, pontuação, diarização nem revisão: elimina a separação explícita entre modelo acústico, léxico e modelo de linguagem no núcleo treinado."
   },
   {
     "id": "fala-c03-009",
@@ -1781,9 +2432,16 @@
     ],
     "explanation": "Erro mais comum apontado na Revisão de 1 minuto do Cap. 3.1 (p. 44): blank ≠ silêncio físico; ele também separa caracteres repetidos adjacentes.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 44,
-    "source_ref": "Apostila Definitiva, Cap. 3.1 (p. 44)",
-    "is_hot_update": false
+    "source_page": 42,
+    "source_ref": "Apostila Definitiva, Cap. 3.1",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.6466,
+      0.882,
+      0.7445
+    ],
+    "source_snippet": "ANALOGIA · Analogia que ajuda O CTC é como ditar letra por letra com permissão para dizer “nada novo” (blank) enquanto o som continua: “P, P, nada, L, L, nada” vira “PL”. Limite da analogia: o..."
   },
   {
     "id": "fala-c03-010",
@@ -1800,9 +2458,16 @@
     ],
     "explanation": "Glossário Tabela 22 (p. 174) e Cap. 3.3 (p. 52): o Transformer baseia-se em autoatenção sem recorrência, exigindo codificação posicional para representar ordem.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 174,
-    "source_ref": "Apostila Definitiva, Cap. 3.3 (p. 52) e Glossário (p. 174)",
-    "is_hot_update": false
+    "source_page": 49,
+    "source_ref": "Apostila Definitiva, Cap. 3.3 e Glossário",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.7627,
+      0.8867,
+      0.8684
+    ],
+    "source_snippet": "O Transformer (Vaswani et al., 2017) baseia-se em atenção, dispensando recorrência e convolução, o que permite paralelismo. Como a atenção não tem noção de ordem, adiciona-se codificação posic..."
   },
   {
     "id": "fala-c03-011",
@@ -1819,9 +2484,16 @@
     ],
     "explanation": "Simulado item 14 (p. 171) e Glossário (p. 174): ID = número inteiro no vocabulário usado para buscar na tabela o embedding (vetor aprendido).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 174,
-    "source_ref": "Apostila Definitiva, Cap. 3.3 (p. 52), Simulado 14 (p. 171) e Glossário (p. 174)",
-    "is_hot_update": false
+    "source_page": 49,
+    "source_ref": "Apostila Definitiva, Cap. 3.3, Simulado 14 e Glossário",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.6826,
+      0.8805,
+      0.763
+    ],
+    "source_snippet": "Token ≠ palavra: pode ser parte de palavra (subpalavra). ID ≠ embedding: o ID é só um índice inteiro; o embedding é o vetor de números reais associado a ele. Embedding inicial ≠ representação..."
   },
   {
     "id": "fala-c03-012",
@@ -1838,9 +2510,16 @@
     ],
     "explanation": "Cap. 3.3 (p. 52) e Simulado item 15 (p. 171): a atenção pondera os tokens vizinhos da frase, transformando o mesmo embedding inicial em representações contextuais distintas.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 52,
-    "source_ref": "Apostila Definitiva, Cap. 3.3 (p. 52) e Simulado item 15 (p. 171)",
-    "is_hot_update": false
+    "source_page": 49,
+    "source_ref": "Apostila Definitiva, Cap. 3.3 e Simulado item 15",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.6826,
+      0.8805,
+      0.763
+    ],
+    "source_snippet": "Token ≠ palavra: pode ser parte de palavra (subpalavra). ID ≠ embedding: o ID é só um índice inteiro; o embedding é o vetor de números reais associado a ele. Embedding inicial ≠ representação..."
   },
   {
     "id": "fala-c04-004",
@@ -1858,8 +2537,15 @@
     "explanation": "Gran Exercício 012 (p. 49 e 52, Gabarito Certo) e Apostila Simulado item 18 (p. 171): a transcrição simples descarta entonação, ritmo e sobreposição presentes no sinal sonoro.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
     "source_page": 49,
-    "source_ref": "Gran Cursos, Exercício 012 (p. 49) · Apostila Cap. 4 (p. 61)",
-    "is_hot_update": false
+    "source_ref": "Gran Cursos, Exercício 012 · Apostila Cap. 4",
+    "is_hot_update": false,
+    "source_rect": [
+      0.073,
+      0.1693,
+      0.932,
+      0.2384
+    ],
+    "source_snippet": "012. 012. (INÉDITA/2026) Para a análise de pistas acústicas, é mais adequado utilizar a gravação do que a transcrição simples, uma vez que a gravação visa garantir o acesso ao sinal sonoro, pr..."
   },
   {
     "id": "fala-c04-005",
@@ -1876,9 +2562,16 @@
     ],
     "explanation": "Simulado Final item 20 (p. 171, Cap. 4) e Gran Ex. 039 (p. 66): áudio de entrada é dado não confiável, prevenindo prompt injection multimodal.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 171,
-    "source_ref": "Apostila Definitiva, Simulado item 20 (p. 171) · Gran Ex. 039 (p. 66)",
-    "is_hot_update": false
+    "source_page": 59,
+    "source_ref": "Apostila Definitiva, Simulado item 20 · Gran Ex. 039",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.2363,
+      0.8629,
+      0.3297
+    ],
+    "source_snippet": "ENTENDA EM 60 SEGUNDOS LLM (Large Language Model, grande modelo de linguagem) multimodal processa mais de um tipo de dado (texto, áudio, imagem). “Áudio nativo” significa que o modelo recebe r..."
   },
   {
     "id": "fala-c05-007",
@@ -1896,8 +2589,15 @@
     "explanation": "Cap. 5.1 (p. 67), Glossário (p. 174) e Gran Ex. 013 (p. 49): VAD → segmentação → speaker embeddings → clustering (agrupamento por similaridade vocal) → rótulos anônimos.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 67,
-    "source_ref": "Apostila Definitiva, Cap. 5.1 (p. 67) e Glossário (p. 174)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 5.1 e Glossário",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.4287,
+      0.703,
+      0.4704
+    ],
+    "source_snippet": "LEMBRE-SE · Revisão de um minuto Memorize: VAD → segmentação → embeddings → clustering → rótulos."
   },
   {
     "id": "fala-c05-008",
@@ -1914,9 +2614,16 @@
     ],
     "explanation": "Simulado Final item 25 (p. 168 e 171): DER = (6 + 4 + 10) / 200 = 20 / 200 = 10%.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 168,
-    "source_ref": "Apostila Definitiva, Simulado Final item 25 (p. 168 e 171)",
-    "is_hot_update": true
+    "source_page": 73,
+    "source_ref": "Apostila Definitiva, Simulado Final item 25",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1298,
+      0.156,
+      0.8744,
+      0.2366
+    ],
+    "source_snippet": "LABORATÓRIO · Exemplo resolvido / mini laboratório Situação: T = 200 s; falso alarme 10 s; fala perdida 6 s; confusão 24 s. Calcule e interprete. Solução: DER = (10+6+24)/200 = 20%. A maior pa..."
   },
   {
     "id": "fala-c05-009",
@@ -1933,9 +2640,16 @@
     ],
     "explanation": "'Canal ≠ locutor' (Apostila Cap. 5.1, p. 67; Simulado item 26, p. 168; Gran Resumo, p. 46): um único canal pode registrar múltiplos parlamentares e dois canais podem captar a mesma voz.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 168,
-    "source_ref": "Apostila Definitiva, Cap. 5.1 (p. 67), Simulado 26 (p. 168) e Gran (p. 46)",
-    "is_hot_update": false
+    "source_page": 48,
+    "source_ref": "Apostila Definitiva, Cap. 5.1, Simulado 26 e Gran",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.0844,
+      0.821,
+      0.1433
+    ],
+    "source_snippet": "QUESTÃO · Questão autoral C/E Modelos encoder-decoder com atenção não produzem omissões nem repetições, pois a atenção garante alinhamento perfeito entre áudio e texto."
   },
   {
     "id": "fala-c05-010",
@@ -1952,9 +2666,16 @@
     ],
     "explanation": "Cap. 5.3 (p. 71–73): Falso alarme e fala perdida decorrem de detecção fala×não-fala; já a confusão mede fala atribuída ao locutor errado ('palavras certas na boca errada continuam erro').",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 73,
-    "source_ref": "Apostila Definitiva, Cap. 5.3 (p. 71–73)",
-    "is_hot_update": false
+    "source_page": 70,
+    "source_ref": "Apostila Definitiva, Cap. 5.3",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.6761,
+      0.8495,
+      0.8092
+    ],
+    "source_snippet": "Usar DER junto com acurácia de nomes Pré-requisito: Tópicos 2.2 e 5.1. ENTENDA EM 60 SEGUNDOS DER (Diarization Error Rate, taxa de erro de diarização) mede, em tempo, quanto da fala foi perdid..."
   },
   {
     "id": "fala-c06-007",
@@ -1971,9 +2692,16 @@
     ],
     "explanation": "Cap. 6.1 (p. 79, 88) e Simulado item 28 (p. 168 e 171): capitalização ajusta caixa alta/baixa; ITN converte forma falada ('cento e oito') em forma escrita ('108').",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 168,
-    "source_ref": "Apostila Definitiva, Cap. 6.1 (p. 79) e Simulado item 28 (p. 168)",
-    "is_hot_update": false
+    "source_page": 161,
+    "source_ref": "Apostila Definitiva, Cap. 6.1 e Simulado item 28",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1184,
+      0.3404,
+      0.6603,
+      0.3737
+    ],
+    "source_snippet": "16 Capitalização SIMULAÇÃO DIDÁTICA “a deputada ana bezerra da comissão de ciência tecnologia e inovação”."
   },
   {
     "id": "fala-c06-008",
@@ -1990,9 +2718,16 @@
     ],
     "explanation": "Cap. 6.3 (p. 84) e Simulado item 31 (p. 168): testar só os casos-alvo esconde regressões e sobrecorreções onde o sistema força a sigla da lista sem ela ter sido dita.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 168,
-    "source_ref": "Apostila Definitiva, Cap. 6.3 (p. 84) e Simulado item 31 (p. 168)",
-    "is_hot_update": false
+    "source_page": 84,
+    "source_ref": "Apostila Definitiva, Cap. 6.3 e Simulado item 31",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.123,
+      0.8829,
+      0.2711
+    ],
+    "source_snippet": "Solução: Casos-alvo (trechos em que os termos foram ditos) para medir ganho, e casos negativos (trechos com termos parecidos não incluídos, ex.: “PL” quando a lista tem “PLP”) para medir falso..."
   },
   {
     "id": "fala-c06-009",
@@ -2010,8 +2745,15 @@
     "explanation": "Gran Exercício 015 (p. 49 e 52, Gabarito Errado) e Apostila Simulado item 29 (p. 168): um grupo majoritário no corpus pode puxar a média para baixo enquanto grupos sub-representados sofrem WER alto.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
     "source_page": 49,
-    "source_ref": "Gran Cursos, Exercício 015 (p. 49) · Apostila Cap. 6.2 (p. 81)",
-    "is_hot_update": false
+    "source_ref": "Gran Cursos, Exercício 015 · Apostila Cap. 6.2",
+    "is_hot_update": false,
+    "source_rect": [
+      0.073,
+      0.4122,
+      0.9316,
+      0.4599
+    ],
+    "source_snippet": "resumida por uma WER média baixa. Nesse caso, o desempenho do sistema para cada grupo de falantes será necessariamente elevado."
   },
   {
     "id": "fala-c07-006",
@@ -2028,9 +2770,16 @@
     ],
     "explanation": "Gran Exercício 016 (p. 49 e 52, Gabarito Errado) e Apostila Simulado item 33 (p. 168): parciais são rascunhos dinâmicos; apenas após estabilização consolida-se o segmento final (que ainda assim requer revisão para registro oficial).",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
-    "source_page": 49,
-    "source_ref": "Gran Cursos, Exercício 016 (p. 49) · Apostila Cap. 7.1 (p. 93)",
-    "is_hot_update": false
+    "source_page": 58,
+    "source_ref": "Gran Cursos, Exercício 016 · Apostila Cap. 7.1",
+    "is_hot_update": false,
+    "source_rect": [
+      0.073,
+      0.6163,
+      0.932,
+      0.7279
+    ],
+    "source_snippet": "O estado parcial indica justamente a possibilidade de revisão à medida que chegam novas informações. A aplicação pode atualizar essa hipótese, substituindo trechos anteriores conforme o funcio..."
   },
   {
     "id": "fala-c07-007",
@@ -2047,9 +2796,16 @@
     ],
     "explanation": "Gran Exercício 018 (p. 49 e 52, Gabarito Errado) e Apostila Simulado item 36 (p. 168): o Whisper original não é streaming nativo nem entrega sozinho diarização institucional, editor CAT, trilha de auditoria ou SLA (por isso na Câmara ele roda acoplado ao sistema Escriba!).",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
-    "source_page": 49,
-    "source_ref": "Gran Cursos, Exercício 018 (p. 49) · Apostila Cap. 7.2 (p. 95) e Simulado 36 (p. 168)",
-    "is_hot_update": true
+    "source_page": 19,
+    "source_ref": "Gran Cursos, Exercício 018 · Apostila Cap. 7.2 e Simulado 36",
+    "is_hot_update": true,
+    "source_rect": [
+      0.073,
+      0.8242,
+      0.9317,
+      0.8932
+    ],
+    "source_snippet": "Da mesma forma, uma solução que usa Whisper em blocos sucessivos pode construir uma experiência próxima de tempo real, mas essa integração não transforma o modelo original em uma API nativa de..."
   },
   {
     "id": "fala-c07-008",
@@ -2066,9 +2822,16 @@
     ],
     "explanation": "Gran Exercício 017 (p. 49), Apostila Bateria 7.5 (p. 98) e Simulado item 37 (p. 168): matrizes de recursos de provedores variam por idioma (ex.: en-US vs. pt-BR), região de datacenter, versão e modalidade (lote vs. streaming).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 98,
-    "source_ref": "Apostila Definitiva, Bateria 7.5 (p. 98) e Gran Ex. 017 (p. 49)",
-    "is_hot_update": false
+    "source_page": 96,
+    "source_ref": "Apostila Definitiva, Bateria 7.5 e Gran Ex. 017",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.3629,
+      0.8839,
+      0.4563
+    ],
+    "source_snippet": "ENTENDA EM 60 SEGUNDOS APIs de nuvem (Google Speech-to-Text, Azure Speech, Amazon Transcribe) recebem áudio por requisição e devolvem transcrição, com recursos como lote, streaming, diarização..."
   },
   {
     "id": "fala-c07-009",
@@ -2085,9 +2848,16 @@
     ],
     "explanation": "Questão autoral do Cap. 7.3 (p. 97–98): expor credenciais no cliente compromete a segurança e o faturamento; usa-se backend autenticado, cofre de segredos e menor privilégio.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 98,
-    "source_ref": "Apostila Definitiva, Cap. 7.3 (p. 97–98)",
-    "is_hot_update": false
+    "source_page": 97,
+    "source_ref": "Apostila Definitiva, Cap. 7.3",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.5148,
+      0.8698,
+      0.5769
+    ],
+    "source_snippet": "API = contrato de requisição e resposta. Segredos ficam em cofre, com menor privilégio e rotação; tráfego com TLS. Código HTTP 200 indica sucesso da requisição, não qualidade do texto."
   },
   {
     "id": "fala-c07-010",
@@ -2105,8 +2875,15 @@
     "explanation": "Gran Exercício 026 (p. 50 e 52, Gabarito Certo) e Apostila Cap. 2.3 (p. 36): o percentil P95 indica o limiar abaixo (ou igual) ao qual se situam 95% das observações.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
     "source_page": 50,
-    "source_ref": "Gran Cursos, Exercício 026 (p. 50) · Apostila Cap. 2.3 (p. 36)",
-    "is_hot_update": false
+    "source_ref": "Gran Cursos, Exercício 026 · Apostila Cap. 2.3",
+    "is_hot_update": false,
+    "source_rect": [
+      0.073,
+      0.3695,
+      0.9321,
+      0.4385
+    ],
+    "source_snippet": "026. 026. (INÉDITA/2026) Considere que uma latência de 3 segundos na transcrição ao vivo tenha sido obtida como percentil 95 das medições. Nesse caso, a proporção de medições até esse valor se..."
   },
   {
     "id": "fala-c08-007",
@@ -2124,8 +2901,15 @@
     "explanation": "Gran Exercício 019 (p. 49 e 52, Gabarito Certo) e Exercício 003 (p. 48): a escuta da gravação garante fidelidade à fonte e previne omissões ou substituições por lembranças imprecisas e viés de automação.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
     "source_page": 49,
-    "source_ref": "Gran Cursos, Exercícios 003 e 019 (p. 48–49)",
-    "is_hot_update": false
+    "source_ref": "Gran Cursos, Exercícios 003 e 019",
+    "is_hot_update": false,
+    "source_rect": [
+      0.073,
+      0.672,
+      0.9321,
+      0.7411
+    ],
+    "source_snippet": "019. 019. (INÉDITA/2026) Para a conferência de uma degravação, é mais adequado utilizar a gravação do que a memória do revisor, uma vez que a gravação visa garantir o acesso à fonte, prevenind..."
   },
   {
     "id": "fala-c08-008",
@@ -2143,8 +2927,15 @@
     "explanation": "Simulado item 44 (p. 168 e 172: 'Revisão ≠ reescrita') e Gran p. 22 e 47: fidelidade não é embelezamento retórico; devem-se preservar autoria, negações, valores, referências e ressalvas.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
     "source_page": 22,
-    "source_ref": "Gran Cursos (p. 22 e 47) · Apostila Simulado item 44 (p. 168)",
-    "is_hot_update": false
+    "source_ref": "Gran Cursos · Apostila Simulado item 44",
+    "is_hot_update": false,
+    "source_rect": [
+      0.073,
+      0.4029,
+      0.9321,
+      0.4924
+    ],
+    "source_snippet": "Revisar significa deixar o orador falando de maneira mais elegante? O objetivo é produzir um registro fiel e adequado ao padrão definido. Melhorar a leitura não autoriza substituir argumentos,..."
   },
   {
     "id": "fala-c08-009",
@@ -2162,8 +2953,15 @@
     "explanation": "Gran Exercício 022 (p. 50 e 52, Gabarito Errado): os sinais e convenções de marcação não são universais; dependem das normas de redação parlamentar adotadas pela instituição.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
     "source_page": 50,
-    "source_ref": "Gran Cursos, Seção 2.4 (p. 25–26) e Exercício 022 (p. 50)",
-    "is_hot_update": false
+    "source_ref": "Gran Cursos, Seção 2.4 e Exercício 022",
+    "is_hot_update": false,
+    "source_rect": [
+      0.073,
+      0.1097,
+      0.9321,
+      0.1574
+    ],
+    "source_snippet": "022. 022. (INÉDITA/2026) Todos os sinais usados na transcrição, definida como a representação escrita da fala, são universais e utilizam o mesmo padrão de marcação de ruídos."
   },
   {
     "id": "fala-c08-010",
@@ -2180,9 +2978,16 @@
     ],
     "explanation": "Cap. 8.2 (p. 106) e Lab Exp. 19 (p. 161): a fila por risco prioriza resultados de deliberação, negações, números/valores, nomes próprios, baixa confiança e sobreposição.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 106,
-    "source_ref": "Apostila Definitiva, Cap. 8.2 (p. 106) e Lab Exp. 19 (p. 161)",
-    "is_hot_update": false
+    "source_page": 161,
+    "source_ref": "Apostila Definitiva, Cap. 8.2 e Lab Exp. 19",
+    "is_hot_update": false,
+    "source_rect": [
+      0.298,
+      0.4455,
+      0.669,
+      0.4909
+    ],
+    "source_snippet": "SIMULAÇÃO DIDÁTICA Trechos: saudação; nome de município com baixa confiança; resultado de votação; negação do relator."
   },
   {
     "id": "fala-c09-009",
@@ -2200,8 +3005,15 @@
     "explanation": "Gran Exercício 025 (p. 50 e 52, Gabarito Certo) e Apostila Lab Exp. 1 (p. 162): áudio limpo isolado não representa o Plenário; benchmark válido exige corpus estratificado e representativo.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
     "source_page": 50,
-    "source_ref": "Gran Cursos, Exercício 025 (p. 50) · Apostila Lab Exp. 1 (p. 162)",
-    "is_hot_update": false
+    "source_ref": "Gran Cursos, Exercício 025 · Apostila Lab Exp. 1",
+    "is_hot_update": false,
+    "source_rect": [
+      0.073,
+      0.2885,
+      0.9319,
+      0.3576
+    ],
+    "source_snippet": "025. 025. (INÉDITA/2026) Para a auditoria da qualidade geral, é mais adequado utilizar a amostra representativa do que a seleção apenas de áudios limpos, uma vez que a amostra representativa v..."
   },
   {
     "id": "fala-c09-010",
@@ -2219,8 +3031,15 @@
     "explanation": "Gran Exercício 027 (p. 50 e 52, Gabarito Errado): adaptação reduz a taxa de erro, mas homofonias, siglas vizinhas (PL × PLP × PEC) e falas sobrepostas continuam exigindo revisão humana.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
     "source_page": 50,
-    "source_ref": "Gran Cursos, Exercício 027 (p. 50)",
-    "is_hot_update": false
+    "source_ref": "Gran Cursos, Exercício 027",
+    "is_hot_update": false,
+    "source_rect": [
+      0.073,
+      0.4505,
+      0.9322,
+      0.5195
+    ],
+    "source_snippet": "027. 027. (INÉDITA/2026) O uso de glossários para adaptação minimiza erros na transcrição, prescindindo-se, portanto, da revisão humana quanto a termos técnicos em sessões parlamentares."
   },
   {
     "id": "fala-c09-011",
@@ -2237,9 +3056,16 @@
     ],
     "explanation": "Cap. 9.2 (p. 120) e Cap. 8.2 (p. 106–108): a trilha de auditoria/histórico de versões garante rastreabilidade entre a hipótese bruta do ASR, as edições humanas e o texto publicado.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 120,
-    "source_ref": "Apostila Definitiva, Cap. 9.2 (p. 118–120)",
-    "is_hot_update": false
+    "source_page": 118,
+    "source_ref": "Apostila Definitiva, Cap. 9.2",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.0777,
+      0.8905,
+      0.9696
+    ],
+    "source_snippet": "Material preparatório independente · edição revisada e ampliada · out/2026 118 9.2 Ferramentas CAT e editores de transcrição"
   },
   {
     "id": "fala-c09-012",
@@ -2256,9 +3082,16 @@
     ],
     "explanation": "Pergunta de recuperação ativa do Cap. 9.1 (p. 117): regras automáticas cegas de ITN podem errar entre valor decimal (1,5) e numeração de subitem (1.5).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 117,
-    "source_ref": "Apostila Definitiva, Cap. 9.1 — Revisão de 1 minuto (p. 117)",
-    "is_hot_update": false
+    "source_page": 116,
+    "source_ref": "Apostila Definitiva, Cap. 9.1 — Revisão de 1 minuto",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.3709,
+      0.892,
+      0.4949
+    ],
+    "source_snippet": "ITN converte forma falada em escrita; TN (normalização de texto) faz o caminho inverso, usado em síntese de fala. Em PLN, “normalização” também designa pré-processamento (minúsculas, remoção d..."
   },
   {
     "id": "fala-c10-007",
@@ -2275,9 +3108,16 @@
     ],
     "explanation": "Simulado Final item 54 (p. 168 e 172): Precisão = VP / R = 6 / 10 = 60%; Revocação = VP / T = 6 / 12 = 50%.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 168,
-    "source_ref": "Apostila Definitiva, Tabela 10 (p. 133) e Simulado item 54 (p. 168 e 172)",
-    "is_hot_update": true
+    "source_page": 134,
+    "source_ref": "Apostila Definitiva, Tabela 10 e Simulado item 54",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1184,
+      0.1076,
+      0.8387,
+      0.1547
+    ],
+    "source_snippet": "Exemplo A busca retorna 10 trechos; 6 são relevantes; no acervo existem 12 relevantes. Cálculo Precisão = 6/10 = 60%; revocação = 6/12 = 50%."
   },
   {
     "id": "fala-c10-008",
@@ -2294,9 +3134,16 @@
     ],
     "explanation": "Cap. 10.1 (p. 131–132: 'Acervo sem metadados é arquivo, não acervo pesquisável') e Gran Ex. 029 (p. 50): o pipeline do acervo encadeia transcrever → revisar → indexar com metadados → buscar → sintetizar.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 132,
-    "source_ref": "Apostila Definitiva, Cap. 10.1 (p. 131–132) e Gran Ex. 029 (p. 50)",
-    "is_hot_update": false
+    "source_page": 129,
+    "source_ref": "Apostila Definitiva, Cap. 10.1 e Gran Ex. 029",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.1793,
+      0.8849,
+      0.3101
+    ],
+    "source_snippet": "sessões, sumarização, indexação e busca. 3.2 Sistemas de busca semântica em acervos parlamentares. 3.3 Geração automática de atas e resumos de sessões. 3.4 Modelos de IA multilíngues e especia..."
   },
   {
     "id": "fala-c10-009",
@@ -2314,8 +3161,15 @@
     "explanation": "Gran Resumo (p. 47) e Exercício 031 (p. 63): o RAG pode recuperar trecho desatualizado, o LLM pode extrapolar além do trecho recuperado ou o trecho pode pertencer a sessão sigilosa que aquele usuário não tem permissão para ler!",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
     "source_page": 47,
-    "source_ref": "Gran Cursos, Resumo (p. 47) e Exercício 031 (p. 63)",
-    "is_hot_update": true
+    "source_ref": "Gran Cursos, Resumo e Exercício 031",
+    "is_hot_update": true,
+    "source_rect": [
+      0.073,
+      0.6228,
+      0.9314,
+      0.756
+    ],
+    "source_snippet": "Quando tiver dúvida em uma questão, volte à tarefa descrita e pergunte o que o resultado realmente permite concluir. Muitas afirmações erradas começam com uma capacidade verdadeira e terminam..."
   },
   {
     "id": "fala-c10-010",
@@ -2332,9 +3186,16 @@
     ],
     "explanation": "Simulado Final item 56 (p. 169 e 172) e Cap. 10.4 (p. 140–142): vincular cada ponto da minuta de ata ao trecho-fonte permite conferência rápida e impede alucinações sem lastro.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 169,
-    "source_ref": "Apostila Definitiva, Cap. 10.4 (p. 142) e Simulado item 56 (p. 169)",
-    "is_hot_update": false
+    "source_page": 140,
+    "source_ref": "Apostila Definitiva, Cap. 10.4 e Simulado item 56",
+    "is_hot_update": false,
+    "source_rect": [
+      0.6092,
+      0.2906,
+      0.95,
+      0.3654
+    ],
+    "source_snippet": "Uma ata gerada que diz “aprovado por unanimidade” precisa do trecho em que o Presidente"
   },
   {
     "id": "fala-c10-011",
@@ -2351,9 +3212,16 @@
     ],
     "explanation": "Cap. 10.1 (p. 132: 'Erro mais comum: paridade entre línguas') e Gran Exercício 034 (p. 51 e 52, Gabarito Errado): modelos multilíngues variam fortemente conforme volume/qualidade de treino em cada língua e domínio.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
-    "source_page": 51,
-    "source_ref": "Gran Cursos, Exercício 034 (p. 51) · Apostila Cap. 10.1 (p. 132)",
-    "is_hot_update": false
+    "source_page": 37,
+    "source_ref": "Gran Cursos, Exercício 034 · Apostila Cap. 10.1",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0729,
+      0.4356,
+      0.9317,
+      0.5345
+    ],
+    "source_snippet": "3. 4. MODELOS DE IA MULTILÍNGUES E ESPECIALIZADOS EM PORTUGUÊS 3. 4. MODELOS DE IA MULTILÍNGUES E ESPECIALIZADOS EM PORTUGUÊS Um modelo multilíngue trabalha com mais de um idioma, mas essa car..."
   },
   {
     "id": "fala-c11-009",
@@ -2370,9 +3238,16 @@
     ],
     "explanation": "Cap. 11.2 (p. 151: 'Erro mais comum: consentimento universal') e Simulado item 58 (p. 169 e 172): a LGPD prevê bases legais próprias nos arts. 7º, 11 e 23 (cumprimento de obrigação legal/regulatória, execução de políticas públicas e atribuições legais do serviço público).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 151,
-    "source_ref": "Apostila Definitiva, Cap. 11.2 (p. 151) e Simulado item 58 (p. 169)",
-    "is_hot_update": true
+    "source_page": 149,
+    "source_ref": "Apostila Definitiva, Cap. 11.2 e Simulado item 58",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1527,
+      0.2279,
+      0.6223,
+      0.2936
+    ],
+    "source_snippet": "• Aplicar princípios (finalidade, necessidade, segurança…) • Saber que consentimento não é a única base •"
   },
   {
     "id": "fala-c11-010",
@@ -2390,8 +3265,15 @@
     "explanation": "Cap. 11.3 (p. 153: 'Disponível ≠ domínio público') e Gran Exercício 037 (p. 51 e 65): disponibilidade pública para transparência legislativa não equivale a licença irrestrita para qualquer reutilização fora da finalidade legal.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 153,
-    "source_ref": "Apostila Definitiva, Cap. 11.3 (p. 151–153) e Gran Ex. 037 (p. 65)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 11.3 e Gran Ex. 037",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.5186,
+      0.8353,
+      0.5775
+    ],
+    "source_snippet": "QUESTÃO · Questão autoral C/E O fato de um conteúdo estar disponível publicamente na internet significa que ele está em domínio público."
   },
   {
     "id": "fala-c11-011",
@@ -2409,8 +3291,15 @@
     "explanation": "Bateria 11.5 (p. 157–158) e Simulado item 60 (p. 169 e 172): segurança exige controles combinados em todo o ciclo de vida (IAM/menor privilégio, logs, cláusulas contratuais de não retenção/não treinamento, backups testados e descarte seguro de cópias temporárias).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 157,
-    "source_ref": "Apostila Definitiva, Bateria 11.5 (p. 157) e Simulado item 60 (p. 169)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Bateria 11.5 e Simulado item 60",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.6949,
+      0.8776,
+      0.7822
+    ],
+    "source_snippet": "11.4 [ ] Ao contratar operador para transcrição, o controlador transfere integralmente sua responsabilidade pelo tratamento. 11.5 [ ] A criptografia, por si só, resolve os riscos de acesso exc..."
   },
   {
     "id": "fala-c11-012",
@@ -2427,9 +3316,16 @@
     ],
     "explanation": "Revisão de 1 minuto do Cap. 11.4 (p. 157: 'hash = integridade; assinatura = autoria'): qualquer pessoa pode recalcular o hash de um arquivo alterado, mas só quem detém a chave privada produz assinatura digital válida.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 157,
-    "source_ref": "Apostila Definitiva, Cap. 11.4 (p. 157) e Simulado item 59 (p. 169)",
-    "is_hot_update": false
+    "source_page": 155,
+    "source_ref": "Apostila Definitiva, Cap. 11.4 e Simulado item 59",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.4199,
+      0.8727,
+      0.5004
+    ],
+    "source_snippet": "Integridade e autenticidade: hash (impressão digital do arquivo) detecta alteração; assinatura digital vincula autoria; cadeia de custódia registra origem, transferências e responsáveis. Risco..."
   },
   {
     "id": "fala-c12-006",
@@ -2446,9 +3342,16 @@
     ],
     "explanation": "Lab Exp. 8 (p. 162) e Simulado item 43 (p. 168): atribuir palavras certas ao deputado errado é erro gravíssimo no registro parlamentar; separam-se os turnos e a autoria primeiro.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 162,
-    "source_ref": "Apostila Definitiva, Cap. 12 — Lab Experimento 8 (p. 162)",
-    "is_hot_update": false
+    "source_page": 160,
+    "source_ref": "Apostila Definitiva, Cap. 12 — Lab Experimento 8",
+    "is_hot_update": false,
+    "source_rect": [
+      0.298,
+      0.8289,
+      0.6617,
+      0.8743
+    ],
+    "source_snippet": "SIMULAÇÃO DIDÁTICA Saída: L1 (0–4 s), L2 (4–10 s), L1 (10– 14 s). Referência: Presidente (0–4), Relatora (4–8), Membro (7–10),"
   },
   {
     "id": "fala-c12-007",
@@ -2466,8 +3369,15 @@
     "explanation": "Lab Exp. 12 (p. 161): homofonia/quase-homofonia de vocabulário técnico parlamentar ('coro' × 'quórum') é caso clássico para lista lexical / contextual biasing e LM adaptation com textos da Câmara.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 161,
-    "source_ref": "Apostila Definitiva, Cap. 12 — Lab Experimento 12 (p. 161)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 12 — Lab Experimento 12",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1184,
+      0.1882,
+      0.8703,
+      0.2566
+    ],
+    "source_snippet": "Sem lista: “houve falta de coro”. Proponha a correção estrutural. 13 Contextual biasing SIMULAÇÃO DIDÁTICA"
   },
   {
     "id": "fala-c12-008",
@@ -2485,8 +3395,15 @@
     "explanation": "Gran Seção 4.3 (p. 45): backup nunca testado pode falhar na hora do incidente; além disso, corrigir/restrigir um arquivo exige alcançar cópias temporárias, índices vetoriais e resumos derivados.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
     "source_page": 45,
-    "source_ref": "Gran Cursos, Seção 4.3 (p. 45)",
-    "is_hot_update": false
+    "source_ref": "Gran Cursos, Seção 4.3",
+    "is_hot_update": false,
+    "source_rect": [
+      0.073,
+      0.1097,
+      0.9319,
+      0.2215
+    ],
+    "source_snippet": "Por fim, a continuidade depende de cópias de segurança, testes de recuperação e procedimentos para incidentes. Não basta criar backups sem verificar se eles podem ser restaurados. Da mesma for..."
   },
   {
     "id": "fala-c01-016",
@@ -2504,8 +3421,15 @@
     "explanation": "Pela Tabela 4 (p. 14): 48.000 × 16 × 1 = 768.000 bit/s = 768 kbit/s.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 14,
-    "source_ref": "Apostila Definitiva, Cap. 1.1 — Tabela 4 (p. 14)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 1.1 — Tabela 4",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1184,
+      0.794,
+      0.8589,
+      0.8547
+    ],
+    "source_snippet": "Cálculo 16.000 × 16 × 1 = 256.000 bits/s = 256 kbit/s ≈ 32 kB por segundo ≈ 115 MB por hora. Interpretação Uma sessão de 4 horas, mono, 16 kHz/16 bits, ocupa ≈ 460 MB sem compressão."
   },
   {
     "id": "fala-c01-017",
@@ -2522,9 +3446,16 @@
     ],
     "explanation": "Com fs = 8 kHz, o limite superior de frequência representável sem aliasing é fs/2 ≈ 4 kHz (Cap. 1.1, p. 17 e 25).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 17,
-    "source_ref": "Apostila Definitiva, Cap. 1.1 (p. 17 e 25)",
-    "is_hot_update": false
+    "source_page": 24,
+    "source_ref": "Apostila Definitiva, Cap. 1.1",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.4375,
+      0.8817,
+      0.5249
+    ],
+    "source_snippet": "1.1 [ ] Taxa de amostragem e profundidade de bits são sinônimos que indicam a qualidade do áudio digital. 1.2 [ ] Pelo critério de Nyquist, uma gravação a 16 kHz pode representar frequências d..."
   },
   {
     "id": "fala-c02-018",
@@ -2541,9 +3472,16 @@
     ],
     "explanation": "WER = (S + D + I) / N = (3 + 2 + 0) / 20 = 5 / 20 = 25% (Tabela 6, p. 33).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 33,
-    "source_ref": "Apostila Definitiva, Cap. 2.2 — Tabela 6 (p. 33)",
-    "is_hot_update": false
+    "source_page": 32,
+    "source_ref": "Apostila Definitiva, Cap. 2.2 — Tabela 6",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.3898,
+      0.8762,
+      0.4832
+    ],
+    "source_snippet": "EXEMPLO PARLAMENTAR Referência: “a comissão aprovou o requerimento” (5 palavras). Hipótese: “a comissão aprovou requerimento hoje”. Houve 1 deleção (“o”) e 1 inserção (“hoje”): WER = 2/5 = 40%..."
   },
   {
     "id": "fala-c02-019",
@@ -2560,9 +3498,16 @@
     ],
     "explanation": "Como N = 4 (palavras da referência), WER = (1 + 0 + 5) / 4 = 6 / 4 = 1,50 = 150% (Cap. 2.2, p. 33–39 e Glossário, p. 174).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 39,
-    "source_ref": "Apostila Definitiva, Cap. 2.2 — Flashcards (p. 39) e Glossário (p. 174)",
-    "is_hot_update": false
+    "source_page": 38,
+    "source_ref": "Apostila Definitiva, Cap. 2.2 — Flashcards e Glossário",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.4567,
+      0.8529,
+      0.5005
+    ],
+    "source_snippet": "2.4 [ ] Referência com 8 palavras; hipótese com 1 substituição, 1 deleção e 2 inserções: WER = 50%."
   },
   {
     "id": "fala-c03-013",
@@ -2579,9 +3524,16 @@
     ],
     "explanation": "Glossário Tabela 22 (p. 174) e Flashcards Cap. 3 (p. 56): atenção é cálculo matricial de pesos sobre vetores; não é consciência nem elimina alucinação (p. 48).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 174,
-    "source_ref": "Apostila Definitiva, Cap. 3 (p. 48, 56) e Glossário (p. 174)",
-    "is_hot_update": false
+    "source_page": 45,
+    "source_ref": "Apostila Definitiva, Cap. 3 e Glossário",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.7197,
+      0.8478,
+      0.7617
+    ],
+    "source_snippet": "Limite da analogia: o marca-texto humano entende o conteúdo; a atenção é um cálculo de pesos entre vetores, sem compreensão."
   },
   {
     "id": "fala-c03-014",
@@ -2598,9 +3550,16 @@
     ],
     "explanation": "Simulado Final item 13 (p. 171) e Glossário (p. 174): o RNN-T integra codificador acústico + rede de predição autorregressiva + rede conjunta (joint network).",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 174,
-    "source_ref": "Apostila Definitiva, Simulado item 13 (p. 171) e Glossário (p. 174)",
-    "is_hot_update": false
+    "source_page": 46,
+    "source_ref": "Apostila Definitiva, Simulado item 13 e Glossário",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.3526,
+      0.8618,
+      0.4583
+    ],
+    "source_snippet": "flexível. A geração autorregressiva condiciona cada token aos anteriores, o que dá fluência, mas pode produzir omissões, repetições ou texto inventado quando o áudio é ambíguo. RNN-T (Graves,..."
   },
   {
     "id": "fala-c03-015",
@@ -2618,8 +3577,15 @@
     "explanation": "Gran Resumo (p. 46) e Exercício 011 (p. 49 e 52, Gabarito Errado): não é verdade que todos os modelos de transcrição sejam end-to-end ou usem uma única arquitetura neural.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
     "source_page": 46,
-    "source_ref": "Gran Cursos, Resumo (p. 46) e Exercício 011 (p. 49)",
-    "is_hot_update": false
+    "source_ref": "Gran Cursos, Resumo e Exercício 011",
+    "is_hot_update": false,
+    "source_rect": [
+      0.073,
+      0.2466,
+      0.9318,
+      0.3584
+    ],
+    "source_snippet": "Nos modelos end-to-end, o aprendizado aproxima de forma integrada a entrada sonora e a sequência de saída. Isso não elimina representações internas, pré-processamento ou revisão. CTC, transduc..."
   },
   {
     "id": "fala-c04-006",
@@ -2636,9 +3602,16 @@
     ],
     "explanation": "Cap. 4.1 (p. 58–61) e Simulado item 17 (p. 171): na cascata, o LLM a jusante depende cegamente do texto intermediário produzido pelo ASR, propagando erros iniciais.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 61,
-    "source_ref": "Apostila Definitiva, Cap. 4.1 (p. 58–61) e Simulado 17 (p. 171)",
-    "is_hot_update": false
+    "source_page": 62,
+    "source_ref": "Apostila Definitiva, Cap. 4.1 e Simulado 17",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1756,
+      0.4678,
+      0.6673,
+      0.5011
+    ],
+    "source_snippet": "C apenas o texto achar que o LLM ouve o áudio cascata = texto"
   },
   {
     "id": "fala-c05-011",
@@ -2655,9 +3628,16 @@
     ],
     "explanation": "Objetivos e Recuperação Ativa do Cap. 5.2 (p. 68–70): em vez de tratar biometria vocal sensível (1:N) de todos os participantes, pode-se vincular turnos aos metadados do sistema de som/painel de oradores da sessão e revisão com vídeo.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 70,
-    "source_ref": "Apostila Definitiva, Cap. 5.2 (p. 68–70)",
-    "is_hot_update": false
+    "source_page": 67,
+    "source_ref": "Apostila Definitiva, Cap. 5.2",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1527,
+      0.742,
+      0.6337,
+      0.8071
+    ],
+    "source_snippet": "Relacionar identificação a biometria e LGPD • Saber quando a voz vira dado sensível • Propor alternativas não biométricas para nomear oradores"
   },
   {
     "id": "fala-c05-012",
@@ -2674,9 +3654,16 @@
     ],
     "explanation": "Quadro Não Confunda e Pegadinha CEBRASPE da p. 69–70: 'Erro mais comum: toda voz = biometria. Voz vira biometria sensível quando tratada para identificar unicamente'.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 69,
-    "source_ref": "Apostila Definitiva, Cap. 5.2 (p. 69–70) e Cap. 11.1 (p. 148)",
-    "is_hot_update": true
+    "source_page": 146,
+    "source_ref": "Apostila Definitiva, Cap. 5.2 e Cap. 11.1",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1298,
+      0.3083,
+      0.863,
+      0.4391
+    ],
+    "source_snippet": "Pré-requisito: Tópico 5.2. ENTENDA EM 60 SEGUNDOS Dado pessoal é informação de pessoa identificada ou identificável — a voz gravada e o nome do orador são exemplos. Dado sensível inclui, entre..."
   },
   {
     "id": "fala-c06-010",
@@ -2693,9 +3680,16 @@
     ],
     "explanation": "Recuperação ativa do Cap. 6.1 (p. 79) e Gran Ex. 014 (p. 49): perguntas, ironias, vocativos e escopo de negações dependem fortemente de pausas e prosódia do áudio.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 79,
-    "source_ref": "Apostila Definitiva, Cap. 6.1 (p. 79) e Gran Ex. 014 (p. 49)",
-    "is_hot_update": false
+    "source_page": 77,
+    "source_ref": "Apostila Definitiva, Cap. 6.1 e Gran Ex. 014",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.6466,
+      0.8402,
+      0.7272
+    ],
+    "source_snippet": "ANALOGIA · Analogia que ajuda Pontuar é colocar os sinais de trânsito numa estrada que veio sem placas. Limite da analogia: o motorista vê a estrada; o modelo só tem pistas (pausas, entonação,..."
   },
   {
     "id": "fala-c06-011",
@@ -2713,8 +3707,15 @@
     "explanation": "Cap. 6.4 (p. 87: 'Erro mais comum: traduzir silenciosamente') e Simulado item 32 (p. 168 e 171: 'transcrever ≠ traduzir').",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 87,
-    "source_ref": "Apostila Definitiva, Cap. 6.4 (p. 87) e Simulado item 32 (p. 168)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 6.4 e Simulado item 32",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1298,
+      0.3743,
+      0.7846,
+      0.4377
+    ],
+    "source_snippet": "LEMBRE-SE · Revisão de um minuto Memorize: Code-switching ≠ empréstimo ≠ nome próprio; autocorreção é conteúdo. Erro mais comum: Traduzir silenciosamente."
   },
   {
     "id": "fala-c07-011",
@@ -2732,8 +3733,15 @@
     "explanation": "Cap. 7.3 (p. 97) e Gran Seção 2.6 (p. 28): exportar texto, tempos e metadados em formatos interoperáveis evita ficar refém de um único fornecedor.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 97,
-    "source_ref": "Apostila Definitiva, Cap. 7.3 (p. 97) e Gran (p. 28)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 7.3 e Gran",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.4094,
+      0.8616,
+      0.5151
+    ],
+    "source_snippet": "CustomClass), com ressalva de que nem todos os modelos suportam; Azure oferece transcrição em lote assíncrona e reconhecimento em tempo real. Critérios: acurácia por estrato, entidades crítica..."
   },
   {
     "id": "fala-c08-011",
@@ -2751,8 +3759,15 @@
     "explanation": "Exemplo Parlamentar do Cap. 8.2 (p. 105): ganho relatado de cerca de 20% na produtividade, mesmo com redução de quadro, sem jamais substituir a revisão e redação humana qualificada.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 105,
-    "source_ref": "Apostila Definitiva, Cap. 8.2 — Caso Real Câmara (p. 105 e 160)",
-    "is_hot_update": true
+    "source_ref": "Apostila Definitiva, Cap. 8.2 — Caso Real Câmara",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1298,
+      0.7399,
+      0.8762,
+      0.8333
+    ],
+    "source_snippet": "EXEMPLO PARLAMENTAR Caso real (Câmara, 2026): revisão humana obrigatória por analistas de registro e redação em todo o texto transcrito; guias para nomes próprios; listas lexicais. A apresenta..."
   },
   {
     "id": "fala-c08-012",
@@ -2770,8 +3785,15 @@
     "explanation": "Tabela 'Funcionamento passo a passo' do HITL (p. 106): 'O que pode dar errado: retreinar/atualizar listas com correções não validadas'.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
     "source_page": 106,
-    "source_ref": "Apostila Definitiva, Cap. 8.2 — Passo a passo (p. 106)",
-    "is_hot_update": false
+    "source_ref": "Apostila Definitiva, Cap. 8.2 — Passo a passo",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1184,
+      0.3011,
+      0.7152,
+      0.3359
+    ],
+    "source_snippet": "Aprendizado correções validadas atualizar listas e testes melhoria contínua"
   },
   {
     "id": "fala-c08-013",
@@ -2788,9 +3810,16 @@
     ],
     "explanation": "Gran Seção 2.1 e Tabela 4 (p. 21–22): transcrição/degravação mantém vínculo sequencial com as falas pronunciadas; resumo seleciona e reorganiza apenas pontos principais.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
-    "source_page": 21,
-    "source_ref": "Gran Cursos, Seção 2.1 (p. 21–22)",
-    "is_hot_update": false
+    "source_page": 33,
+    "source_ref": "Gran Cursos, Seção 2.1",
+    "is_hot_update": false,
+    "source_rect": [
+      0.073,
+      0.4044,
+      0.9322,
+      0.5162
+    ],
+    "source_snippet": "O esquema mostra que diferentes produtos podem nascer da mesma transcrição validada. Um índice facilita a recuperação; um resumo facilita uma leitura inicial; uma resposta gerada pode combinar..."
   },
   {
     "id": "fala-c09-013",
@@ -2807,9 +3836,16 @@
     ],
     "explanation": "Pela Tabela 9 (p. 121): taxa = (E / 10.000) × 1.000 ≤ 0,5 → E / 10 ≤ 0,5 → E ≤ 5 erros críticos.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 121,
-    "source_ref": "Apostila Definitiva, Cap. 9.3 — Tabela 9 (p. 121)",
-    "is_hot_update": false
+    "source_page": 122,
+    "source_ref": "Apostila Definitiva, Cap. 9.3 — Tabela 9",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1184,
+      0.1076,
+      0.872,
+      0.1683
+    ],
+    "source_snippet": "Exemplo Amostra de 4.000 palavras com 6 erros críticos (nomes, números, negações); limite contratual: 1 por 1.000. Cálculo (6 / 4.000) × 1.000 = 1,5 erro crítico por 1.000 palavras."
   },
   {
     "id": "fala-c09-014",
@@ -2826,9 +3862,16 @@
     ],
     "explanation": "Cap. 9.3 (p. 120–123 e Flashcards p. 127) e Gran Seção 2.7 (p. 29): a dupla revisão independente reduz falhas humanas e viés de automação nos trechos mais sensíveis.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 127,
-    "source_ref": "Apostila Definitiva, Cap. 9.3 (p. 123, 127) e Gran (p. 29)",
-    "is_hot_update": false
+    "source_page": 120,
+    "source_ref": "Apostila Definitiva, Cap. 9.3 e Gran",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.2768,
+      0.7847,
+      0.3671
+    ],
+    "source_snippet": "Recuperação ativa: Que recurso do editor garante rastreabilidade? 9.3 Controle de qualidade: dupla revisão, amostragem e SLA"
   },
   {
     "id": "fala-c10-012",
@@ -2845,9 +3888,16 @@
     ],
     "explanation": "Cap. 10.2 (p. 132–136), Flashcards (p. 143) e Glossário (p. 175): o banco vetorial indexa embeddings para busca rápida de vizinhos semânticos, combinando-se a filtros de metadados.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 175,
-    "source_ref": "Apostila Definitiva, Cap. 10.2 (p. 143) e Glossário (p. 175)",
-    "is_hot_update": false
+    "source_page": 133,
+    "source_ref": "Apostila Definitiva, Cap. 10.2 e Glossário",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1098,
+      0.5982,
+      0.8951,
+      0.6603
+    ],
+    "source_snippet": "Embeddings: vetores em que proximidade (ex.: cosseno) sugere similaridade de sentido. Banco vetorial: armazena vetores e encontra vizinhos de forma eficiente. Busca lexical (ex.: BM25) pontua..."
   },
   {
     "id": "fala-c10-013",
@@ -2864,9 +3914,16 @@
     ],
     "explanation": "Gran Resumo (p. 47) e Exercício 033 (p. 64): 'uma paráfrase não deve aparecer como citação literal', nem se deve apagar ressalvas que condicionavam a posição do parlamentar.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
-    "source_page": 64,
-    "source_ref": "Gran Cursos, Resumo (p. 47) e Exercício 033 (p. 64)",
-    "is_hot_update": false
+    "source_page": 47,
+    "source_ref": "Gran Cursos, Resumo e Exercício 033",
+    "is_hot_update": false,
+    "source_rect": [
+      0.073,
+      0.4304,
+      0.9318,
+      0.5208
+    ],
+    "source_snippet": "Atas e resumos selecionam e organizam informações conforme objetivos próprios. Uma proposta não é uma decisão; uma manifestação favorável não comprova aprovação; uma paráfrase não deve aparece..."
   },
   {
     "id": "fala-c11-013",
@@ -2884,8 +3941,15 @@
     "explanation": "Gran Exercício 035 (p. 65, Gabarito Certo) e Apostila Cap. 11.2 (p. 149–151): a minimização corresponde ao princípio da necessidade na LGPD.",
     "source_pdf": "2026-11-27-15-26-46-ce5b651ddaef4b8bbf4b70b38bd31721.pdf",
     "source_page": 65,
-    "source_ref": "Gran Cursos, Exercício 035 (p. 65) · Apostila Cap. 11.2 (p. 151)",
-    "is_hot_update": false
+    "source_ref": "Gran Cursos, Exercício 035 · Apostila Cap. 11.2",
+    "is_hot_update": false,
+    "source_rect": [
+      0.073,
+      0.2204,
+      0.932,
+      0.3298
+    ],
+    "source_snippet": "coleta, exposição e retenção excessivas. Ela se relaciona ao princípio da necessidade previsto na LGPD. Em um fluxo de transcrição, isso exige olhar também para cópias temporárias, resumos e l..."
   },
   {
     "id": "fala-c11-014",
@@ -2902,8 +3966,15 @@
     ],
     "explanation": "Bateria 11.6 (p. 157–158): prompts são suscetíveis a vazamento e prompt injection; segredos jamais vão no prompt, ficando isolados no backend/cofre de segredos.",
     "source_pdf": "Apostila_Reconhecimento_de_Fala_Transcricao_e_IA_Edicao_Definitiva.pdf",
-    "source_page": 157,
-    "source_ref": "Apostila Definitiva, Cap. 11.4 — Bateria 11.6 (p. 157–158)",
-    "is_hot_update": false
+    "source_page": 158,
+    "source_ref": "Apostila Definitiva, Cap. 11.4 — Bateria 11.6",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1184,
+      0.2232,
+      0.6837,
+      0.2445
+    ],
+    "source_snippet": "11.6 E podem ser incluídos prompt como cofre segredos em cofre"
   }
 ]

@@ -1,6 +1,6 @@
 # HANDOFF — Sniper de Lacunas (Jogo Revisão · Câmara dos Deputados)
 
-> **Estado atualizado em 2026-12-12:** Deploy de Produção na Vercel concluído e **homologado em teste real pelo proprietário** (`dpl_5ZmHNiobDiYXHHy9XKxmSK4TWxVN`, commit `9ba60f2` na branch `main`). Persistência em nuvem ativa via **Vercel Blob Privado** (`store_iae1fLLT70rjTD8N` / `sniper-lacunas-usuarios`, região `gru1` — São Paulo) com perfis 100% isolados para **Evans** e **Carla**, além de suporte híbrido 100% funcional no modo local Windows (`Iniciar_Jogo_Revisao.bat`).
+> **Estado atualizado em 2026-12-13:** Visualizador **PDF.js de precisão cirúrgica** implementado com mapeamento `PyMuPDF` da página didática exata + coordenadas `[x0, y0, x1, y1]` do trecho em todas as **335 questões** (rolagem automática e grifo amarelo direto no local exato da apostila, eliminando o travamento de `#page=` em `<iframe>`). Deploy de Produção na Vercel ativo em `https://jogo-revisao.vercel.app` com persistência em **Vercel Blob Privado** (`sniper-lacunas-usuarios`, região `gru1`) e perfis isolados **Evans** e **Carla**.
 
 > **Documento de passagem de contexto completo para IAs e desenvolvedores.**
 > - Última atualização: `2026-12-12`

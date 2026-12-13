@@ -4,6 +4,18 @@ Todas as mudanças relevantes deste projeto são documentadas neste arquivo.
 
 ---
 
+## [1.3.0] — 2026-12-13 — Visualizador PDF.js com Rolagem e Grifo no Local Exato
+### Adicionado
+- Mapeamento com `PyMuPDF` da **página exata da teoria didática** e das **coordenadas exatas das linhas (`source_rect = [x0, y0, x1, y1]`) + trecho literal (`source_snippet`)** para todas as **335 questões** (`154` páginas únicas em RICD e `94` páginas únicas em Fala & IA).
+- Visualizador embutido **Mozilla PDF.js** (`static/vendor/pdfjs/`) com renderização em alta definição, quadro marcador amarelo pulsante sobre o parágrafo/fórmula exato da questão, rolagem automática centralizada no trecho e controles de página (`◀ / ▶`), zoom (`− / +`) e botão **`🎯 Ir ao Trecho`**.
+- Suporte a HTTP Range Requests (`206 Partial Content`) e MIME `.mjs` no servidor local `server.py`.
+
+### Corrigido
+- Eliminado o bug do `<iframe>` nativo de navegadores Chromium/Mobile que ignorava mudanças apenas no hash `#page=N` ao abrir múltiplas perguntas do mesmo PDF.
+- Redirecionadas 164 questões de RICD (que antes caíam no *Resumo Mestre* final) e 99 de Fala & IA para as páginas exatas da explicação principal no corpo da apostila.
+
+---
+
 ## [1.2.0] — 2026-12-12 — Produção Online na Vercel & Homologação
 ### Adicionado
 - Deploy em produção na **Vercel** (`https://jogo-revisao.vercel.app`, região `gru1` — São Paulo) integrado automaticamente à branch `main` do GitHub.

@@ -1,8 +1,18 @@
 # Tasks — Sniper de Lacunas (Jogo Revisão · Câmara dos Deputados)
 
-Última atualização: `2026-12-12`
+Última atualização: `2026-12-13`
 
 Este arquivo acompanha o estado objetivo das entregas, correções e homologações do projeto. Os detalhes arquiteturais e operacionais estão em `HANDOFF.md` e o histórico de versões em `CHANGELOG.md`.
+
+---
+
+## Precisão de Página e Grifo no Local Exato do PDF (PDF.js + PyMuPDF) — 2026-12-13
+
+- [x] Auditar os 14 PDFs com `PyMuPDF` identificando limites entre corpo teórico didático e seções finais de resumo/gabarito.
+- [x] Mapear página teórica exata (`source_page`), retângulo normalizado das linhas (`source_rect`) e trecho literal (`source_snippet`) em 100% das **335 questões** (`cards_ricd.json` e `cards_fala_ia.json`).
+- [x] Substituir `<iframe>` nativo (que travava na mesma página ao mudar apenas `#page=`) pelo motor **PDF.js** local (`static/vendor/pdfjs/`) com destaque visual amarelo e rolagem automática até o parágrafo exato da apostila.
+- [x] Adicionar suporte a `206 Partial Content` (Range Requests) e MIME `.mjs` em `server.py` e cópia recursiva em `build_vercel.py`.
+- [x] Publicar e validar entrega em produção na Vercel (`https://jogo-revisao.vercel.app`) sem afetar dados dos perfis `Evans` e `Carla`.
 
 ---
 

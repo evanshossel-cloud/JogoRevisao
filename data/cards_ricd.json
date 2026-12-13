@@ -14,9 +14,16 @@
     ],
     "explanation": "Cada Estado e o DF elegem no mínimo 8 e no máximo 70 Deputados Federais pelo sistema proporcional; já os Territórios Federais têm número fixo de 4 Deputados (e não elegem Senadores).",
     "source_pdf": "01- RICD_Aula 01 (21-09-2025).pdf",
-    "source_page": 130,
-    "source_ref": "Aula 01 (Resumo Mestre, p. 130)",
-    "is_hot_update": false
+    "source_page": 12,
+    "source_ref": "Aula 01",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.7434,
+      0.953,
+      0.8539
+    ],
+    "source_snippet": "Por exemplo, no DF são eleitos 8 Deputados Federais a cada 4 anos, já no estado de São Paulo a eleição recai sobre o número máximo, 70 Deputados Federais. A Constituição fixou o quantitativo d..."
   },
   {
     "id": "ricd-a01-002",
@@ -33,9 +40,16 @@
     ],
     "explanation": "Os demais cargos da Mesa do CN são ocupados alternadamente por membros das Mesas da CD e do SF: o 1º Vice-Presidente da Mesa do CN é o 1º Vice da CD (Deputado) e o 2º Vice é do SF (Senador).",
     "source_pdf": "01- RICD_Aula 01 (21-09-2025).pdf",
-    "source_page": 131,
-    "source_ref": "Aula 01 (Resumo Mestre, p. 131)",
-    "is_hot_update": false
+    "source_page": 20,
+    "source_ref": "Aula 01",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.5291,
+      0.8815,
+      0.623
+    ],
+    "source_snippet": "Mesa do Congresso, mas é um Senador)? Se você disse que o 1º Vice-Presidente da Mesa do Congresso (um Deputado) será o substituto, você ACERTOU. Esse tema já foi julgado pelo STF. Veja um pequ..."
   },
   {
     "id": "ricd-a01-003",
@@ -52,9 +66,16 @@
     ],
     "explanation": "A legislatura (e cada ano legislativo) vai de 1º/02 a 31/01; não confunda com a Sessão Legislativa Ordinária (SLO), cujo primeiro período vai de 02/02 a 17/07.",
     "source_pdf": "01- RICD_Aula 01 (21-09-2025).pdf",
-    "source_page": 131,
-    "source_ref": "Aula 01 (Resumo Mestre, p. 131)",
-    "is_hot_update": false
+    "source_page": 21,
+    "source_ref": "Aula 01",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.651,
+      0.9531,
+      0.7553
+    ],
+    "source_snippet": "Legislatura é o intervalo de tempo que compreende o período de 4 anos, que coincide com o mandato de Deputado Federal. Inicia-se no dia 1º de fevereiro do ano seguinte àquele em que forem real..."
   },
   {
     "id": "ricd-a01-004",
@@ -71,9 +92,16 @@
     ],
     "explanation": "A SLO compreende 02/02 a 17/07 (1º período) e 1º/08 a 22/12 (2º período). Se o CN não aprovar o PLDO, a SLO não será interrompida em julho.",
     "source_pdf": "01- RICD_Aula 01 (21-09-2025).pdf",
-    "source_page": 131,
-    "source_ref": "Aula 01 (Resumo Mestre, p. 131)",
-    "is_hot_update": false
+    "source_page": 23,
+    "source_ref": "Aula 01",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0991,
+      0.675,
+      0.9055,
+      0.7758
+    ],
+    "source_snippet": "após o encerramento do primeiro período legislativo, cuja data de encerramento é 17 de julho ou o primeiro dia útil subsequente caso a reunião marcada para essa data recaía em sábado, domingo..."
   },
   {
     "id": "ricd-a01-005",
@@ -90,9 +118,16 @@
     ],
     "explanation": "A não aprovação do PLDO impede o recesso parlamentar do meio do ano (18/07 a 31/07), mantendo-se em funcionamento o primeiro período legislativo.",
     "source_pdf": "01- RICD_Aula 01 (21-09-2025).pdf",
-    "source_page": 131,
-    "source_ref": "Aula 01 (Resumo Mestre, p. 131)",
-    "is_hot_update": false
+    "source_page": 23,
+    "source_ref": "Aula 01",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0991,
+      0.7882,
+      0.9049,
+      0.889
+    ],
+    "source_snippet": "e, sobre isso, os doutrinadores simplesmente silenciam sobre as implicações de não aprovação do PLDO até o dia 22 de dezembro. De acordo com o Ato das Disposições Transitórias, o projeto de le..."
   },
   {
     "id": "ricd-a01-006",
@@ -109,9 +144,16 @@
     ],
     "explanation": "Nas hipóteses de urgência ou interesse público relevante (CF, art. 57, § 6º, II), exige-se aprovação da maioria absoluta da Câmara e do Senado, diferentemente das hipóteses de estado de defesa, intervenção federal, pedido de estado de sítio e posse presidencial.",
     "source_pdf": "01- RICD_Aula 01 (21-09-2025).pdf",
-    "source_page": 131,
-    "source_ref": "Aula 01 (Resumo Mestre, p. 131)",
-    "is_hot_update": false
+    "source_page": 33,
+    "source_ref": "Aula 01",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.6651,
+      0.9522,
+      0.7242
+    ],
+    "source_snippet": "Em caso de urgência ou interesse público relevante, independentemente do solicitante, a convocação extraordinária do Congresso Nacional dependerá da aprovação pela maioria absoluta dos membros..."
   },
   {
     "id": "ricd-a01-007",
@@ -128,9 +170,16 @@
     ],
     "explanation": "Na SLE, a pauta fica restrita à matéria objeto da convocação e às medidas provisórias em vigor, que são automaticamente incluídas na pauta de deliberação.",
     "source_pdf": "01- RICD_Aula 01 (21-09-2025).pdf",
-    "source_page": 131,
-    "source_ref": "Aula 01 (Resumo Mestre, p. 131)",
-    "is_hot_update": false
+    "source_page": 41,
+    "source_ref": "Aula 01",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.6906,
+      0.953,
+      0.7845
+    ],
+    "source_snippet": "Regimento Interno dessa Casa se limitou a dizer que a Câmara dos Deputados se reunirá durante as SLEs quando, com este caráter, for convocado o Congresso Nacional. E acrescentou que, quando co..."
   },
   {
     "id": "ricd-a01-008",
@@ -147,9 +196,16 @@
     ],
     "explanation": "Reunir-se temporariamente fora da sede da Câmara exige: (i) motivo relevante ou força maior; (ii) deliberação da Mesa; e (iii) confirmação pela maioria absoluta dos Deputados (257). Já a alteração provisória da sede do Congresso Nacional exige Decreto Legislativo.",
     "source_pdf": "01- RICD_Aula 01 (21-09-2025).pdf",
-    "source_page": 132,
-    "source_ref": "Aula 01 (Resumo Mestre, p. 132)",
-    "is_hot_update": false
+    "source_page": 38,
+    "source_ref": "Aula 01",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.4395,
+      0.9531,
+      0.5508
+    ],
+    "source_snippet": "justificariam a reunião em outro edifício ou em ponto diverso no território nacional são guerra, calamidade pública e comoção interna. Além dessas, qualquer outra situação que possa ser consid..."
   },
   {
     "id": "ricd-a01-009",
@@ -166,9 +222,16 @@
     ],
     "explanation": "Enquanto a reunião eventual da Câmara fora do Palácio do Congresso depende de deliberação da Mesa confirmada por maioria absoluta da CD, a mudança temporária da sede do Congresso Nacional faz-se por Decreto Legislativo (CF, art. 49, VI).",
     "source_pdf": "01- RICD_Aula 01 (21-09-2025).pdf",
-    "source_page": 132,
-    "source_ref": "Aula 01 (Resumo Mestre, p. 132)",
-    "is_hot_update": false
+    "source_page": 39,
+    "source_ref": "Aula 01",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.08,
+      0.8815,
+      0.1238
+    ],
+    "source_snippet": "– Mudança temporária da sede do Congresso – Câmara + Senado (CF, art. 49, VI) → Aprovação de projeto de Decreto Legislativo pelo Plenário das duas Casas."
   },
   {
     "id": "ricd-a01-010",
@@ -185,9 +248,16 @@
     ],
     "explanation": "Como o mandato da Mesa Diretora é de 2 anos, só há sessões preparatórias antes da 1ª SLO (1º/02: posse dos Deputados e eleição da Mesa) e antes da 3ª SLO (apenas eleição da Mesa, em data e hora fixadas pelo Presidente da CD antes de inaugurados os trabalhos do CN).",
     "source_pdf": "01- RICD_Aula 01 (21-09-2025).pdf",
-    "source_page": 132,
-    "source_ref": "Aula 01 (Resumo Mestre, p. 132)",
-    "is_hot_update": false
+    "source_page": 42,
+    "source_ref": "Aula 01",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.3378,
+      0.9531,
+      0.4318
+    ],
+    "source_snippet": "As Sessões Legislativas decorrem de regra constitucional (CF, art. 57, caput, e §§ 1º, 2º, 6º a 8º) referente ao funcionamento do Congresso Nacional. São as Sessões Legislativas Ordinárias – S..."
   },
   {
     "id": "ricd-a01-011",
@@ -204,9 +274,16 @@
     ],
     "explanation": "O critério regimental subsidiário na falta do último Presidente reeleito combina primeiro a antiguidade parlamentar (maior número de legislaturas) e, dentro desse grupo, a maior idade (mais idoso).",
     "source_pdf": "01- RICD_Aula 01 (21-09-2025).pdf",
-    "source_page": 134,
-    "source_ref": "Aula 01 (Resumo Mestre, p. 134)",
-    "is_hot_update": false
+    "source_page": 52,
+    "source_ref": "Aula 01",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.4576,
+      0.9521,
+      0.5728
+    ],
+    "source_snippet": "fevereiro, mesmo se essa data recair em sábado, domingo ou feriado. Como exemplo, no dia 1º de fevereiro de 2015 (domingo) os Deputados diplomados tomaram posse e elegeram a Mesa da Câmara dos..."
   },
   {
     "id": "ricd-a01-012",
@@ -223,9 +300,16 @@
     ],
     "explanation": "Não há quórum mínimo para abrir a sessão preparatória de posse dos candidatos diplomados (presente qualquer número), tampouco há horário regimentalmente fixado para essa sessão.",
     "source_pdf": "01- RICD_Aula 01 (21-09-2025).pdf",
-    "source_page": 134,
-    "source_ref": "Aula 01 (Resumo Mestre, p. 134)",
-    "is_hot_update": false
+    "source_page": 53,
+    "source_ref": "Aula 01",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.0821,
+      0.9527,
+      0.1411
+    ],
+    "source_snippet": "Não existe quórum mínimo para a abertura dessa sessão de posse. Isto é, a Presidência poderá abrir a sessão com qualquer número de candidatos diplomados presentes (já que a ausência de um cand..."
   },
   {
     "id": "ricd-a01-013",
@@ -242,9 +326,16 @@
     ],
     "explanation": "Para compor a Mesa provisória da sessão de posse, o Presidente convida 4 Deputados para servirem de Secretários, preferencialmente de legendas diferentes.",
     "source_pdf": "01- RICD_Aula 01 (21-09-2025).pdf",
-    "source_page": 134,
-    "source_ref": "Aula 01 (Resumo Mestre, p. 134)",
-    "is_hot_update": false
+    "source_page": 53,
+    "source_ref": "Aula 01",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.1849,
+      0.9527,
+      0.3127
+    ],
+    "source_snippet": "Aberta a sessão, o Presidente nomeará 4 “Deputados” (diplomados, mas ainda não tomaram posse) para servirem de Secretários, preferencialmente de partidos diferentes (RICD, art. 4º, § 2º). O Pr..."
   },
   {
     "id": "ricd-a01-014",
@@ -261,9 +352,16 @@
     ],
     "explanation": "O RICD proíbe expressamente a posse por procuração e veda qualquer declaração oral ou escrita ou alteração do compromisso no ato, mas admite, em casos excepcionais, a posse por meio virtual.",
     "source_pdf": "01- RICD_Aula 01 (21-09-2025).pdf",
-    "source_page": 134,
-    "source_ref": "Aula 01 (Resumo Mestre, p. 134)",
-    "is_hot_update": false
+    "source_page": 53,
+    "source_ref": "Aula 01",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.6932,
+      0.9528,
+      0.8084
+    ],
+    "source_snippet": "O diploma pode ser apresentado por intermédio do Partido, mas, a posse exige a presença do Deputado diplomado, que, em regra, exercerá esse direito pessoalmente, sendo vedada a posse por procu..."
   },
   {
     "id": "ricd-a01-015",
@@ -280,9 +378,16 @@
     ],
     "explanation": "Prestado o compromisso uma vez na legislatura, tanto o titular que retorna quanto o Suplente reconvocado não precisam prestá-lo novamente na mesma legislatura.",
     "source_pdf": "01- RICD_Aula 01 (21-09-2025).pdf",
-    "source_page": 134,
-    "source_ref": "Aula 01 (Resumo Mestre, p. 134)",
-    "is_hot_update": false
+    "source_page": 49,
+    "source_ref": "Aula 01",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.0821,
+      0.8814,
+      0.21
+    ],
+    "source_snippet": "§ 6º-B Nos casos de licença-gestante, o requerimento referido no § 6º-A deste artigo, devidamente acompanhado da declaração de parto em período inferior a 120 (cento e vinte) dias, assegurará..."
   },
   {
     "id": "ricd-a01-016",
@@ -299,9 +404,16 @@
     ],
     "explanation": "O prazo inicial de 30 dias para posse posterior independe de requerimento e de justificativa; a prorrogação por mais 30 dias depende de requerimento (mas não exige justificativa); e a posse a qualquer tempo exige comprovação de força maior ou enfermidade.",
     "source_pdf": "01- RICD_Aula 01 (21-09-2025).pdf",
-    "source_page": 134,
-    "source_ref": "Aula 01 (Resumo Mestre, p. 134)",
-    "is_hot_update": false
+    "source_page": 48,
+    "source_ref": "Aula 01",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.5118,
+      0.8812,
+      0.5708
+    ],
+    "source_snippet": "§ 6º Salvo motivo de força maior ou enfermidade devidamente comprovados, a posse dar- se-á no prazo de trinta dias, prorrogável por igual período a requerimento do interessado, contado:"
   },
   {
     "id": "ricd-a01-017",
@@ -318,9 +430,16 @@
     ],
     "explanation": "Em funcionamento normal, o compromisso tardio ocorre em sessão e junto à Mesa; durante o recesso parlamentar, é prestado perante o Presidente da Câmara.",
     "source_pdf": "01- RICD_Aula 01 (21-09-2025).pdf",
-    "source_page": 135,
-    "source_ref": "Aula 01 (Resumo Mestre, p. 135)",
-    "is_hot_update": false
+    "source_page": 56,
+    "source_ref": "Aula 01",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.8051,
+      0.953,
+      0.8989
+    ],
+    "source_snippet": "Em qualquer dos casos de “posse tardia”, o empossado prestará compromisso em sessão plenária (seja ela ordinária, extraordinária, de debates ou solene), junto à Mesa. Caso o Congresso Nacional..."
   },
   {
     "id": "ricd-a01-018",
@@ -337,9 +456,16 @@
     ],
     "explanation": "A regra geral constitucional e regimental (CF, art. 47) exige quórum de instalação da votação de maioria absoluta (257 Deputados) e aprovação por maioria simples dos votantes.",
     "source_pdf": "01- RICD_Aula 01 (21-09-2025).pdf",
-    "source_page": 131,
-    "source_ref": "Aula 01 (Resumo Mestre, p. 131)",
-    "is_hot_update": false
+    "source_page": 29,
+    "source_ref": "Aula 01",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.3847,
+      0.953,
+      0.4264
+    ],
+    "source_snippet": "Salvo disposição constitucional em contrário, as deliberações de cada Casa e de suas comissões serão tomadas por maioria dos votos, presente a maioria absoluta de seus membros (CF, art. 47)."
   },
   {
     "id": "ricd-a02-001",
@@ -356,9 +482,16 @@
     ],
     "explanation": "Pelas regras das sessões solenes aplicadas às homenagens no Grande Expediente (Atualização 08/10/2025), por deliberação do Plenário exige-se requerimento de 1/10 dos Deputados (ou LQRN), até 2 por mês; já a juízo do Presidente (de ofício), a quantidade é ilimitada.",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
-    "source_page": 90,
-    "source_ref": "Aula 02 (Resumo Mestre, p. 90) · Atualização 2.2",
-    "is_hot_update": true
+    "source_page": 58,
+    "source_ref": "Aula 02 · Atualização 2.2",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1231,
+      0.667,
+      0.8815,
+      0.7608
+    ],
+    "source_snippet": "aulas). Em alguns momentos, o RICD autoriza que a assinatura desse líder represente todos os Deputados da bancada. Por exemplo, no dia 17/09/2025, o PL contava com 88 Deputados em sua bancada...."
   },
   {
     "id": "ricd-a02-002",
@@ -375,9 +508,16 @@
     ],
     "explanation": "Conforme retificado na Atualização 2.2 (08/10/2025), aplicam-se às homenagens no Grande Expediente as mesmas regras das sessões solenes: a juízo do Presidente (de ofício), são ilimitadas; por deliberação do Plenário (req. 1/10), até 2 por mês.",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
-    "source_page": 90,
-    "source_ref": "Aula 02 (Resumo Mestre, p. 90) · Atualização 2.2",
-    "is_hot_update": true
+    "source_page": 60,
+    "source_ref": "Aula 02 · Atualização 2.2",
+    "is_hot_update": true,
+    "source_rect": [
+      0.2238,
+      0.0791,
+      0.9531,
+      0.1314
+    ],
+    "source_snippet": "✓ A juízo do Presidente (de ofício), quantidade ilimitada de homenagens; ✓ Por deliberação do Plenário (a requerimento de 1/10 dos Deputados), até duas por"
   },
   {
     "id": "ricd-a02-003",
@@ -394,9 +534,16 @@
     ],
     "explanation": "O 1º cálculo divide os 513 Deputados pelos 11 cargos em disputa (Presidente, 1º e 2º Vices, 1º a 4º Secretários e 1º a 4º Suplentes), garantindo-se ainda ao menos 1 lugar à Minoria.",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
-    "source_page": 79,
-    "source_ref": "Aula 02 (Resumo Mestre, p. 79)",
-    "is_hot_update": false
+    "source_page": 11,
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.8111,
+      0.9527,
+      0.8877
+    ],
+    "source_snippet": "Como você pode ver, apenas a leitura do texto do RICD não é suficiente para entender a distribuição das vagas nas comissões permanentes e, por conseguinte, na Mesa (Comissão Diretora). Então,..."
   },
   {
     "id": "ricd-a02-004",
@@ -413,9 +560,16 @@
     ],
     "explanation": "Pelo art. 8º, IV, do RICD, a candidatura avulsa é restrita aos cargos da Mesa que couberem à própria representação (partido ou bloco) do candidato.",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
-    "source_page": 79,
-    "source_ref": "Aula 02 (Resumo Mestre, p. 79)",
-    "is_hot_update": false
+    "source_page": 19,
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.111,
+      0.2964,
+      0.9529,
+      0.4077
+    ],
+    "source_snippet": "(candidatura oficial), existe a possibilidade de membro do mesmo partido ou bloco lançar sua candidatura avulsa, comunicando esse fato ao Presidente da Câmara (RICD, art. 8º, IV). Isto é, em c..."
   },
   {
     "id": "ricd-a02-005",
@@ -432,9 +586,16 @@
     ],
     "explanation": "A eleição da Mesa só se inicia presente a maioria absoluta (257). Apura-se primeiro o cargo de Presidente (com posse imediata do eleito), cabendo ao novo Presidente apurar os outros 10 cargos.",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
-    "source_page": 80,
-    "source_ref": "Aula 02 (Resumo Mestre, pp. 80-81)",
-    "is_hot_update": false
+    "source_page": 23,
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.7946,
+      0.953,
+      0.9049
+    ],
+    "source_snippet": "PROCESSO DE ELEIÇÃO Apesar de a sessão poder ser aberta com 1/10 dos membros na Casa, a presidência dos trabalhos somente inicia o processo eleitoral com o número regimental da presença da mai..."
   },
   {
     "id": "ricd-a02-006",
@@ -451,9 +612,16 @@
     ],
     "explanation": "No voto manual por cédulas (RICD, art. 7º, parágrafo único), o Deputado põe a cédula de Presidente em uma sobrecarta e as outras 10 cédulas na segunda sobrecarta, usando as respectivas urnas.",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
-    "source_page": 81,
-    "source_ref": "Aula 02 (Resumo Mestre, p. 81)",
-    "is_hot_update": false
+    "source_page": 26,
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0991,
+      0.1864,
+      0.953,
+      0.2629
+    ],
+    "source_snippet": "O Deputado colocará a cédula para Presidente em uma das sobrecartas e as outras 10 cédulas dentro da outra sobrecarta (sobrecartas = envelopes), a fim de resguardar o sigilo do voto (RICD, art..."
   },
   {
     "id": "ricd-a02-007",
@@ -470,9 +638,16 @@
     ],
     "explanation": "Cuidado para não confundir: na Mesa (e no Secretário da Primeira Infância), o marco limite para nova eleição é 30 de novembro do 2º ano do mandato (dentro de 5 sessões na Mesa). Já na Presidência de Comissão e na Procuradoria/Coordenadoria da Mulher o marco é de 3 meses!",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
-    "source_page": 28,
-    "source_ref": "Aula 02 (Corpo da Aula, pp. 7 e 28)",
-    "is_hot_update": false
+    "source_page": 7,
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.6016,
+      0.8815,
+      0.678
+    ],
+    "source_snippet": "§ 2º Se até 30 de novembro do segundo ano de mandato verificar-se qualquer vaga na Mesa, será ela preenchida mediante eleição, dentro de cinco sessões, observadas as disposições do artigo prec..."
   },
   {
     "id": "ricd-a02-008",
@@ -489,9 +664,16 @@
     ],
     "explanation": "No art. 79, § 2º, do RICD, despreza-se a fração (513 / 10 = 51,3 -> 51 Deputados) e basta a presença na Casa! Já nos requerimentos de 1/10 (ou levantamento por menos de 1/10 no art. 71, III), arredonda-se para cima (52 Deputados).",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
-    "source_page": 34,
-    "source_ref": "Aula 02 (Corpo da Aula, pp. 33-34)",
-    "is_hot_update": false
+    "source_page": 23,
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.262,
+      0.9529,
+      0.4084
+    ],
+    "source_snippet": "único quórum previsto no RICD para abertura das sessões da Câmara em geral (RICD, art. 79, § 2º), ou seja, o quórum para abertura de sessão é de, pelo menos, 1/10 do total de Deputados, presen..."
   },
   {
     "id": "ricd-a02-009",
@@ -509,8 +691,15 @@
     "explanation": "O Pequeno Expediente vai das 14h às 15h (60 min improrrogáveis): leitura da ata pelo 2º Secretário, leitura do expediente e breves comunicações (5 min por inscrito, vedados apartes; inscrição pessoal das 8h às 13h30, com preferência a quem não falou nas 5 sessões anteriores).",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
     "source_page": 35,
-    "source_ref": "Aula 02 (Corpo da Aula, pp. 31-35)",
-    "is_hot_update": false
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0928,
+      0.3924,
+      0.9357,
+      0.4235
+    ],
+    "source_snippet": "➢ Em breves comunicações, os Deputados podem falar por 5 minutos, sem apartes (RICD, art. 81)."
   },
   {
     "id": "ricd-a02-010",
@@ -528,8 +717,15 @@
     "explanation": "Nos termos do art. 87, § 2º, do RICD, o limite semestral no Grande Expediente é de 3 vezes (1 por sorteio + 2 por cessão), assegurada preferência no semestre seguinte a quem não falou por falta de vaga.",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
     "source_page": 38,
-    "source_ref": "Aula 02 (Corpo da Aula, pp. 37-38)",
-    "is_hot_update": false
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.0821,
+      0.953,
+      0.1752
+    ],
+    "source_snippet": "Durante o Grande Expediente será concedida palavra aos oradores pelo prazo de 25 minutos para cada (ou seja, em 50 minutos, teremos apenas 2 oradores), permitidos apartes (RICD, art. 87); A li..."
   },
   {
     "id": "ricd-a02-011",
@@ -546,9 +742,16 @@
     ],
     "explanation": "Pelo art. 83 do RICD, antes dos 3 grupos da Ordem do Dia (Urgência, Prioridade e Ordinária), vota-se a 'matéria sobre a mesa' na sequência: Redações finais -> Requerimentos de urgência -> Requerimentos de Comissão -> Requerimentos de Deputados de votação imediata.",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
-    "source_page": 86,
-    "source_ref": "Aula 02 (Resumo Mestre, p. 86)",
-    "is_hot_update": false
+    "source_page": 45,
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.1739,
+      0.9528,
+      0.2679
+    ],
+    "source_snippet": "(CESPE, 2012 – Câmara dos Deputados – Analista Legislativo – Taquígrafo) Quando no plenário da Câmara dos Deputados estiver presente a maioria absoluta dos deputados, certificada mediante veri..."
   },
   {
     "id": "ricd-a02-012",
@@ -565,9 +768,16 @@
     ],
     "explanation": "Conforme o art. 86, § 1º, do RICD (3º filtro da pauta), a ordem é: (i) emendas do Senado; (ii) proposições da Câmara em turno único, 2º turno, 1º turno e apreciação preliminar.",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
-    "source_page": 86,
-    "source_ref": "Aula 02 (Resumo Mestre, p. 86)",
-    "is_hot_update": false
+    "source_page": 44,
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.3331,
+      0.4286,
+      0.9448,
+      0.5049
+    ],
+    "source_snippet": "2º filtro: Em cada grupo, têm preferência as matérias em fase de votação, e, em seguida, as que ainda estão em fase de discussão (RICD, art. 86, § 1º) 3º filtro: têm preferência respectivament..."
   },
   {
     "id": "ricd-a02-013",
@@ -584,9 +794,16 @@
     ],
     "explanation": "Nos termos do art. 82, § 6º, do RICD, só afasta a atribuição de falta na ausência à votação a obstrução parlamentar legítima previamente aprovada pela bancada ou Liderança e comunicada à Mesa.",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
-    "source_page": 86,
-    "source_ref": "Aula 02 (Resumo Mestre, p. 86)",
-    "is_hot_update": false
+    "source_page": 43,
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0807,
+      0.4923,
+      0.953,
+      0.5404
+    ],
+    "source_snippet": "➢ Agora vem a EXCEÇÃO, se o parlamentar não votar por conta de obstrução legítima, comunicada pela Liderança à Mesa, o Presidente não atribuirá falta ao Deputado (RICD, art. 82, § 6º)."
   },
   {
     "id": "ricd-a02-014",
@@ -604,8 +821,15 @@
     "explanation": "Não confunda Comunicações Parlamentares (após a OD antes das 19h, oradores indicados pelos Líderes, até 10 min, com apartes) com Comunicações de Liderança (qualquer momento, 3 a 10 min proporcional à bancada, 8 min para Governo/Minoria/Oposição/Maioria, sem apartes).",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
     "source_page": 48,
-    "source_ref": "Aula 02 (Corpo da Aula, p. 48)",
-    "is_hot_update": false
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.0821,
+      0.8815,
+      0.1759
+    ],
+    "source_snippet": "para debate em torno de assuntos de relevância nacional. O tempo destinado aos líderes será proporcional ao tamanho da bancada, com o mínimo de 3 e o máximo de 10 minutos, sem apartes. À Lider..."
   },
   {
     "id": "ricd-a02-015",
@@ -622,9 +846,16 @@
     ],
     "explanation": "Pegadinha clássica: para convocar UMA sessão extraordinária via Plenário, basta requerimento escrito de QUALQUER Deputado; já para convocar um PERÍODO de sessões extraordinárias via Plenário, exige-se requerimento de 1/10 dos Deputados!",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
-    "source_page": 87,
-    "source_ref": "Aula 02 (Resumo Mestre, p. 87)",
-    "is_hot_update": false
+    "source_page": 49,
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.5478,
+      0.8811,
+      0.5895
+    ],
+    "source_snippet": "§ 1º A sessão extraordinária será convocada pelo Presidente, de ofício, pelo Colégio de Líderes ou por deliberação do Plenário, a requerimento de qualquer Deputado."
   },
   {
     "id": "ricd-a02-016",
@@ -641,9 +872,16 @@
     ],
     "explanation": "No período de sessões extraordinárias (art. 66, §§ 4º e 5º), especificam-se as matérias a apreciar e proíbem-se apenas as sessões ordinárias e o funcionamento das Comissões Permanentes (podem ocorrer sessões de debates, solenes e reuniões de Comissões Temporárias).",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
-    "source_page": 87,
-    "source_ref": "Aula 02 (Resumo Mestre, p. 87)",
-    "is_hot_update": false
+    "source_page": 52,
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.0821,
+      0.9531,
+      0.21
+    ],
+    "source_snippet": "Nesses períodos, para fins de deliberação, o Plenário da Câmara realizará apenas sessões extraordinárias. Para que haja um esforço concentrado na apreciação das matérias constantes no ato da c..."
   },
   {
     "id": "ricd-a02-017",
@@ -660,9 +898,16 @@
     ],
     "explanation": "Em regra, a sessão extraordinária é comunicada em sessão ou no DCD; se convocada para tempo inferior a 24 horas, exige-se também comunicação telefônica ou telegráfica.",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
-    "source_page": 87,
-    "source_ref": "Aula 02 (Resumo Mestre, p. 87)",
-    "is_hot_update": false
+    "source_page": 51,
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.3242,
+      0.953,
+      0.3833
+    ],
+    "source_snippet": "Feita a convocação, o Presidente deverá comunicar à Câmara o dia, a hora e a Ordem do Dia durante alguma das sessões plenárias ou pelo Diário da Câmara dos Deputados – DCD. Se a convocação for..."
   },
   {
     "id": "ricd-a02-018",
@@ -679,9 +924,16 @@
     ],
     "explanation": "Na sexta-feira a sessão de debates começa às 9h (por isso o Grande Expediente na sexta inicia-se às 10h), enquanto na segunda-feira começa às 14h (Grande Expediente às 15h). Nas sessões de debates, os Líderes podem delegar o tempo de Comunicações de Liderança a membros da bancada.",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
-    "source_page": 88,
-    "source_ref": "Aula 02 (Resumo Mestre, p. 88; Corpo, p. 55)",
-    "is_hot_update": false
+    "source_page": 55,
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.519,
+      0.953,
+      0.6469
+    ],
+    "source_snippet": "Outra diferença é o horário de início da sessão de debates na sexta-feira. A sessão ordinária inicia-se às 14 horas, de terça a quinta-feira. Já as sessões de debates iniciam-se às segundas-fe..."
   },
   {
     "id": "ricd-a02-019",
@@ -698,9 +950,16 @@
     ],
     "explanation": "Embora não exista mais prorrogação para sessões deliberativas (ordinárias e extraordinárias), subsiste a prorrogação de até 30 minutos das sessões de debates (segundas e sextas) para homenagens, limitada a no máximo 2 por mês.",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
-    "source_page": 90,
-    "source_ref": "Aula 02 (Resumo Mestre, p. 90)",
-    "is_hot_update": false
+    "source_page": 59,
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1404,
+      0.5595,
+      0.953,
+      0.6076
+    ],
+    "source_snippet": "➢ As sessões de debates (2ª e 6ª) poderão ser prorrogadas em até 30 minutos para prestar homenagens."
   },
   {
     "id": "ricd-a02-020",
@@ -717,9 +976,16 @@
     ],
     "explanation": "Pelo art. 68, § 1º, do RICD, somente homenagens a Congressista da legislatura, Chefe de um dos Poderes da República ou Chefe de Estado estrangeiro com relações diplomáticas com o Brasil podem tomar o tempo do Grande Expediente.",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
-    "source_page": 90,
-    "source_ref": "Aula 02 (Resumo Mestre, p. 90)",
-    "is_hot_update": false
+    "source_page": 57,
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.4848,
+      0.8815,
+      0.5788
+    ],
+    "source_snippet": "§ 1º As demais homenagens serão prestadas durante prorrogação das sessões de debates convocadas para as segundas e sextas-feiras e por prazo não superior a trinta minutos. Tratando-se de congr..."
   },
   {
     "id": "ricd-a02-021",
@@ -737,8 +1003,15 @@
     "explanation": "São 3 as hipóteses de Comissão Geral (art. 91): (I) debate de matéria relevante (proposta conjunta dos Líderes ou req. de 1/3 da Casa); (II) discussão de PL de iniciativa popular (presente o orador que o defenderá); e (III) comparecimento de Ministro de Estado.",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
     "source_page": 62,
-    "source_ref": "Aula 02 (Corpo da Aula, pp. 62-63)",
-    "is_hot_update": false
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.2365,
+      0.8814,
+      0.3296
+    ],
+    "source_snippet": "Art. 91. A sessão plenária da Câmara será transformada em Comissão Geral, sob a direção de seu Presidente, para: I - debate de matéria relevante, por proposta conjunta dos Líderes, ou a requer..."
   },
   {
     "id": "ricd-a02-022",
@@ -755,9 +1028,16 @@
     ],
     "explanation": "Na Comissão Geral de PL de iniciativa popular (art. 91, § 2º), o primeiro signatário/orador fala por 30 minutos, sem apartes. Já na Comissão Geral para debate de matéria relevante (inciso I), falam: autor do requerimento (20 min), convidados (5 min), Líderes (5 min) e inscritos (3 min).",
     "source_pdf": "02- RICD_Aula 02 (08-10-2025).pdf",
-    "source_page": 62,
-    "source_ref": "Aula 02 (Corpo da Aula, p. 62)",
-    "is_hot_update": false
+    "source_page": 64,
+    "source_ref": "Aula 02",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.3531,
+      0.8815,
+      0.4295
+    ],
+    "source_snippet": "O RICD é contraditório quanto ao tempo de uso da palavra em Comissão Geral pelo signatário do projeto de iniciativa popular. O art. 91, § 2º, estabelece 30 minutos, mas o art. 252, VII, regist..."
   },
   {
     "id": "ricd-a03-001",
@@ -774,9 +1054,16 @@
     ],
     "explanation": "Sutileza literal do RICD: para falar dos microfones de apartes, basta que o Presidente 'não se oponha'; já para falar da bancada, exige-se autorização do Presidente. Além disso, o Presidente fala sentado e os demais Deputados falam de pé (salvo impossibilidade física).",
     "source_pdf": "03- RICD_Aula 03 (21-09-2025).pdf",
-    "source_page": 41,
-    "source_ref": "Aula 03 (Resumo Mestre, p. 41)",
-    "is_hot_update": false
+    "source_page": 6,
+    "source_ref": "Aula 03",
+    "is_hot_update": false,
+    "source_rect": [
+      0.111,
+      0.4976,
+      0.953,
+      0.5688
+    ],
+    "source_snippet": "Comunicações Parlamentares, ou durante as discussões, podendo, porém, falar dos microfones de apartes sempre que, no interesse da ordem, o Presidente a isto não se opuser”: ✓ A regra é o uso d..."
   },
   {
     "id": "ricd-a03-002",
@@ -793,9 +1080,16 @@
     ],
     "explanation": "O Presidente detém competência exclusiva para manter a ordem em Plenário e aplicar censura verbal; já a aplicação de censura escrita compete à Mesa Diretora.",
     "source_pdf": "03- RICD_Aula 03 (21-09-2025).pdf",
-    "source_page": 41,
-    "source_ref": "Aula 03 (Resumo Mestre, p. 41)",
-    "is_hot_update": false
+    "source_page": 32,
+    "source_ref": "Aula 03",
+    "is_hot_update": false,
+    "source_rect": [
+      0.644,
+      0.5984,
+      0.95,
+      0.6726
+    ],
+    "source_snippet": "O Presidente aplica censura verbal; de acordo com o Código de Ética (parte integrante do RICD), a censura escrita será aplicada pela Mesa."
   },
   {
     "id": "ricd-a03-003",
@@ -812,9 +1106,16 @@
     ],
     "explanation": "A suspensão da sessão pelo Presidente não tem restrição temática de motivação, mas só pode ocorrer uma única vez na sessão e por no máximo 1 hora.",
     "source_pdf": "03- RICD_Aula 03 (21-09-2025).pdf",
-    "source_page": 41,
-    "source_ref": "Aula 03 (Resumo Mestre, p. 41)",
-    "is_hot_update": false
+    "source_page": 8,
+    "source_ref": "Aula 03",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.6677,
+      0.9531,
+      0.7637
+    ],
+    "source_snippet": "Veremos agora, dois artifícios que o Presidente da Câmara poderá utilizar na gestão da sessão (RICD, art. 17, I, “j”): suspensão e levantamento das sessões, previstos, respectivamente, nos art..."
   },
   {
     "id": "ricd-a03-004",
@@ -831,9 +1132,16 @@
     ],
     "explanation": "O levantamento da sessão é uma faculdade ('poderá') do Presidente em 3 hipóteses: tumulto grave; falecimento de congressista da legislatura / Chefe de Poder / luto oficial; ou presença inferior a 1/10 do total de Deputados (52).",
     "source_pdf": "03- RICD_Aula 03 (21-09-2025).pdf",
-    "source_page": 42,
-    "source_ref": "Aula 03 (Resumo Mestre, p. 42)",
-    "is_hot_update": false
+    "source_page": 9,
+    "source_ref": "Aula 03",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0807,
+      0.6981,
+      0.9525,
+      0.8195
+    ],
+    "source_snippet": "2º. Falecimento de congressista da legislatura, de Chefe de um dos Poderes da República ou quando for decretado luto oficial; 3º. Presença nos debates de menos de 1/10 do total de Deputados (5..."
   },
   {
     "id": "ricd-a03-005",
@@ -850,9 +1158,16 @@
     ],
     "explanation": "O Deputado pode apresentar discurso escrito de até 3 laudas para publicação (lembrando que, no Pequeno Expediente, a comunicação escrita não admite juntada ou transcrição de documentos).",
     "source_pdf": "03- RICD_Aula 03 (21-09-2025).pdf",
-    "source_page": 42,
-    "source_ref": "Aula 03 (Resumo Mestre, p. 42)",
-    "is_hot_update": false
+    "source_page": 13,
+    "source_ref": "Aula 03",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.4046,
+      0.953,
+      0.4637
+    ],
+    "source_snippet": "O Deputado, além de utilizar da palavra, poderá também fazer discurso escrito, com até 3 laudas, que será publicado, dispensada sua leitura. A publicação é feita pela ordem de entrega e não po..."
   },
   {
     "id": "ricd-a03-006",
@@ -869,9 +1184,16 @@
     ],
     "explanation": "Compare com precisão cirúrgica (art. 92): convocam sessão secreta AUTOMATICAMENTE -> Comissão (em matéria sua), Colégio de Líderes ou 1/3 da Câmara. Convocam MEDIANTE DELIBERAÇÃO DO PLENÁRIO -> Líder ou 1/5 da Câmara!",
     "source_pdf": "03- RICD_Aula 03 (21-09-2025).pdf",
-    "source_page": 14,
-    "source_ref": "Aula 03 (Corpo da Aula, pp. 14-16)",
-    "is_hot_update": false
+    "source_page": 16,
+    "source_ref": "Aula 03",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1406,
+      0.0799,
+      0.7946,
+      0.1759
+    ],
+    "source_snippet": "1º. Comissão para tratar de matéria de sua competência (automaticamente); 2º. Colégio de Líderes (automaticamente); 3º. 1/3 dos Deputados (automaticamente); 4º. Líder (depende de aprovação do..."
   },
   {
     "id": "ricd-a03-007",
@@ -888,9 +1210,16 @@
     ],
     "explanation": "Pelo art. 92, II, do RICD, se o requerimento escrito for subscrito por Líder ou por 1/5 dos membros da Câmara, a convocação da sessão secreta depende de aprovação do Plenário.",
     "source_pdf": "03- RICD_Aula 03 (21-09-2025).pdf",
-    "source_page": 14,
-    "source_ref": "Aula 03 (Corpo da Aula, pp. 14-16)",
-    "is_hot_update": false
+    "source_page": 16,
+    "source_ref": "Aula 03",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.0973,
+      0.953,
+      0.21
+    ],
+    "source_snippet": "2º. Colégio de Líderes (automaticamente); 3º. 1/3 dos Deputados (automaticamente); 4º. Líder (depende de aprovação do Plenário); e 5º. 1/5 dos Deputados (depende de aprovação do Plenário). Nos..."
   },
   {
     "id": "ricd-a03-008",
@@ -907,9 +1236,16 @@
     ],
     "explanation": "Atenção à diferença entre Plenário (art. 92, parágrafo único) e Comissão (art. 48, § 2º): no Plenário há 3 matérias secretas de ofício (inclui fixação/modificação de efetivos das Forças Armadas); nas Comissões são apenas 2 (guerra/paz e forças estrangeiras)!",
     "source_pdf": "03- RICD_Aula 03 (21-09-2025).pdf",
-    "source_page": 14,
-    "source_ref": "Aula 03 (Corpo da Aula, pp. 14-17)",
-    "is_hot_update": false
+    "source_page": 16,
+    "source_ref": "Aula 03",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.1857,
+      0.953,
+      0.3136
+    ],
+    "source_snippet": "Nos casos acima, a sessão se torna secreta por conta de requerimento. Entretanto, existem matérias que por si só já justificam o sigilo e independem de requerimento para serem secretas. São el..."
   },
   {
     "id": "ricd-a03-009",
@@ -926,9 +1262,16 @@
     ],
     "explanation": "Reunida a Câmara em sessão secreta por requerimento (não se aplica às secretas em razão da matéria), há deliberação preliminar limitada à 1ª hora, com até 5 minutos por orador.",
     "source_pdf": "03- RICD_Aula 03 (21-09-2025).pdf",
-    "source_page": 15,
-    "source_ref": "Aula 03 (Corpo da Aula, pp. 15 e 17)",
-    "is_hot_update": false
+    "source_page": 17,
+    "source_ref": "Aula 03",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.2711,
+      0.953,
+      0.399
+    ],
+    "source_snippet": "Reunida a Câmara em sessão secreta em decorrência de requerimento (RICD, art. 92, caput), o Plenário irá deliberar preliminarmente se o assunto que motivou a convocação deve ser tratado sigilo..."
   },
   {
     "id": "ricd-a03-010",
@@ -946,8 +1289,15 @@
     "explanation": "Nos termos do art. 93, § 4º, do RICD, o prazo para reduzir a escrito discurso proferido em sessão secreta é de no máximo 1 sessão.",
     "source_pdf": "03- RICD_Aula 03 (21-09-2025).pdf",
     "source_page": 15,
-    "source_ref": "Aula 03 (Corpo da Aula, p. 15)",
-    "is_hot_update": false
+    "source_ref": "Aula 03",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.579,
+      0.8809,
+      0.6555
+    ],
+    "source_snippet": "§ 4º Será permitido a Deputado e a Ministro de Estado que houver participado dos debates reduzir seu discurso a escrito para ser arquivado num segundo envelope igualmente lacrado, que se anexa..."
   },
   {
     "id": "ricd-a03-011",
@@ -964,9 +1314,16 @@
     ],
     "explanation": "Nas sessões secretas (art. 93 e 94), até os funcionários da Câmara devem sair; só permanecem Deputados e Senadores, além de Ministros convocados e testemunhas apenas pelo tempo estritamente necessário.",
     "source_pdf": "03- RICD_Aula 03 (21-09-2025).pdf",
-    "source_page": 15,
-    "source_ref": "Aula 03 (Corpo da Aula, pp. 15 e 17)",
-    "is_hot_update": false
+    "source_page": 17,
+    "source_ref": "Aula 03",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.0821,
+      0.9531,
+      0.21
+    ],
+    "source_snippet": "Verificada uma dessas hipóteses de sessão secreta, seja em decorrência de requerimento ou em razão da matéria, o Presidente da Casa determinará que todas as pessoas estranhas, inclusive funcio..."
   },
   {
     "id": "ricd-a03-012",
@@ -983,9 +1340,16 @@
     ],
     "explanation": "Distinção clássica de prova (arts. 73, I, e 77): acesso ao recinto inclui ex-parlamentares, funcionários em serviço local, jornalistas credenciados e parlamentar estrangeiro com reciprocidade; já assento em Plenário restringe-se a Deputados e Senadores (salvo sessão solene e tribuna de honra).",
     "source_pdf": "03- RICD_Aula 03 (21-09-2025).pdf",
-    "source_page": 19,
-    "source_ref": "Aula 03 (Corpo da Aula, p. 19; Resumo Mestre, p. 41)",
-    "is_hot_update": false
+    "source_page": 5,
+    "source_ref": "Aula 03",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.5482,
+      0.8815,
+      0.661
+    ],
+    "source_snippet": "Assento ≠ Acesso. Quem tem assento tem acesso, mas o inverso não é verdadeiro. Dessa maneira, terão acesso ao Plenário os Deputados, Senadores, ex-parlamentares, funcionários da Câmara em serv..."
   },
   {
     "id": "ricd-a03-013",
@@ -1002,9 +1366,16 @@
     ],
     "explanation": "Duas atas fogem à regra da aprovação automática sem votação: a ata de sessão secreta e a ata da última sessão da sessão legislativa (discutida e aprovada com qualquer número antes de encerrada a sessão).",
     "source_pdf": "03- RICD_Aula 03 (21-09-2025).pdf",
-    "source_page": 44,
-    "source_ref": "Aula 03 (Resumo Mestre, p. 44; Corpo, p. 17)",
-    "is_hot_update": false
+    "source_page": 23,
+    "source_ref": "Aula 03",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.3842,
+      0.9529,
+      0.4773
+    ],
+    "source_snippet": "Ficarão registradas em ata as presenças e ausências às sessões ordinárias e extraordinárias (RICD, art. 97, § 2º). A última sessão plenária da sessão legislativa terá sua ata redigida em resum..."
   },
   {
     "id": "ricd-a03-014",
@@ -1021,9 +1392,16 @@
     ],
     "explanation": "Retirado o discurso para revisão, ele deixa de sair na ata daquela sessão e aguarda até 5 sessões pela devolução; esgotado o prazo, é publicado sem revisão do orador.",
     "source_pdf": "03- RICD_Aula 03 (21-09-2025).pdf",
-    "source_page": 44,
-    "source_ref": "Aula 03 (Resumo Mestre, p. 44)",
-    "is_hot_update": false
+    "source_page": 24,
+    "source_ref": "Aula 03",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0817,
+      0.3877,
+      0.9528,
+      0.4838
+    ],
+    "source_snippet": "1º. Discursos proferidos durante a sessão (por extenso). As eventuais correções feitas na ata constarão da seção “errata” (RICD, art. 98, § 1º). O Deputado poderá retirar seu discurso na taqui..."
   },
   {
     "id": "ricd-a03-015",
@@ -1040,9 +1418,16 @@
     ],
     "explanation": "O autor da Questão de Ordem fala por até 3 minutos (com indicação obrigatória desde o início do dispositivo regimental/constitucional). Da decisão do Presidente cabe recurso ao Plenário, ouvida a CCJC em 3 sessões.",
     "source_pdf": "03- RICD_Aula 03 (21-09-2025).pdf",
-    "source_page": 45,
-    "source_ref": "Aula 03 (Resumo Mestre, p. 45)",
-    "is_hot_update": false
+    "source_page": 28,
+    "source_ref": "Aula 03",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.1683,
+      0.953,
+      0.2962
+    ],
+    "source_snippet": "O Deputado que desejar levantar (apresentar, formular, suscitar) questão de ordem deverá solicitar a palavra ao Presidente (RICD, art. 73, VI). Se houver algum orador utilizando da palavra na..."
   },
   {
     "id": "ricd-a03-016",
@@ -1059,9 +1444,16 @@
     ],
     "explanation": "Atenção máxima: aqui o quórum de apoiamento para submeter ao Plenário o pedido de efeito suspensivo do recurso em Questão de Ordem é de 1/3 DOS PRESENTES (e não 1/3 da Casa!).",
     "source_pdf": "03- RICD_Aula 03 (21-09-2025).pdf",
-    "source_page": 45,
-    "source_ref": "Aula 03 (Resumo Mestre, p. 45)",
-    "is_hot_update": false
+    "source_page": 28,
+    "source_ref": "Aula 03",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.4485,
+      0.953,
+      0.5786
+    ],
+    "source_snippet": "5º. Em regra, o recurso não terá efeito suspensivo. Excepcionalmente, se o autor da QO obtiver apoiamento de 1/3 dos presentes, poderá requerer que o Plenário decida de imediato se quer ou não..."
   },
   {
     "id": "ricd-a03-017",
@@ -1078,9 +1470,16 @@
     ],
     "explanation": "Na sessão da decisão é ilícito criticá-la; na sessão seguinte, o Deputado tem preferência à hora do expediente para falar por 10 minutos sobre a decisão da Presidência (art. 95, § 7º).",
     "source_pdf": "03- RICD_Aula 03 (21-09-2025).pdf",
-    "source_page": 45,
-    "source_ref": "Aula 03 (Resumo Mestre, p. 45)",
-    "is_hot_update": false
+    "source_page": 29,
+    "source_ref": "Aula 03",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.0821,
+      0.953,
+      0.21
+    ],
+    "source_snippet": "Uma vez decidida a questão de ordem pelo Presidente, é ilícito ao Deputado opor-se à decisão ou criticá-la na sessão em que for proferida – RICD, art. 95, § 6º, parte final (essa vedação é som..."
   },
   {
     "id": "ricd-a03-018",
@@ -1097,9 +1496,16 @@
     ],
     "explanation": "Compare com cuidado: em Questão de Ordem na Comissão, o recurso é apenas por escrito ao Presidente da Câmara; já em Reclamação na Comissão (art. 96, § 2º), cabe recurso oral ou escrito ao Presidente da Câmara OU ao Plenário!",
     "source_pdf": "03- RICD_Aula 03 (21-09-2025).pdf",
-    "source_page": 46,
-    "source_ref": "Aula 03 (Resumo Mestre, p. 46)",
-    "is_hot_update": false
+    "source_page": 29,
+    "source_ref": "Aula 03",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.7495,
+      0.953,
+      0.86
+    ],
+    "source_snippet": "emendas e substitutivos apresentados por comissão incompetente para tal (RICD, art. 96, caput). Em comissão, o membro poderá apresentar reclamação sobre ação ou omissão do órgão que a integre...."
   },
   {
     "id": "ricd-a04-001",
@@ -1116,9 +1522,16 @@
     ],
     "explanation": "Conforme a Atualização 4.1, a proposta de suspensão cautelar do mandato (art. 15, XXX) passou a ser classificada como atribuição administrativa (política) da Mesa, restando exatamente 10 competências legislativas (das quais 5 constam na CF).",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 41,
-    "source_ref": "Aula 04 (Corpo da Aula, pp. 39-41) · Atualização 4.1",
-    "is_hot_update": true
+    "source_page": 42,
+    "source_ref": "Aula 04 · Atualização 4.1",
+    "is_hot_update": true,
+    "source_rect": [
+      0.0515,
+      0.4563,
+      0.953,
+      0.5675
+    ],
+    "source_snippet": "A mais recente atribuição administrativa (política) da Mesa, criada pela Resolução nº de 2024, é a de propor a suspensão cautelar do exercício do mandato parlamentar, pelo prazo (de até 6 mese..."
   },
   {
     "id": "ricd-a04-002",
@@ -1135,9 +1548,16 @@
     ],
     "explanation": "A Resolução nº 11/2024 tornou a proposição de suspensão cautelar do exercício do mandato (art. 15, XXX, por até 6 meses, em representação por quebra de decoro de autoria da própria Mesa) a única competência da Mesa indelegável ao Presidente.",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 39,
-    "source_ref": "Aula 04 (Corpo da Aula, p. 39) · Atualização 4.1",
-    "is_hot_update": true
+    "source_page": 42,
+    "source_ref": "Aula 04 · Atualização 4.1",
+    "is_hot_update": true,
+    "source_rect": [
+      0.0515,
+      0.4563,
+      0.953,
+      0.5675
+    ],
+    "source_snippet": "A mais recente atribuição administrativa (política) da Mesa, criada pela Resolução nº de 2024, é a de propor a suspensão cautelar do exercício do mandato parlamentar, pelo prazo (de até 6 mese..."
   },
   {
     "id": "ricd-a04-003",
@@ -1154,9 +1574,16 @@
     ],
     "explanation": "Prazos cirúrgicos do art. 15, §§ 1º a 6º (Resolução 11/2024): prazo decadencial da Mesa = 5 dias úteis do conhecimento do fato; prazo do CEDP = 3 dias úteis (votação ostensiva e prioridade absoluta). Se o CEDP não decidir em 3 dias úteis, a Mesa remete automaticamente ao Plenário.",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 118,
-    "source_ref": "Aula 04 (Resumo Mestre, pp. 118-119) · Atualização 4.1",
-    "is_hot_update": true
+    "source_page": 26,
+    "source_ref": "Aula 04 · Atualização 4.1",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1231,
+      0.5869,
+      0.8814,
+      0.6974
+    ],
+    "source_snippet": "§ 2º A Mesa dispõe do prazo decadencial de 5 (cinco) dias úteis, contado do conhecimento do fato que ensejou a representação, para oferecer a proposta de suspensão cautelar do exercício do man..."
   },
   {
     "id": "ricd-a04-004",
@@ -1173,9 +1600,16 @@
     ],
     "explanation": "Tanto para aprovar o recurso (do representado ou da Mesa) quanto na remessa automática por inação do CEDP após 3 dias úteis, o Plenário delibera na sessão imediatamente subsequente, em votação ostensiva, exigindo-se maioria absoluta (257).",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 118,
-    "source_ref": "Aula 04 (Resumo Mestre, pp. 118-119) · Atualização 4.1",
-    "is_hot_update": true
+    "source_page": 26,
+    "source_ref": "Aula 04 · Atualização 4.1",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1231,
+      0.708,
+      0.8815,
+      0.8185
+    ],
+    "source_snippet": "deliberações. § 4º Da decisão do Conselho de Ética e Decoro Parlamentar caberá recurso ao Plenário, que o apreciará na sessão imediatamente subsequente em votação ostensiva, exigido o voto da..."
   },
   {
     "id": "ricd-a04-005",
@@ -1193,8 +1627,15 @@
     "explanation": "Esclarecimento da Atualização 4.1 (p. 7): embora o Presidente pratique ato de designação na Procuradoria, Ouvidoria, Corregedoria, CEDP, Comissões e 7 Secretarias Políticas, somente no CEDP e nas Comissões os Líderes indicam e vinculam a designação presidencial!",
     "source_pdf": "4.1- RICD - TecLeg - Aula 04_ADENDOS E ATUALIZAÇÕES.pdf",
     "source_page": 7,
-    "source_ref": "Atualização 4.1 (Adendos Aula 04, p. 7)",
-    "is_hot_update": true
+    "source_ref": "Atualização 4.1",
+    "is_hot_update": true,
+    "source_rect": [
+      0.0515,
+      0.7635,
+      0.953,
+      0.8399
+    ],
+    "source_snippet": "Porém, cumpre esclarecer que, no caso do Conselho de Ética e Decoro Parlamentar e nas Comissões, os líderes indicam os membros e o presidente os designa. Então, nesses casos a indicação equiva..."
   },
   {
     "id": "ricd-a04-006",
@@ -1211,9 +1652,16 @@
     ],
     "explanation": "Sem atingir a cláusula constitucional de desempenho, o partido não tem Líder nem Vice-Líderes, mas indica 1 representante para orientar bancada na votação e falar 1 vez por semana, por 5 minutos, nas Comunicações de Liderança.",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 111,
-    "source_ref": "Aula 04 (Resumo Mestre, p. 111)",
-    "is_hot_update": false
+    "source_page": 5,
+    "source_ref": "Aula 04",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.7997,
+      0.8812,
+      0.9059
+    ],
+    "source_snippet": "§ 4° O Partido que não atenda o disposto no caput deste artigo não terá Liderança, mas poderá indicar um de seus integrantes para expressar a posição do Partido no momento da votação de propos..."
   },
   {
     "id": "ricd-a04-007",
@@ -1230,9 +1678,16 @@
     ],
     "explanation": "O Líder partidário pode ser substituído a qualquer tempo pela maioria absoluta da bancada e indica 1 Vice-Líder para cada 4 Deputados ou fração (com base no resultado final das eleições), podendo designar um deles como Primeiro Vice-Líder.",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 111,
-    "source_ref": "Aula 04 (Resumo Mestre, p. 111)",
-    "is_hot_update": false
+    "source_page": 5,
+    "source_ref": "Aula 04",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.6107,
+      0.8815,
+      0.7385
+    ],
+    "source_snippet": "§ 1º Cada Líder poderá indicar Vice-Líderes, na proporção de um por quatro Deputados, ou fração, que constituam sua representação, facultada a designação de um como Primeiro Vice-Líder. § 2º A..."
   },
   {
     "id": "ricd-a04-008",
@@ -1249,9 +1704,16 @@
     ],
     "explanation": "O Bloco exige ao menos 2 partidos e 3/100 da Casa (16 Deputados). Ao formar bloco, as lideranças dos partidos integrantes perdem suas atribuições regimentais em prol da liderança comum, e o partido que se desligar não pode integrar outro bloco na mesma sessão legislativa.",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 111,
-    "source_ref": "Aula 04 (Resumo Mestre, pp. 111-112)",
-    "is_hot_update": false
+    "source_page": 12,
+    "source_ref": "Aula 04",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1045,
+      0.7822,
+      0.9531,
+      0.9029
+    ],
+    "source_snippet": "1º. Cada representação de partido que deseja integrar o Bloco deverá deliberar internamente se quer ou não integrá-lo. Nessa esteira, o Bloco só será formado se houver o consentimento dos part..."
   },
   {
     "id": "ricd-a04-009",
@@ -1268,9 +1730,16 @@
     ],
     "explanation": "Como a distribuição das vagas nas Comissões Permanentes é fixada no início da legislatura e mantida durante todos os 4 anos, o bloco comunicado até 1º/02 do 3º ano repercute apenas na eleição da Mesa.",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 112,
-    "source_ref": "Aula 04 (Resumo Mestre, p. 112)",
-    "is_hot_update": false
+    "source_page": 7,
+    "source_ref": "Aula 04",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.7622,
+      0.8813,
+      0.856
+    ],
+    "source_snippet": "§ 10. Para efeito do que dispõe o § 4° do art. 8° e o art. 26 deste Regimento, a formação do Bloco Parlamentar deverá ser comunicada à Mesa até o dia 1° de fevereiro do 1° (primeiro) ano da le..."
   },
   {
     "id": "ricd-a04-010",
@@ -1287,9 +1756,16 @@
     ],
     "explanation": "Pegadinha recorrente: a Minoria é a maior bancada imediatamente inferior à Maioria com posição diversa desta em relação ao Governo; seu Líder sai dessa bancada, mas seus 9 Vice-Líderes podem vir de diferentes partidos de posição diversa à da Maioria!",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 112,
-    "source_ref": "Aula 04 (Resumo Mestre, p. 112)",
-    "is_hot_update": false
+    "source_page": 16,
+    "source_ref": "Aula 04",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0807,
+      0.7674,
+      0.953,
+      0.8982
+    ],
+    "source_snippet": "➢ 9 Vice-Líderes, indicados pelo Líder da Minoria, dentre os partidos (ou blocos) que, em relação ao governo, expressem posição diversa à da Maioria (no exemplo hipotético 2 acima, os Vice-Líd..."
   },
   {
     "id": "ricd-a04-011",
@@ -1306,9 +1782,16 @@
     ],
     "explanation": "Nos termos do RICD (art. 10, III), o Líder — inclusive o da Minoria e o do Governo — ou seu Vice-Líder pode participar de qualquer Comissão sem direito a voto, podendo encaminhar votação e pedir verificação de votação.",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 112,
-    "source_ref": "Aula 04 (Resumo Mestre, p. 112)",
-    "is_hot_update": false
+    "source_page": 6,
+    "source_ref": "Aula 04",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.3638,
+      0.8813,
+      0.4228
+    ],
+    "source_snippet": "III - participar, pessoalmente ou por intermédio dos seus Vice-Líderes, dos trabalhos de qualquer Comissão de que não seja membro, sem direito a voto, mas podendo encaminhar a votação ou reque..."
   },
   {
     "id": "ricd-a04-012",
@@ -1325,9 +1808,16 @@
     ],
     "explanation": "Criada pela Resolução nº 6/2023, a Bancada Negra elege sua Coordenação-Geral e 1ª, 2ª e 3ª Vice-Coordenadorias por escrutínio secreto (ou aclamação se chapa única), tem voz e voto nas reuniões de Líderes convocadas pelo Presidente da CD e 5 min semanais nas Comunicações de Liderança.",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 113,
-    "source_ref": "Aula 04 (Resumo Mestre, p. 113) · Atualização 4.1",
-    "is_hot_update": true
+    "source_page": 8,
+    "source_ref": "Aula 04 · Atualização 4.1",
+    "is_hot_update": true,
+    "source_rect": [
+      0.1231,
+      0.5936,
+      0.8808,
+      0.7214
+    ],
+    "source_snippet": "I- participar, com os Líderes, das reuniões convocadas pelo Presidente da Câmara dos Deputados, com direito a voz e voto; II - usar da palavra, pessoalmente ou por delegação, durante o período..."
   },
   {
     "id": "ricd-a04-013",
@@ -1344,9 +1834,16 @@
     ],
     "explanation": "Ausentando-se de Brasília por mais de 48 horas, o Presidente passa formalmente o exercício da Presidência ao 1º Vice-Presidente (ou ao 2º Vice).",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 115,
-    "source_ref": "Aula 04 (Resumo Mestre, p. 115)",
-    "is_hot_update": false
+    "source_page": 32,
+    "source_ref": "Aula 04",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.6486,
+      0.8813,
+      0.7261
+    ],
+    "source_snippet": "RICD: art. 235. § 1º Sempre que tiver de se ausentar da Capital Federal por mais de quarenta e oito horas, o Presidente passará o exercício da presidência ao Primeiro-Vice-Presidente ou, na au..."
   },
   {
     "id": "ricd-a04-014",
@@ -1363,9 +1860,16 @@
     ],
     "explanation": "Pelo art. 14, §§ 3º e 4º, a Mesa reúne-se ordinariamente uma vez por quinzena (e extraordinariamente pelo Presidente ou por 4 membros efetivos), gerando perda do cargo apenas 5 faltas consecutivas e injustificadas a reuniões ordinárias.",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 116,
-    "source_ref": "Aula 04 (Resumo Mestre, p. 116; Corpo, p. 38)",
-    "is_hot_update": false
+    "source_page": 23,
+    "source_ref": "Aula 04",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.4841,
+      0.8814,
+      0.5946
+    ],
+    "source_snippet": "§ 3º A Mesa reunir-se-á, ordinariamente, uma vez por quinzena, em dia e hora prefixados, e, extraordinariamente, sempre que convocada pelo Presidente ou por quatro de seus membros efetivos. §..."
   },
   {
     "id": "ricd-a04-015",
@@ -1382,9 +1886,16 @@
     ],
     "explanation": "Exceções cirúrgicas ao art. 14, § 5º: membros da Mesa podem integrar Comissão Externa (art. 33, III) e 1 membro da Mesa integrará obrigatoriamente Comissão Especial para reforma/alteração do RICD (art. 216).",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 116,
-    "source_ref": "Aula 04 (Resumo Mestre, p. 116; Corpo, pp. 38-39)",
-    "is_hot_update": false
+    "source_page": 38,
+    "source_ref": "Aula 04",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.796,
+      0.8815,
+      0.9072
+    ],
+    "source_snippet": "Nos limites do conteúdo do Título II do RICD, a abordagem sobre os impedimentos de membro da Mesa participar de Comissões limita-se ao previsto no art. 14, § 5º, como destacado acima. Dessa fo..."
   },
   {
     "id": "ricd-a04-016",
@@ -1401,9 +1912,16 @@
     ],
     "explanation": "O Presidente (que não pode ser autor individual de proposição durante o mandato, salvo autoria colegiada) só vota quando preside em dois casos: escrutínio secreto e voto de desempate; e para discutir precisa afastar-se da Presidência até o fim da discussão.",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 121,
-    "source_ref": "Aula 04 (Resumo Mestre, p. 121)",
-    "is_hot_update": false
+    "source_page": 32,
+    "source_ref": "Aula 04",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.3327,
+      0.881,
+      0.3919
+    ],
+    "source_snippet": "§ 1º O Presidente não poderá, senão na qualidade de membro da Mesa, oferecer proposição, nem votar, em Plenário, exceto no caso de escrutínio secreto ou para desempatar o resultado de votação..."
   },
   {
     "id": "ricd-a04-017",
@@ -1420,9 +1938,16 @@
     ],
     "explanation": "O 1º Secretário superintende os serviços administrativos, julga em 1ª instância recursos contra atos do Diretor-Geral (com recurso final à Mesa) e encaminha requerimentos de informação a Ministros; já o 2º Secretário lê a ata na abertura da sessão.",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 107,
-    "source_ref": "Aula 04 (Questões/Resumo, pp. 107 e 122)",
-    "is_hot_update": false
+    "source_page": 33,
+    "source_ref": "Aula 04",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.2946,
+      0.8808,
+      0.4066
+    ],
+    "source_snippet": "RICD: arts. 17, VI, n; e 41, I. III - decidir, em primeira instância, recursos contra atos do Diretor-Geral da Câmara; RICD: art. 15, XVI. IV - interpretar e fazer observar o ordenamento juríd..."
   },
   {
     "id": "ricd-a04-018",
@@ -1439,9 +1964,16 @@
     ],
     "explanation": "No Colégio de Líderes (composto pelos Líderes da Maioria, Minoria, Partidos, Blocos e Governo), frustrado o consenso, prevalece a maioria absoluta com voto ponderado pelo tamanho das bancadas (por isso Líderes sem bancada própria, como o do Governo, não têm peso numérico próprio).",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 124,
-    "source_ref": "Aula 04 (Resumo Mestre, p. 124)",
-    "is_hot_update": false
+    "source_page": 49,
+    "source_ref": "Aula 04",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.335,
+      0.8812,
+      0.4114
+    ],
+    "source_snippet": "§ 2º Sempre que possível, as deliberações do Colégio de Líderes serão tomadas mediante consenso entre seus integrantes; quando isto não for possível, prevalecerá o critério da maioria absoluta..."
   },
   {
     "id": "ricd-a04-019",
@@ -1458,9 +1990,16 @@
     ],
     "explanation": "'Mulher vota em mulher' na Secretaria da Mulher: votam apenas as Deputadas, por escrutínio secreto (maioria absoluta no 1º escrutínio e simples no 2º). Se vagar faltando 3 meses ou mais, há nova eleição; menos de 3 meses, assumem as Adjuntas na ordem.",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 127,
-    "source_ref": "Aula 04 (Resumo Mestre, pp. 125-127)",
-    "is_hot_update": false
+    "source_page": 54,
+    "source_ref": "Aula 04",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.1169,
+      0.8815,
+      0.2274
+    ],
+    "source_snippet": "término do mandato, caso em que será provido na forma indicada no § 2º deste artigo. Art. 20-C. A Coordenadoria dos Direitos da Mulher será constituída de 1 (uma) Coordenadora-Geral dos Direit..."
   },
   {
     "id": "ricd-a04-020",
@@ -1477,9 +2016,16 @@
     ],
     "explanation": "Diferentemente da Procuradoria, da Coordenadoria e do Observatório Nacional da Mulher na Política (cada um com 1 titular + 3 adjuntas), o Comitê contra Assédio tem 5 membros (3 Deputadas + 2 servidoras efetivas), permite 1 recondução e veda acumular outro cargo na Secretaria da Mulher.",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 127,
-    "source_ref": "Aula 04 (Resumo Mestre, p. 127)",
-    "is_hot_update": false
+    "source_page": 51,
+    "source_ref": "Aula 04",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.7652,
+      0.8813,
+      0.8931
+    ],
+    "source_snippet": "§ 2º A Secretaria da Mulher contará, também, com o Comitê de Defesa da Mulher contra Assédio Moral ou Sexual, que não terá relação de subordinação com as demais estruturas do órgão. § 3º O Com..."
   },
   {
     "id": "ricd-a04-021",
@@ -1496,9 +2042,16 @@
     ],
     "explanation": "Contraste campeão de prova (art. 20-G): o Secretário da Primeira Infância é escolhido pela MESA (não pelo Presidente!), tem mandato de 2 anos (vedada recondução), indica 3 Adjuntos de partidos distintos, e há nova escolha pela Mesa se vagar até 30 de novembro do 2º ano.",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 127,
-    "source_ref": "Aula 04 (Resumo Mestre, pp. 102 e 127-128)",
-    "is_hot_update": false
+    "source_page": 61,
+    "source_ref": "Aula 04",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.782,
+      0.8813,
+      0.8758
+    ],
+    "source_snippet": "Art. 20-G. A Secretaria da Primeira Infância, Infância, Adolescência e Juventude será constituída de 1 (um) Secretário, escolhido pela Mesa, na primeira quinzena da primeira e da terceira sess..."
   },
   {
     "id": "ricd-a04-022",
@@ -1515,9 +2068,16 @@
     ],
     "explanation": "Duas pegadinhas clássicas sobre a Procuradoria Parlamentar: (1) tem 11 membros (observada a proporcionalidade partidária); e (2) NÃO ajuíza ações diretamente em nome próprio, mas sim por intermédio do MP, da AGU ou de advogados contratados!",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 130,
-    "source_ref": "Aula 04 (Resumo Mestre, pp. 129-130)",
-    "is_hot_update": false
+    "source_page": 66,
+    "source_ref": "Aula 04",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.3554,
+      0.953,
+      0.4144
+    ],
+    "source_snippet": "A Procuradoria Parlamentar é constituída por 11 membros, que serão designados pelo Presidente da Câmara no início da 1ª e 3ª sessões legislativas (a cada 2 anos), observando, sempre que possív..."
   },
   {
     "id": "ricd-a04-023",
@@ -1534,9 +2094,16 @@
     ],
     "explanation": "Memorize os números exatos: Ouvidoria = 1 + 2 (Ouvidor-Geral + 2 Ouvidores Substitutos); Corregedoria = 1 + 3 (Corregedor + 3 Corregedores Substitutos, competindo-lhe manter o decoro, a ordem e a disciplina na Casa).",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 130,
-    "source_ref": "Aula 04 (Resumo Mestre, pp. 130-131)",
-    "is_hot_update": false
+    "source_page": 72,
+    "source_ref": "Aula 04",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.2024,
+      0.8815,
+      0.3127
+    ],
+    "source_snippet": "Art. 21-G. A Corregedoria Parlamentar é composta por 1 (um) Corregedor e 3 (três) Corregedores Substitutos. Parágrafo único. Os membros da Corregedoria Parlamentar serão designados para mandat..."
   },
   {
     "id": "ricd-a04-024",
@@ -1553,9 +2120,16 @@
     ],
     "explanation": "O CEDP tem 21 titulares + 21 suplentes, 1 Presidente e 2 Vice-Presidentes (nas Comissões são 3 Vices!), mandato de 2 anos, e seus integrantes não perdem o lugar caso se desvinculem da bancada partidária.",
     "source_pdf": "04- RICD_Aula 04 (20-11-2025).pdf",
-    "source_page": 131,
-    "source_ref": "Aula 04 (Resumo Mestre, p. 131)",
-    "is_hot_update": false
+    "source_page": 69,
+    "source_ref": "Aula 04",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.4978,
+      0.8813,
+      0.5916
+    ],
+    "source_snippet": "Art. 21-E. O Conselho de Ética e Decoro Parlamentar, composto de 21 (vinte e um) membros titulares e igual número de suplentes, é o órgão da Câmara dos Deputados competente para examinar as co..."
   },
   {
     "id": "ricd-a05-001",
@@ -1572,9 +2146,16 @@
     ],
     "explanation": "A Resolução nº 1/2023 elevou de 25 para 30 o número de Comissões Permanentes da Câmara. Em todas as Comissões observa-se a proporcionalidade partidária, assegurada ao menos 1 vaga para a Minoria.",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
-    "source_page": 89,
-    "source_ref": "Aula 05 (Resumo Mestre, pp. 89-90; Corpo, p. 34)",
-    "is_hot_update": false
+    "source_page": 34,
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.151,
+      0.953,
+      0.2448
+    ],
+    "source_snippet": "de vagas que cada uma das 30 Comissões Permanentes deverá ter. Abaixo, preparei para você um exemplo hipotético de distribuição de vagas. Já vou esclarecer que é impossível aplicar literalment..."
   },
   {
     "id": "ricd-a05-002",
@@ -1592,8 +2173,15 @@
     "explanation": "Limites regimentais por Comissão Permanente (art. 25, § 2º): mínimo de 3,5 centésimos (17,95 -> 17 membros) e máximo de 13 centésimos (66,69 -> 66 membros), desprezada a fração.",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
     "source_page": 37,
-    "source_ref": "Aula 05 (Corpo da Aula, pp. 35-38)",
-    "is_hot_update": false
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0807,
+      0.4535,
+      0.9531,
+      0.5242
+    ],
+    "source_snippet": "➢ Na distribuição das vagas, nenhuma Comissão Permanente poderá ter mais de treze centésimos (513 x 13 ÷ 100 = 66,69 Deputados), nem menos de três e meio centésimos (513 x 3,5 ÷ 100 = 17,95 De..."
   },
   {
     "id": "ricd-a05-003",
@@ -1610,9 +2198,16 @@
     ],
     "explanation": "Todo Deputado (exceto os 7 membros da Mesa) tem direito a ser titular de ao menos 1 CP e, em regra, só pode ser titular de uma única CP — salvo nas 16 Comissões excepcionadas no art. 26, § 2º (não há limite para suplências nem para Comissões Temporárias).",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
-    "source_page": 36,
-    "source_ref": "Aula 05 (Corpo da Aula, pp. 35-37)",
-    "is_hot_update": false
+    "source_page": 35,
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0991,
+      0.5334,
+      0.9058,
+      0.6342
+    ],
+    "source_snippet": "“506 vagas” versus “Acumulação de titularidade” Somente por meio de uma interpretação sistemática, é possível conciliar as regras estabelecidas nos arts. 25, § 3º; e 26, §§ 2º e 3º. Pois, além..."
   },
   {
     "id": "ricd-a05-004",
@@ -1629,9 +2224,16 @@
     ],
     "explanation": "No 2º passo da composição das CPs, as bancadas não contempladas suficientemente exercem opção em 48 horas (seguidas pelos Deputados sem legenda). Já no 3º passo, os Líderes têm 5 sessões para indicar os nomes nas CPs (contra 48h nas Comissões Temporárias!).",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
-    "source_page": 91,
-    "source_ref": "Aula 05 (Resumo Mestre, p. 91)",
-    "is_hot_update": false
+    "source_page": 59,
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.7713,
+      0.9531,
+      0.8818
+    ],
+    "source_snippet": "Diferentemente do que acontece com as Comissões Permanentes (que têm o número de vagas fixado pela Mesa no início da Legislatura), as Comissões Temporárias terão sua composição numérica previs..."
   },
   {
     "id": "ricd-a05-005",
@@ -1648,9 +2250,16 @@
     ],
     "explanation": "Contraste essencial: indicação inicial pelos Líderes em Comissão Permanente = 5 sessões (art. 28); preenchimento de vaga aberta em Comissão no curso dos trabalhos = 3 sessões (art. 45, § 2º); indicação inicial em Comissão Temporária = 48 horas (art. 33, § 1º).",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
-    "source_page": 91,
-    "source_ref": "Aula 05 (Resumo Mestre, pp. 91 e 94)",
-    "is_hot_update": false
+    "source_page": 45,
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.2687,
+      0.953,
+      0.3818
+    ],
+    "source_snippet": "art. 28, caput, parte final). Realizada a indicação dentro do prazo de 5 sessões, caberá ao Presidente da Casa designar os membros das Comissões Permanentes. Entretanto, se o Líder não fizer a..."
   },
   {
     "id": "ricd-a05-006",
@@ -1667,9 +2276,16 @@
     ],
     "explanation": "O poder conclusivo (art. 24, II) alcança apenas determinados Projetos de Lei Ordinária (inclusive em prioridade ou ordinária), mas é afastado se houver pareceres divergentes entre Comissões, regime de urgência, iniciativa de Comissão, código, PLP, matéria indelegável ou passagem por Plenário.",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
-    "source_page": 91,
-    "source_ref": "Aula 05 (Resumo Mestre, p. 91)",
-    "is_hot_update": false
+    "source_page": 48,
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.2025,
+      0.7607,
+      0.9526,
+      0.865
+    ],
+    "source_snippet": "lei “perder” seu poder conclusivo e passar pelo Plenário da Câmara ou do Senado, a partir daí ele seguirá sua tramitação sendo Plenário na Câmara. Lá na Câmara a gente costuma dizer: “uma vez..."
   },
   {
     "id": "ricd-a05-007",
@@ -1686,9 +2302,16 @@
     ],
     "explanation": "Pelo art. 24, V, do RICD (c/c CF, art. 50, § 2º), a Comissão Permanente convoca Ministro diretamente, mas o pedido escrito de informações a Ministro deve passar pela Mesa da Câmara.",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
-    "source_page": 91,
-    "source_ref": "Aula 05 (Resumo Mestre, p. 91)",
-    "is_hot_update": false
+    "source_page": 49,
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0807,
+      0.748,
+      0.9531,
+      0.8962
+    ],
+    "source_snippet": "informação a Ministros de Estado. De acordo com a Constituição Federal, essa competência é exclusiva da Mesa (CF, art. 50, § 2º). Por isso, o RICD traz a previsão de que a Comissão poderá enca..."
   },
   {
     "id": "ricd-a05-008",
@@ -1705,9 +2328,16 @@
     ],
     "explanation": "Pegadinha clássica: sustar o ato exorbitante é competência exclusiva do Congresso Nacional via Decreto Legislativo (CF, art. 49, V); à Comissão Permanente cabe apenas PROPOR a sustação.",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
-    "source_page": 91,
-    "source_ref": "Aula 05 (Resumo Mestre, p. 91)",
-    "is_hot_update": false
+    "source_page": 11,
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.6427,
+      0.8808,
+      0.7323
+    ],
+    "source_snippet": "CF: art. 49, X. XII - propor a sustação dos atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa, elaborando o respectivo decreto legi..."
   },
   {
     "id": "ricd-a05-009",
@@ -1724,9 +2354,16 @@
     ],
     "explanation": "Dois pares de competências comuns destacados na Aula 05: (1) nacionalidade/estrangeiros/migração -> CCJC e CREDN; (2) sistema financeiro da habitação -> CDU e CFT.",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
-    "source_page": 93,
-    "source_ref": "Aula 05 (Resumo Mestre, p. 93)",
-    "is_hot_update": false
+    "source_page": 51,
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.2553,
+      0.9531,
+      0.3736
+    ],
+    "source_snippet": "Orientação 2: Observe as competências que sejam comuns a duas Comissões: 1) “nacionalidade, cidadania, naturalização, regime jurídico dos estrangeiros, emigração e imigração” → inclui-se no ca..."
   },
   {
     "id": "ricd-a05-010",
@@ -1743,9 +2380,16 @@
     ],
     "explanation": "Cada Comissão Permanente pode ter simultaneamente até 3 Subcomissões Permanentes (criadas por proposta da maioria da composição) e até 3 Subcomissões Especiais (proposta de qualquer membro), todas sem poder decisório, submetendo relatório ao Plenário da Comissão.",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
-    "source_page": 93,
-    "source_ref": "Aula 05 (Resumo Mestre, p. 93)",
-    "is_hot_update": false
+    "source_page": 53,
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.1538,
+      0.953,
+      0.2643
+    ],
+    "source_snippet": "trabalhos será um relatório, que será submetido ao Plenário da Comissão respectiva – RICD, art. 31 (pois, a Comissão em si tem o poder de decidir se concorda ou não com o relatório apresentado..."
   },
   {
     "id": "ricd-a05-011",
@@ -1762,9 +2406,16 @@
     ],
     "explanation": "Nas Turmas: (i) só existem se não houver Subcomissões Permanentes na CP; (ii) o Presidente da CP não pode integrá-las; (iii) preside 1 dos Vice-Presidentes da CP; e (iv) os membros de uma Turma são suplentes preferenciais da outra.",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
-    "source_page": 93,
-    "source_ref": "Aula 05 (Resumo Mestre, p. 93)",
-    "is_hot_update": false
+    "source_page": 54,
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.4589,
+      0.9528,
+      0.5353
+    ],
+    "source_snippet": "(CESPE – Câmara dos Deputados – Consultor Legislativo – Área II/2014) A Comissão de Constituição e Justiça e de Cidadania da Câmara dos Deputados decidiu dividir-se, em vez de em subcomissões,..."
   },
   {
     "id": "ricd-a05-012",
@@ -1781,9 +2432,16 @@
     ],
     "explanation": "Até 4 Comissões de mérito, a proposição tramita pelas Comissões Permanentes; se envolver MAIS DE 4 Comissões de mérito (ou seja, 5 ou mais de mérito), cria-se Comissão Especial que substitui todas (inclusive CFT e CCJC).",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
-    "source_page": 94,
-    "source_ref": "Aula 05 (Resumo Mestre, p. 94; Corpo, p. 61)",
-    "is_hot_update": false
+    "source_page": 60,
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0815,
+      0.6009,
+      0.9531,
+      0.7075
+    ],
+    "source_snippet": "3º - Proposições que forem da área temática de mais de 4 comissões de mérito. Assim, para economia processual, ao invés de a proposição passar por 5, 6 ou mais Comissões Permanentes, que terão..."
   },
   {
     "id": "ricd-a05-013",
@@ -1800,9 +2458,16 @@
     ],
     "explanation": "Detalhe finíssimo da PEC: a admissibilidade da PEC principal é da CCJC; mas, instalada a Comissão Especial, cabe a esta examinar o mérito da PEC e TANTO a admissibilidade QUANTO o mérito das emendas apresentadas à PEC!",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
-    "source_page": 94,
-    "source_ref": "Aula 05 (Resumo Mestre, p. 94)",
-    "is_hot_update": false
+    "source_page": 51,
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.794,
+      0.9531,
+      0.888
+    ],
+    "source_snippet": "Muita atenção a dois aspectos: 1) Em relação à proposta de emenda à Constituição (PEC), a CCJC apenas analisa sua admissibilidade (não se pronuncia sobre o mérito da PEC, que será analisado po..."
   },
   {
     "id": "ricd-a05-014",
@@ -1820,8 +2485,15 @@
     "explanation": "O STF declarou constitucional o limite do art. 35, § 4º, do RICD: até 5 CPIs simultâneas instalam-se automaticamente por requerimento de 1/3; a partir da 6ª simultânea, exige-se Projeto de Resolução subscrito por ao menos 1/3 dos Deputados e aprovado pelo Plenário.",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
     "source_page": 62,
-    "source_ref": "Aula 05 (Corpo da Aula, pp. 57 e 62; Resumo Mestre, p. 95)",
-    "is_hot_update": false
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0991,
+      0.3495,
+      0.9056,
+      0.4503
+    ],
+    "source_snippet": "quantidade de CPI’s em funcionamento simultâneo na Câmara dos Deputados (ADI 1.635- DF, rel. Min. Maurício Corrêa, 19.10.2000). Dessa forma, até 5 CPI’s poderão ser criadas por requerimento de..."
   },
   {
     "id": "ricd-a05-015",
@@ -1838,9 +2510,16 @@
     ],
     "explanation": "Literalidade do RICD (art. 35, § 3º): prazo de 120 dias, prorrogável por até metade (até 60 dias) por deliberação do Plenário. Já segundo o STF, admitem-se sucessivas prorrogações dentro da mesma legislatura (finda a legislatura, toda CPI se extingue).",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
-    "source_page": 57,
-    "source_ref": "Aula 05 (Corpo da Aula, pp. 57 e 63; Resumo Mestre, p. 95)",
-    "is_hot_update": false
+    "source_page": 63,
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0991,
+      0.3158,
+      0.9054,
+      0.4165
+    ],
+    "source_snippet": "funcionou durante 2 anos ou 2 dias, com o término da legislatura ela será encerrada. Portanto, considerando a jurisprudência do STF, a letra do art. 35, § 3º (“prorrogável por até metade”) não..."
   },
   {
     "id": "ricd-a05-016",
@@ -1858,8 +2537,15 @@
     "explanation": "Devolvido o requerimento de CPI pelo Presidente (art. 35, § 2º), cabe recurso ao Plenário em 5 sessões, com parecer opinativo da CCJC.",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
     "source_page": 63,
-    "source_ref": "Aula 05 (Corpo da Aula, pp. 57 e 63; Resumo Mestre, p. 95)",
-    "is_hot_update": false
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0991,
+      0.5994,
+      0.9528,
+      0.7477
+    ],
+    "source_snippet": "caberá recurso da sua decisão ao Plenário, no prazo de 5 sessões, ouvida a Comissão de Constituição e Justiça e de Cidadania – CCJC (apenas um parecer opinativo, o Plenário que decide). APROFU..."
   },
   {
     "id": "ricd-a05-017",
@@ -1877,8 +2563,15 @@
     "explanation": "A própria CPI decide se atuará durante o recesso (art. 35, § 3º, c/c art. 280, § 2º): se atuar, o prazo continua correndo normalmente; se não atuar, suspende-se/interrompe-se a contagem do prazo durante o recesso.",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
     "source_page": 64,
-    "source_ref": "Aula 05 (Corpo da Aula, p. 64; Resumo Mestre, p. 95)",
-    "is_hot_update": false
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.3601,
+      0.9529,
+      0.4365
+    ],
+    "source_snippet": "Por fim, vale ressaltar que a CPI poderá atuar também durante o recesso parlamentar (RICD, art. 35, § 3º). A CPI decidirá se irá ou não atuar durante o recesso. Então, para melhor compreensão..."
   },
   {
     "id": "ricd-a05-018",
@@ -1896,8 +2589,15 @@
     "explanation": "Pelo art. 37, I e parágrafo único, do RICD: projetos/indicações oferecidos pela CPI à Mesa entram na Ordem do Dia dentro de 5 sessões, e a remessa externa (MP/AGU, Executivo, CMO/TCU) é feita pelo Presidente da Câmara também em 5 sessões.",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
     "source_page": 58,
-    "source_ref": "Aula 05 (Corpo da Aula, p. 58)",
-    "is_hot_update": false
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.7333,
+      0.8808,
+      0.7749
+    ],
+    "source_snippet": "Parágrafo único. Nos casos dos incisos II, III e V, a remessa será feita pelo Presidente da Câmara, no prazo de cinco sessões."
   },
   {
     "id": "ricd-a05-019",
@@ -1915,8 +2615,15 @@
     "explanation": "Nos termos do art. 38, parágrafo único, do RICD, missão autorizada em Comissão Externa implica afastamento máximo de 8 sessões (no Brasil) e 30 sessões (no exterior).",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
     "source_page": 59,
-    "source_ref": "Aula 05 (Corpo da Aula, p. 59; Resumo Mestre, p. 97)",
-    "is_hot_update": false
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.1806,
+      0.8815,
+      0.257
+    ],
+    "source_snippet": "Parágrafo único. Para os fins deste artigo, considera-se missão autorizada aquela que implicar o afastamento do Parlamentar pelo prazo máximo de oito sessões, se exercida no País, e de trinta,..."
   },
   {
     "id": "ricd-a05-020",
@@ -1934,8 +2641,15 @@
     "explanation": "Regra do art. 38 do RICD: sem ônus para a Câmara, a Comissão Externa independe de aprovação do Plenário; havendo ônus para a Casa (diárias, passagens etc.), sujeita-se à deliberação do Plenário.",
     "source_pdf": "05- Das comissões RICD_Aula 05 (21-09-2025).pdf",
     "source_page": 59,
-    "source_ref": "Aula 05 (Corpo da Aula, pp. 59 e 66; Resumo Mestre, p. 97)",
-    "is_hot_update": false
+    "source_ref": "Aula 05",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.0821,
+      0.881,
+      0.1411
+    ],
+    "source_snippet": "Art. 38. As Comissões Externas poderão ser instituídas pelo Presidente da Câmara, de ofício ou a requerimento de qualquer Deputado, para cumprir missão temporária autorizada, sujeitas à delibe..."
   },
   {
     "id": "ricd-a06-001",
@@ -1952,9 +2666,16 @@
     ],
     "explanation": "Compare sempre: Mesa Diretora = 1 Pres. + 2 Vices (+ 4 Sec. + 4 Supl.); Conselho de Ética = 1 Pres. + 2 Vices; Comissões = 1 Presidente + 3 Vice-Presidentes (mandato de 1 ano nas CPs, até a posse dos novos eleitos no ano subsequente).",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 75,
-    "source_ref": "Aula 06 (Resumo Mestre, p. 75)",
-    "is_hot_update": false
+    "source_page": 9,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.4103,
+      0.953,
+      0.5254
+    ],
+    "source_snippet": "da Mulher ou Procuradora Adjunta ou para Coordenadora-Geral dos Direitos da Mulher ou Coordenadoras Adjuntas. A preferência para presidir a reunião de eleição em Comissão recai sobre o último..."
   },
   {
     "id": "ricd-a06-002",
@@ -1971,9 +2692,16 @@
     ],
     "explanation": "Cuidado com o sinal matemático: na Comissão (art. 40, § 2º), se faltarem MENOS de 3 meses, não há eleição (assume o Vice na ordem); se faltarem 3 meses ou mais, realiza-se nova eleição.",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 75,
-    "source_ref": "Aula 06 (Resumo Mestre, p. 75)",
-    "is_hot_update": false
+    "source_page": 6,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.677,
+      0.8814,
+      0.8049
+    ],
+    "source_snippet": "Art. 40. O Presidente será, nos seus impedimentos, substituído por Vice-Presidente, na sequência ordinal, e, na ausência deles, pelo membro mais idoso da Comissão, dentre os de maior número de..."
   },
   {
     "id": "ricd-a06-003",
@@ -1990,9 +2718,16 @@
     ],
     "explanation": "Diferentemente do Presidente da Câmara em Plenário, o Presidente de Comissão vota normalmente em todas as deliberações e PODE ser Relator (passando a presidência durante o debate/votação da matéria que relata ou de que é autor).",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 75,
-    "source_ref": "Aula 06 (Resumo Mestre, pp. 75-76)",
-    "is_hot_update": false
+    "source_page": 16,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.3507,
+      0.8813,
+      0.4438
+    ],
+    "source_snippet": "Art. 43. Nenhum Deputado poderá presidir reunião de Comissão quando se debater ou votar matéria da qual seja Autor ou Relator. Parágrafo único. Não poderá o Autor de proposição ser dela Relato..."
   },
   {
     "id": "ricd-a06-004",
@@ -2009,9 +2744,16 @@
     ],
     "explanation": "Compare Mesa x Comissão: na Mesa, só geram perda do cargo 5 faltas a reuniões ordinárias consecutivas; na Comissão, geram perda do lugar 5 reuniões ordinárias consecutivas OU 1/4 das intercaladas, preenchendo-se a vaga em 3 sessões!",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 76,
-    "source_ref": "Aula 06 (Resumo Mestre, p. 76)",
-    "is_hot_update": false
+    "source_page": 18,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.806,
+      0.9531,
+      0.8999
+    ],
+    "source_snippet": "falecimento; (iv) perda do lugar. Essa última se desdobra em três, pois o Deputado poderá perder o lugar em comissão em razão de: a) ausência a cinco reuniões ordinárias consecutivas ou a um q..."
   },
   {
     "id": "ricd-a06-005",
@@ -2028,9 +2770,16 @@
     ],
     "explanation": "O Presidente da Comissão convoca reunião extraordinária de ofício ou a requerimento de 1/3 dos membros do colegiado, sendo vedada a coincidência de horário de reunião de Comissão com a Ordem do Dia da Câmara ou do Congresso Nacional.",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 77,
-    "source_ref": "Aula 06 (Resumo Mestre, p. 77)",
-    "is_hot_update": false
+    "source_page": 25,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.2544,
+      0.9531,
+      0.3309
+    ],
+    "source_snippet": "Especificamente em relação às reuniões ordinárias, que ocorrem de terça a quinta-feira, o horário é a partir das 9h. O horário das reuniões de Comissões não pode coincidir com o da Ordem do Di..."
   },
   {
     "id": "ricd-a06-006",
@@ -2047,9 +2796,16 @@
     ],
     "explanation": "Só nas Comissões existe a modalidade de reunião RESERVADA (além de pública e secreta). E lembre-se: em reunião SECRETA de Comissão, um membro é designado Secretário para lavrar a ata, que é lacrada e rubricada pelo Presidente, Secretário e demais membros.",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 78,
-    "source_ref": "Aula 06 (Resumo Mestre, p. 78)",
-    "is_hot_update": false
+    "source_page": 21,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.2443,
+      0.8807,
+      0.3374
+    ],
+    "source_snippet": "§ 1º Serão reservadas, a juízo da Comissão, as reuniões em que haja matéria que deva ser debatida com a presença apenas dos funcionários em serviço na Comissão e técnicos ou autoridades que es..."
   },
   {
     "id": "ricd-a06-007",
@@ -2066,9 +2822,16 @@
     ],
     "explanation": "Reunião conjunta de Comissões é dirigida pelo Presidente de Comissão mais idoso dentre os de maior número de legislaturas.",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 79,
-    "source_ref": "Aula 06 (Resumo Mestre, p. 79)",
-    "is_hot_update": false
+    "source_page": 29,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.271,
+      0.8815,
+      0.3474
+    ],
+    "source_snippet": "Art. 49. As Comissões a que for distribuída uma proposição poderão estudá-la em reunião conjunta, por acordo dos respectivos Presidentes, com um só Relator ou Relator substituto, devendo os tr..."
   },
   {
     "id": "ricd-a06-008",
@@ -2085,9 +2848,16 @@
     ],
     "explanation": "Armadilha clássica: na Comissão, o quórum de ABERTURA é metade dos membros (bastando presença na Casa; ou qualquer número se não houver matéria deliberativa), enquanto o quórum de VOTAÇÃO é maioria absoluta no recinto da reunião!",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 80,
-    "source_ref": "Aula 06 (Resumo Mestre, pp. 79-80)",
-    "is_hot_update": false
+    "source_page": 30,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.5015,
+      0.8815,
+      0.5903
+    ],
+    "source_snippet": "§ 2º Para efeito do quorum de abertura, o comparecimento dos Deputados verificar-se-á pela sua presença na Casa, e do quorum de votação por sua presença no recinto onde se realiza a reunião. R..."
   },
   {
     "id": "ricd-a06-009",
@@ -2104,9 +2874,16 @@
     ],
     "explanation": "Tabela de ouro do art. 52: Comissão tem 5 sessões na urgência (correndo simultaneamente/em conjunto), 10 sessões na prioridade (prorrogável por 5) e 40 sessões na ordinária (prorrogável por 20 pelo Plenário).",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 80,
-    "source_ref": "Aula 06 (Resumo Mestre, p. 80)",
-    "is_hot_update": false
+    "source_page": 36,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0817,
+      0.5706,
+      0.953,
+      0.6644
+    ],
+    "source_snippet": "prazo correrá em conjunto para todas as Comissões a que a matéria houver sido distribuída (RICD, art. 52, IV). 4) Emenda a proposição urgente: 1 sessão versus mesmo prazo da proposição princip..."
   },
   {
     "id": "ricd-a06-010",
@@ -2123,9 +2900,16 @@
     ],
     "explanation": "Pelo art. 52, § 3º, se o Relator estourar seu prazo, o Presidente avoca ou designa novo Relator com prazo IMPRORROGÁVEL de 5 sessões (ordinária) ou 2 sessões (prioridade).",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 80,
-    "source_ref": "Aula 06 (Resumo Mestre, p. 80)",
-    "is_hot_update": false
+    "source_page": 34,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.1632,
+      0.8812,
+      0.2911
+    ],
+    "source_snippet": "§ 2º O Presidente da Comissão poderá, a requerimento fundamentado do Relator, conceder-lhe prorrogação de até metade dos prazos previstos neste artigo, exceto se em regime de urgência a matéri..."
   },
   {
     "id": "ricd-a06-011",
@@ -2142,9 +2926,16 @@
     ],
     "explanation": "A inclusão para apreciação imediata na Comissão ('urgência interna') exige requerimento de 1/3 dos membros aprovado pela maioria absoluta da Comissão; se não houver parecer, designa-se Relator para proferi-lo oralmente na mesma reunião ou até a seguinte.",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 80,
-    "source_ref": "Aula 06 (Resumo Mestre, pp. 80-81)",
-    "is_hot_update": false
+    "source_page": 34,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.3531,
+      0.881,
+      0.4636
+    ],
+    "source_snippet": "Presidente designará outro membro para relatá-la na mesma reunião ou até a seguinte. § 5º A Comissão poderá, mediante requerimento de um terço de seus membros, aprovado pela maioria absoluta d..."
   },
   {
     "id": "ricd-a06-012",
@@ -2161,9 +2952,16 @@
     ],
     "explanation": "Pegadinha mortal! Como o Presidente de Comissão já vota normalmente na deliberação, se der empate na Comissão NÃO há voto de minerva do Presidente: prevalece o voto do Relator!",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 82,
-    "source_ref": "Aula 06 (Resumo Mestre, p. 82)",
-    "is_hot_update": false
+    "source_page": 43,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0817,
+      0.0799,
+      0.6339,
+      0.1411
+    ],
+    "source_snippet": "1) Presença da maioria absoluta; 2) Aprovação por maioria dos votos (maioria simples); 3) Desempate – Voto do Relator prevalece em caso de empate."
   },
   {
     "id": "ricd-a06-013",
@@ -2180,9 +2978,16 @@
     ],
     "explanation": "Distinção literal do art. 57, V, c/c art. 17, II, 'd': Comissão arquiva PAPÉIS, mas jamais arquiva PROPOSIÇÕES (quem determina o arquivamento de proposições é o Presidente da Câmara).",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 82,
-    "source_ref": "Aula 06 (Resumo Mestre, pp. 82-83)",
-    "is_hot_update": false
+    "source_page": 43,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.6239,
+      0.8808,
+      0.6953
+    ],
+    "source_snippet": "V - é lícito às Comissões determinar o arquivamento de papéis enviados à sua apreciação, exceto proposições, publicando-se o despacho respectivo na ata dos seus trabalhos; RICD: art. 17, II, d..."
   },
   {
     "id": "ricd-a06-014",
@@ -2199,9 +3004,16 @@
     ],
     "explanation": "Mnemônico da aula ('Meu LAR é 15, os Demais são 10'): Membros, Líderes/Autor e Relator falam por 15 min; Demais Deputados (não membros) por 10 min; encerrada a discussão (possível após 10 oradores), o Relator tem 20 min para réplica!",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 83,
-    "source_ref": "Aula 06 (Resumo Mestre, p. 83)",
-    "is_hot_update": false
+    "source_page": 51,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.6403,
+      0.953,
+      0.746
+    ],
+    "source_snippet": "Após esse momento inicial, a Comissão inicia a discussão da matéria, momento em que o Autor do projeto, o Relator, os demais membros da Comissão e os Líderes usarão da palavra por 15 minutos c..."
   },
   {
     "id": "ricd-a06-015",
@@ -2218,9 +3030,16 @@
     ],
     "explanation": "Agrupamento regimental dos votos em Comissão: FAVORÁVEIS = pelas conclusões, com restrições e em separado não divergente das conclusões; CONTRÁRIOS = vencidos e em separado divergente das conclusões.",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 83,
-    "source_ref": "Aula 06 (Resumo Mestre, p. 83)",
-    "is_hot_update": false
+    "source_page": 53,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.6593,
+      0.8811,
+      0.735
+    ],
+    "source_snippet": "XIV - para o efeito da contagem dos votos relativos ao parecer serão considerados: a) favoráveis - os \"pelas conclusões’, \"com restrições\" e \"em separado\" não divergentes das conclusões;"
   },
   {
     "id": "ricd-a06-016",
@@ -2237,9 +3056,16 @@
     ],
     "explanation": "Detalhes campeões de prova sobre vista em Comissão: (1) prazo de 2 sessões da Casa; (2) cabe a membro OU ao Ouvidor-Geral; (3) cabe na tramitação ordinária, prioridade e especial, mas NÃO cabe em urgência; (4) concedida uma única vez (conjunta se mais de um pedir).",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 83,
-    "source_ref": "Aula 06 (Resumo Mestre, pp. 76 e 83)",
-    "is_hot_update": false
+    "source_page": 54,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.3733,
+      0.9531,
+      0.4868
+    ],
+    "source_snippet": "XVI - ao membro da Comissão que pedir vista do processo, ser-lhe-á concedida esta por duas sessões, se não se tratar de matéria em regime de urgência; quando mais de um membro da Comissão, sim..."
   },
   {
     "id": "ricd-a06-017",
@@ -2256,9 +3082,16 @@
     ],
     "explanation": "Pelo art. 57, XX, do RICD, após apelo do Presidente da Câmara com prazo de 2 sessões sem devolução dos papéis, o membro perde o lugar na Comissão (designa-se substituto) e o Presidente da Câmara manda restaurar os autos.",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 83,
-    "source_ref": "Aula 06 (Resumo Mestre, p. 83)",
-    "is_hot_update": false
+    "source_page": 45,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.3393,
+      0.8808,
+      0.4324
+    ],
+    "source_snippet": "à reclamação, fixando-lhe para isso o prazo de duas sessões; c) se, vencido o prazo, não houver sido atendido o apelo, o Presidente da Câmara designará substituto na Comissão para o membro fal..."
   },
   {
     "id": "ricd-a06-018",
@@ -2275,9 +3108,16 @@
     ],
     "explanation": "Recurso do art. 132, § 2º (c/c art. 58): prazo de 5 sessões, subscrito por 1/10 dos membros da Casa (52 Deputados individualmente, sem equivalência de assinatura de Líder), dirigido ao Presidente em sessão e deliberado pelo Plenário!",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 84,
-    "source_ref": "Aula 06 (Resumo Mestre, p. 84)",
-    "is_hot_update": false
+    "source_page": 57,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.6995,
+      0.9527,
+      0.7587
+    ],
+    "source_snippet": "A Constituição Federal prevê recurso de 1/10 dos membros da Casa para que projeto de lei não dispense a apreciação do Plenário (CF, art. 58, § 2º, I). O Regimento da Câmara ratifica essa possi..."
   },
   {
     "id": "ricd-a06-019",
@@ -2294,9 +3134,16 @@
     ],
     "explanation": "Aprovada a redação final de PL apreciado conclusivamente, a Mesa tem até 72 horas para remetê-lo ao Senado (revisão) ou à sanção presidencial.",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 84,
-    "source_ref": "Aula 06 (Resumo Mestre, p. 84)",
-    "is_hot_update": false
+    "source_page": 58,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1706,
+      0.3439,
+      0.9524,
+      0.4327
+    ],
+    "source_snippet": "• À redação final, caso tenha sido aprovado pelas Comissões; ou o Aprovada a redação final, o projeto retornará à Mesa para ser encaminhado, em até 72 horas, ao SF ou à Presidência da Repúblic..."
   },
   {
     "id": "ricd-a06-020",
@@ -2313,9 +3160,16 @@
     ],
     "explanation": "Na PFC (art. 61), assinala-se prazo mínimo de 10 dias para cumprimento de convocações, prestação de informações, requisição de documentos públicos e realização de diligências.",
     "source_pdf": "06- Das Comissões parte II RICD_Aula 06 (21-09-2025) (1).pdf",
-    "source_page": 85,
-    "source_ref": "Aula 06 (Resumo Mestre, pp. 84-85)",
-    "is_hot_update": false
+    "source_page": 61,
+    "source_ref": "Aula 06",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1168,
+      0.6325,
+      0.6289,
+      0.7471
+    ],
+    "source_snippet": "✓ Mínimo de 10 dias para: ▪ Cumprimento de convocações; ▪ Prestação de informações; ▪ Atendimento às requisições de documentos públicos; ▪ Realização de diligências."
   },
   {
     "id": "ricd-a07-001",
@@ -2332,9 +3186,16 @@
     ],
     "explanation": "Quadro comparativo da Aula 07 + Atualização 7.1: na prática o processo digital (Res. 12/2019) eliminou extravios, mas na letra do RICD reconstituir PROCESSO (art. 106) é da Mesa e restaurar AUTOS por retenção de papéis em Comissão (art. 57, XX) é do Presidente da Câmara!",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
-    "source_page": 24,
-    "source_ref": "Aula 07 (Corpo, p. 24; Resumo Mestre, p. 97) · Atualização 7.1",
-    "is_hot_update": true
+    "source_page": 23,
+    "source_ref": "Aula 07 · Atualização 7.1",
+    "is_hot_update": true,
+    "source_rect": [
+      0.0515,
+      0.7649,
+      0.9531,
+      0.8958
+    ],
+    "source_snippet": "c) se, vencido o prazo, não houver sido atendido o apelo, o Presidente da Câmara designará substituto na Comissão para o membro faltoso, por indicação do Líder da bancada respectiva, e mandará..."
   },
   {
     "id": "ricd-a07-002",
@@ -2351,9 +3212,16 @@
     ],
     "explanation": "Se a iniciativa coletiva for por mera vontade parlamentar (sem exigência de quórum) ou se a norma não autorizar equivalência de liderança (ex.: PEC, CPI e recurso contra poder conclusivo exigem assinaturas individuais), a assinatura do Líder vale apenas como 1 assinatura individual!",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
-    "source_page": 96,
-    "source_ref": "Aula 07 (Resumo Mestre, p. 96)",
-    "is_hot_update": false
+    "source_page": 15,
+    "source_ref": "Aula 07",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1706,
+      0.6043,
+      0.8928,
+      0.7129
+    ],
+    "source_snippet": "• Por exigência da CF ou do RICD, quórum de assinaturas: o de cada Deputado → podem ser por meio eletrônico; o de Líder ou Vice-Líder → quantitativo da bancada, se expressamente permitido. • P..."
   },
   {
     "id": "ricd-a07-003",
@@ -2370,9 +3238,16 @@
     ],
     "explanation": "Regra do art. 104 do RICD: o Presidente da Câmara defere sozinho a retirada se a proposição estiver sem parecer, tiver apenas parecer de admissibilidade ou tiver apenas parecer contrário; se houver ao menos 1 parecer favorável (de mérito), só o Plenário decide! E para reapresentá-la na mesma SLO exige-se deliberação do Plenário.",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
-    "source_page": 96,
-    "source_ref": "Aula 07 (Resumo Mestre, p. 96)",
-    "is_hot_update": false
+    "source_page": 17,
+    "source_ref": "Aula 07",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.5796,
+      0.8815,
+      0.656
+    ],
+    "source_snippet": "Retirada de proposição com pareceres divergentes. Se a proposição tiver recebido pareceres divergentes das Comissões: contrário versus favorável, haverá pelo menos um parecer favorável e, por..."
   },
   {
     "id": "ricd-a07-004",
@@ -2390,8 +3265,15 @@
     "explanation": "Grupo imune ao arquivamento por fim de legislatura (art. 105): PL de iniciativa popular, projeto de código, tratados internacionais, concessão/renovação/permissão de radiodifusão, contas do Presidente da República e proposições aprovadas pela CD e revisadas pelo SF.",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
     "source_page": 20,
-    "source_ref": "Aula 07 (Corpo da Aula, pp. 20-21)",
-    "is_hot_update": false
+    "source_ref": "Aula 07",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.7706,
+      0.953,
+      0.8818
+    ],
+    "source_snippet": "Jamais poderão ser arquivadas em razão de findar-se a legislatura os projetos de lei (ordinária ou complementar) de iniciativa popular, os projetos de código, as proposições (mensagens e proje..."
   },
   {
     "id": "ricd-a07-005",
@@ -2408,9 +3290,16 @@
     ],
     "explanation": "Regra da Resolução 33/2022: proposições destinadas às espécies do art. 59 da CF (PECs, PLs, PDLs e PRCs não imunes) só arquivam após 3 legislaturas completas; já proposições fora do art. 59 (PFC, indicação, recurso, requerimentos) arquivam ao fim da própria legislatura! Na tramitação conjunta, os pareceres aprovados permanecem válidos para as remanescentes.",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
-    "source_page": 21,
-    "source_ref": "Aula 07 (Corpo da Aula, pp. 21-22)",
-    "is_hot_update": false
+    "source_page": 8,
+    "source_ref": "Aula 07",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.8549,
+      0.881,
+      0.8965
+    ],
+    "source_snippet": "VI - as destinadas à elaboração das espécies normativas referidas no art. 59 da Constituição Federal que não tenham tramitado por 3 (três) legislaturas completas;"
   },
   {
     "id": "ricd-a07-006",
@@ -2427,9 +3316,16 @@
     ],
     "explanation": "Atenção máxima: PLP tramita em 2 turnos na Câmara quando esta é Casa iniciadora (em tramitação normal/prioridade), mas tramita em TURNO ÚNICO se a Câmara for Casa revisora ou se o PLP estiver em regime de urgência!",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
-    "source_page": 99,
-    "source_ref": "Aula 07 (Resumo Mestre, p. 99)",
-    "is_hot_update": false
+    "source_page": 30,
+    "source_ref": "Aula 07",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.7032,
+      0.9522,
+      0.8046
+    ],
+    "source_snippet": "Em regra, regime de prioridade Em regra, tramitação ordinária * Apenas quando a Câmara for a Casa iniciadora e o projeto não estiver em regime de urgência, uma vez que, na sua atuação como Cas..."
   },
   {
     "id": "ricd-a07-007",
@@ -2446,9 +3342,16 @@
     ],
     "explanation": "Detalhe específico do RICD na irrepetibilidade na mesma SLO: iniciativa interna (Deputado, Comissão ou Mesa) -> proposta/requerimento subscrito pela maioria absoluta da CD; iniciativa externa (ex.: Presidente da República, STF) -> requerimento do Autor aprovado pela maioria absoluta da CD!",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
-    "source_page": 99,
-    "source_ref": "Aula 07 (Resumo Mestre, p. 99)",
-    "is_hot_update": false
+    "source_page": 34,
+    "source_ref": "Aula 07",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.119,
+      0.9531,
+      0.2128
+    ],
+    "source_snippet": "Aspecto muito importante quanto aos projetos de lei refere-se à aplicação do princípio da Irrepetibilidade (CF, art. 67; e RICD, art. 110). De acordo com esse princípio, a matéria objeto de pr..."
   },
   {
     "id": "ricd-a07-008",
@@ -2465,9 +3368,16 @@
     ],
     "explanation": "O art. 113 do RICD proíbe expressamente usar Indicação (ou qualquer proposição) como consulta jurídica a Comissão sobre interpretação/aplicação de lei ou sobre atos de qualquer Poder.",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
-    "source_page": 99,
-    "source_ref": "Aula 07 (Resumo Mestre, p. 99)",
-    "is_hot_update": false
+    "source_page": 36,
+    "source_ref": "Aula 07",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.1169,
+      0.9531,
+      0.2178
+    ],
+    "source_snippet": "República) (RICD, art. 113). Gabarito: Anulado. (CEBRASPE (CESPE) – Câmara dos Deputados – Analista Legislativo – Técnica Legislativa/2012) Admite-se indicação apresentada por deputado para su..."
   },
   {
     "id": "ricd-a07-009",
@@ -2484,9 +3394,16 @@
     ],
     "explanation": "Três classes gerais de requerimentos (arts. 114 a 117): (1) despacho só do Presidente (verbais ou escritos, cabe recurso ao Plenário); (2) despacho do Presidente ouvida a Mesa (escritos, decididos pela Mesa em 5 sessões, cabe recurso ao Plenário); (3) deliberação do Plenário (escritos, inclusive os não especificados no RICD, sem discussão, encaminhamento 1 a favor e 1 contra por 3 min cada).",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
-    "source_page": 99,
-    "source_ref": "Aula 07 (Resumo Mestre, pp. 99-100)",
-    "is_hot_update": false
+    "source_page": 42,
+    "source_ref": "Aula 07",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.791,
+      0.953,
+      0.9022
+    ],
+    "source_snippet": "Os requerimentos de informação a Ministro de Estado, que podem ser apresentados por qualquer deputado ou Comissão (RICD, arts. 24, V, e 226, II), serão decididos pela Mesa (RICD, arts. 15, XII..."
   },
   {
     "id": "ricd-a07-010",
@@ -2503,9 +3420,16 @@
     ],
     "explanation": "Regra geral do art. 117 do RICD: requerimentos sujeitos ao Plenário não têm discussão e seu encaminhamento é de 3 minutos (1 favorável e 1 contrário) — cuidado com a exceção específica do requerimento de urgência do art. 154, § 1º, em que o encaminhamento é de 5 minutos!",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
-    "source_page": 100,
-    "source_ref": "Aula 07 (Resumo Mestre, p. 100)",
-    "is_hot_update": false
+    "source_page": 42,
+    "source_ref": "Aula 07",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1168,
+      0.1067,
+      0.953,
+      0.1342
+    ],
+    "source_snippet": "✓ admitem encaminhamento de votação: 1 favorável e 1 contrário, 3 minutos cada (RICD, art. 117,"
   },
   {
     "id": "ricd-a07-011",
@@ -2522,9 +3446,16 @@
     ],
     "explanation": "Ordem regimental das emendas: 1ª Supressiva -> 2ª Aglutinativa -> 3ª Substitutiva -> 4ª Modificativa -> 5ª Aditiva (SASMA). Contudo, lembre-se de que o Substitutivo DE COMISSÃO tem preferência sobre o próprio projeto na votação em Plenário!",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
-    "source_page": 100,
-    "source_ref": "Aula 07 (Resumo Mestre, p. 100)",
-    "is_hot_update": false
+    "source_page": 55,
+    "source_ref": "Aula 07",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.0821,
+      0.9526,
+      0.1759
+    ],
+    "source_snippet": "emenda aglutinativa constante no § 3º do art. 118 do RICD pressupõe a preexistência de emendas que serão fundidas entre si ou com o texto da proposição. De qualquer modo, a questão está expres..."
   },
   {
     "id": "ricd-a07-012",
@@ -2542,8 +3473,15 @@
     "explanation": "Dois pontos cirúrgicos da Aula 07 (p. 100): (1) emenda de redação corrige vício de linguagem, defeito de técnica legislativa ou lapso manifesto — nunca ambiguidade (que é mérito!); (2) subemendas só podem ser supressiva, substitutiva ou aditiva, sendo vedada subemenda supressiva sobre emenda supressiva.",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
     "source_page": 100,
-    "source_ref": "Aula 07 (Resumo Mestre, p. 100)",
-    "is_hot_update": false
+    "source_ref": "Aula 07",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1761,
+      0.796,
+      0.792,
+      0.8881
+    ],
+    "source_snippet": "o lapso manifesto. o Ambiguidade não deve ser corrigida por emenda de redação, pois afeta o mérito. • Subemendas: supressiva, substitutiva e aditiva; o a rigor, apresentadas a outra emenda em..."
   },
   {
     "id": "ricd-a07-013",
@@ -2560,9 +3498,16 @@
     ],
     "explanation": "Compare no art. 119: nos 5 dias/sessões após a designação do Relator (5 sessões!), QUALQUER Deputado (ou a CLP) pode emendar PL conclusivo; já nas 5 sessões após apresentação de Substitutivo pelo Relator, APENAS MEMBROS da própria Comissão podem apresentar emendas ao Substitutivo!",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
-    "source_page": 101,
-    "source_ref": "Aula 07 (Resumo Mestre, p. 101)",
-    "is_hot_update": false
+    "source_page": 57,
+    "source_ref": "Aula 07",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0991,
+      0.8398,
+      0.9174,
+      0.9162
+    ],
+    "source_snippet": "A emendas podem ser apresentadas a partir da designação do relator, no prazo de 5 (cinco) sessões. Esse prazo é contado da publicação do respectivo anúncio na Ordem do Dia das Comissões (RICD,..."
   },
   {
     "id": "ricd-a07-014",
@@ -2579,9 +3524,16 @@
     ],
     "explanation": "Quadro vital dos arts. 120 a 122 em Plenário: (a) 1º turno / turno único / apreciação preliminar (ordinária ou prioridade) -> qualquer Deputado ou Comissão (maioria simples); (b) 2º turno e Redação Final -> Comissão (maioria absoluta) ou 1/10 (ou Líderes de 1/10); (c) Urgência (até o início da votação) -> Comissão (maioria simples) ou 1/5 (ou Líderes de 1/5); (d) Aglutinativas (na votação) -> autores das emendas ou Líderes da maioria absoluta!",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
-    "source_page": 101,
-    "source_ref": "Aula 07 (Resumo Mestre, p. 101)",
-    "is_hot_update": false
+    "source_page": 58,
+    "source_ref": "Aula 07",
+    "is_hot_update": false,
+    "source_rect": [
+      0.4202,
+      0.5892,
+      0.7989,
+      0.6505
+    ],
+    "source_snippet": "2º Turno ▪ COMISSÃO (maioria absoluta) ▪ 1/10 dos MEMBROS da CD ▪ LÍDERES DE 1/10"
   },
   {
     "id": "ricd-a07-015",
@@ -2598,9 +3550,16 @@
     ],
     "explanation": "Pelo art. 121, § 4º (quadro da p. 101), emenda de Plenário a matéria urgente pode ser apresentada até o início da votação por Comissão (maioria simples), 1/5 da Câmara ou Líderes de 1/5.",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
-    "source_page": 101,
-    "source_ref": "Aula 07 (Resumo Mestre, p. 101)",
-    "is_hot_update": false
+    "source_page": 45,
+    "source_ref": "Aula 07",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.2198,
+      0.8815,
+      0.2962
+    ],
+    "source_snippet": "§ 4º As proposições urgentes, ou que se tornarem urgentes em virtude de requerimento, só receberão emendas de Comissão ou subscritas por um quinto dos membros da Câmara ou Líderes que represen..."
   },
   {
     "id": "ricd-a07-016",
@@ -2617,9 +3576,16 @@
     ],
     "explanation": "A emenda aglutinativa é a única apresentada já na fase de VOTAÇÃO do dispositivo/parte correspondente, exigindo autoria dos autores das emendas fundidas ou de Líderes que representem a maioria absoluta (art. 122).",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
-    "source_page": 101,
-    "source_ref": "Aula 07 (Resumo Mestre, p. 101)",
-    "is_hot_update": false
+    "source_page": 45,
+    "source_ref": "Aula 07",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.6016,
+      0.881,
+      0.6606
+    ],
+    "source_snippet": "Art. 122. As emendas aglutinativas podem ser apresentadas em Plenário, para apreciação em turno único, por ocasião da votação da parte da proposição ou do dispositivo a que elas se refiram, po..."
   },
   {
     "id": "ricd-a07-017",
@@ -2636,9 +3602,16 @@
     ],
     "explanation": "Na apreciação preliminar discute-se apenas a admissibilidade (constitucionalidade/juridicidade ou adequação financeira/orçamentária), razão pela qual só cabem emendas saneadoras dos vícios apontados.",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
-    "source_page": 101,
-    "source_ref": "Aula 07 (Resumo Mestre, p. 101)",
-    "is_hot_update": false
+    "source_page": 59,
+    "source_ref": "Aula 07",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0817,
+      0.697,
+      0.9528,
+      0.793
+    ],
+    "source_snippet": "1) Em apreciação preliminar, só poderão ser apresentadas emendas que tiverem por fim escoimar a proposição dos vícios arguidos pelas Comissões que avaliaram a admissibilidade (CFT, CCJC ou Com..."
   },
   {
     "id": "ricd-a07-018",
@@ -2655,9 +3628,16 @@
     ],
     "explanation": "A vedação de aumento de despesa por emenda parlamentar (CF, art. 63, e RICD, art. 124) comporta a 'exceção da exceção' orçamentária relativa aos projetos da LOA e da LDO, nos termos do art. 166, §§ 3º e 4º, da CF.",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
-    "source_page": 102,
-    "source_ref": "Aula 07 (Resumo Mestre, p. 102)",
-    "is_hot_update": false
+    "source_page": 46,
+    "source_ref": "Aula 07",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.1458,
+      0.8814,
+      0.2389
+    ],
+    "source_snippet": "I - nos projetos de iniciativa exclusiva do Presidente da República, ressalvado o disposto no art. 166, §§ 3º e 4º, da Constituição Federal; II - nos projetos sobre organização dos serviços ad..."
   },
   {
     "id": "ricd-a07-019",
@@ -2674,9 +3654,16 @@
     ],
     "explanation": "Diferentemente dos requerimentos gerais de Plenário (que admitem encaminhamento de 3 min), o recurso/reclamação contra recusa de emenda é decidido pelo plenário respectivo SEM discussão, SEM encaminhamento e pelo processo SIMBÓLICO.",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
-    "source_page": 102,
-    "source_ref": "Aula 07 (Resumo Mestre, p. 102)",
-    "is_hot_update": false
+    "source_page": 46,
+    "source_ref": "Aula 07",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.2784,
+      0.881,
+      0.3722
+    ],
+    "source_snippet": "Art. 125. O Presidente da Câmara ou de Comissão tem a faculdade de recusar emenda formulada de modo inconveniente, ou que verse sobre assunto estranho ao projeto em discussão ou contrarie pres..."
   },
   {
     "id": "ricd-a07-020",
@@ -2693,9 +3680,16 @@
     ],
     "explanation": "No parecer escrito sobre emenda dispensa-se o Relatório (bastando o Voto do Relator e o Parecer da Comissão). E se o parecer contrariar norma regimental (ex.: invadir competência alheia), o Presidente da Câmara poderá devolvê-lo à Comissão para reformulação.",
     "source_pdf": "07- Das proposições RICD_Aula 07 (26-11-2025).pdf",
-    "source_page": 102,
-    "source_ref": "Aula 07 (Resumo Mestre, pp. 102-103)",
-    "is_hot_update": false
+    "source_page": 65,
+    "source_ref": "Aula 07",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.4174,
+      0.953,
+      0.4617
+    ],
+    "source_snippet": "O parecer a emenda poderá conter apenas o voto do Relator e o parecer da Comissão, dispensando-se o relatório."
   },
   {
     "id": "ricd-a08-001",
@@ -2712,9 +3706,16 @@
     ],
     "explanation": "Cuidado com o art. 133 do RICD: pareceres contrários de mérito em TODAS as Comissões geram arquivamento nos PLs conclusivos (cabendo recurso de 1/10 em 5 sessões), mas NÃO geram arquivamento nas matérias de competência do Plenário (que sobem ao Plenário mesmo com todos os pareceres de mérito contrários!).",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 80,
-    "source_ref": "Aula 08 (Resumo Mestre, p. 80)",
-    "is_hot_update": false
+    "source_page": 5,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.437,
+      0.8812,
+      0.5483
+    ],
+    "source_snippet": "Art. 133. Ressalvada a hipótese de interposição do recurso de que trata o § 2º do artigo anterior, e excetuados os casos em que as deliberações dos órgãos técnicos não têm eficácia conclusiva,..."
   },
   {
     "id": "ricd-a08-002",
@@ -2731,9 +3732,16 @@
     ],
     "explanation": "Não confunda com Questão de Ordem (em que a CCJC tem 3 sessões): no recurso contra devolução preliminar de proposição ao Autor (art. 137, § 2º), o prazo do recurso é de 5 sessões e o prazo da CCJC também é de 5 sessões!",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 81,
-    "source_ref": "Aula 08 (Resumo Mestre, p. 81)",
-    "is_hot_update": false
+    "source_page": 18,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1168,
+      0.7135,
+      0.4182,
+      0.7674
+    ],
+    "source_snippet": "▪ da publicação do despacho; ✓ CCJC é ouvida em 5 sessões:"
   },
   {
     "id": "ricd-a08-003",
@@ -2750,9 +3758,16 @@
     ],
     "explanation": "Marco temporal limite para apensação (art. 142/143): matéria de Plenário -> antes de entrar na Ordem do Dia; PL conclusivo -> antes do pronunciamento da primeira (ou única) Comissão incumbida de examinar o mérito! Do despacho cabe recurso ao Plenário em 5 sessões.",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 82,
-    "source_ref": "Aula 08 (Resumo Mestre, p. 82)",
-    "is_hot_update": false
+    "source_page": 22,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.4051,
+      0.9531,
+      0.5108
+    ],
+    "source_snippet": "que o Presidente a determina de ofício, se houver matéria análoga ou conexa (RICD, art. 139); ou durante a tramitação da matéria, a requerimento de Deputado ou Comissão, em caso de matéria idê..."
   },
   {
     "id": "ricd-a08-004",
@@ -2769,9 +3784,16 @@
     ],
     "explanation": "No conflito de competência entre Comissões, tudo gira em torno de 2 sessões: o Presidente da CD decide em 2 sessões (ou de imediato se urgente) e o recurso ao Plenário também tem prazo de 2 sessões!",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 83,
-    "source_ref": "Aula 08 (Resumo Mestre, p. 83)",
-    "is_hot_update": false
+    "source_page": 14,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.1675,
+      0.8815,
+      0.2788
+    ],
+    "source_snippet": "Art. 141. Se a Comissão a que for distribuída uma proposição se julgar incompetente para apreciar a matéria, ou se, no prazo para a apresentação de emendas referido no art. 120, I, e § 4º, qua..."
   },
   {
     "id": "ricd-a08-005",
@@ -2788,9 +3810,16 @@
     ],
     "explanation": "Atenção: nem todo Projeto de Resolução tem 2 turnos! Apenas o Projeto de Resolução que altere/reforme o RICD tramita em 2 turnos; os demais PRCs tramitam em turno único.",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 84,
-    "source_ref": "Aula 08 (Resumo Mestre, p. 84)",
-    "is_hot_update": false
+    "source_page": 28,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0807,
+      0.2124,
+      0.8501,
+      0.3015
+    ],
+    "source_snippet": "iniciadora); ▪ Projeto de Resolução de modifique o RICD. • Os demais projetos de resolução tramitam em turno único, conforme a regra. ➢ Quanto à composição do turno:"
   },
   {
     "id": "ricd-a08-006",
@@ -2807,9 +3836,16 @@
     ],
     "explanation": "Dispensa de votação no 2º turno sem emendas (art. 148, § 1º): aplica-se às matérias regimentais de 2 turnos (salvo pedido de Líder), mas JAMAIS se aplica à PEC, pois o art. 60, § 2º, da CF impõe discussão E votação em dois turnos!",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 84,
-    "source_ref": "Aula 08 (Resumo Mestre, p. 84)",
-    "is_hot_update": false
+    "source_page": 28,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1706,
+      0.4214,
+      0.9531,
+      0.5093
+    ],
+    "source_snippet": "• Proposição em segundo turno, se a discussão se encerrar sem emendas; o A matéria será considerada definitivamente aprovada, salvo se líder requerer seja submetida a votos; o Exceto se propos..."
   },
   {
     "id": "ricd-a08-007",
@@ -2826,9 +3862,16 @@
     ],
     "explanation": "Compare os interstícios na PEC: entre a publicação do parecer da Comissão Especial e o 1º turno em Plenário = 2 sessões (igual à regra geral); já ENTRE o 1º e o 2º turnos da PEC = 5 sessões (art. 202, § 6º)!",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 85,
-    "source_ref": "Aula 08 (Resumo Mestre, p. 85)",
-    "is_hot_update": false
+    "source_page": 30,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1168,
+      0.0793,
+      0.9523,
+      0.2091
+    ],
+    "source_snippet": "• No caso de PEC, o tempo do intervalo entre essas etapas é igual, porém, contado a partir da publicação do parecer da Comissão Especial (RICD, art. 202, § 5º); ▪ Da aprovação da matéria, sem..."
   },
   {
     "id": "ricd-a08-008",
@@ -2845,9 +3888,16 @@
     ],
     "explanation": "Três requisitos cumulativos para dispensar interstício (art. 150, parágrafo único): (1) constar da Agenda Mensal; (2) distribuição em avulsos com no mínimo 4 horas de antecedência; e (3) requerimento de 1/10 da Casa ou acordo de lideranças.",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 85,
-    "source_ref": "Aula 08 (Resumo Mestre, p. 85)",
-    "is_hot_update": false
+    "source_page": 30,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1466,
+      0.2096,
+      0.8869,
+      0.3185
+    ],
+    "source_snippet": "▪ O RICD dispensa interstício em matéria em regime de urgência; ▪ Nos demais casos, o Plenário poderá dispensá-lo se atendidos três requisitos: • Matéria constar da Agenda Mensal; • Matéria fo..."
   },
   {
     "id": "ricd-a08-009",
@@ -2864,9 +3914,16 @@
     ],
     "explanation": "Nem mesmo a urgência dispensa: (1) publicação/distribuição em avulsos; (2) pareceres das Comissões ou de Relator designado; e (3) o número legal (quórum) para deliberação.",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 87,
-    "source_ref": "Aula 08 (Resumo Mestre, p. 87)",
-    "is_hot_update": false
+    "source_page": 32,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.7488,
+      0.9531,
+      0.86
+    ],
+    "source_snippet": "De maneira bastante simples, aqui você apenas precisa saber que o regime de urgência é aquele que, em regra, dispensa exigências, interstícios ou formalidades regimentais, exceto publicação e..."
   },
   {
     "id": "ricd-a08-010",
@@ -2883,9 +3940,16 @@
     ],
     "explanation": "Diferenciação letal entre art. 154 e art. 155: no art. 154 (encaminhamento de 5 min, máx. 2 matérias em trâmite, entra na sessão imediata), propõem 2/3 da Mesa, 1/3 da CD/LQRN ou 2/3 da Comissão de mérito e aprova-se por maioria simples; no art. 155 (ilimitada, votação imediata na mesma sessão), requerimento da maioria absoluta (ou LQRN) aprovado pela maioria absoluta!",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 39,
-    "source_ref": "Aula 08 (Corpo da Aula, pp. 39-40)",
-    "is_hot_update": false
+    "source_page": 40,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.2567,
+      0.953,
+      0.3506
+    ],
+    "source_snippet": "previsões diferentes: 1) a do art. 154, que possibilita que, no máximo, duas matérias tramitem ao mesmo tempo em regime de urgência por deliberação do Plenário (deliberação por maioria simples..."
   },
   {
     "id": "ricd-a08-011",
@@ -2902,9 +3966,16 @@
     ],
     "explanation": "Não confunda: urgência de ofício (art. 151, I) -> prazo conjunto inicial de 5 sessões nas Comissões; urgência requerida (art. 157, § 1º) -> entra na OD da sessão imediata, podendo as Comissões pedir prazo conjunto de até 2 sessões!",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 89,
-    "source_ref": "Aula 08 (Resumo Mestre, p. 89; Corpo, p. 42)",
-    "is_hot_update": false
+    "source_page": 42,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.4171,
+      0.8811,
+      0.5276
+    ],
+    "source_snippet": "§ 1º Se não houver parecer, e a Comissão ou Comissões que tiverem de opinar sobre a matéria não se julgarem habilitadas a emiti-lo na referida sessão, poderão solicitar, para isso, prazo conju..."
   },
   {
     "id": "ricd-a08-012",
@@ -2921,9 +3992,16 @@
     ],
     "explanation": "Compare os números de oradores para encerrar discussão: em Comissão = após 10 Deputados (art. 57, VIII); em Plenário em matéria URGENTE = após 12 Deputados, a requerimento da maioria absoluta ou LQRN (art. 157, § 3º)!",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 90,
-    "source_ref": "Aula 08 (Resumo Mestre, p. 90; Corpo, p. 42)",
-    "is_hot_update": false
+    "source_page": 45,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1466,
+      0.1343,
+      0.9528,
+      0.2416
+    ],
+    "source_snippet": "▪ Requerimento da Maioria Absoluta ou LQRN; ▪ Após falarem 12 Deputados; ▪ A aprovação do requerimento de encerramento impede a apresentação ou implica a prejudicialidade, na mesma sessão, dos..."
   },
   {
     "id": "ricd-a08-013",
@@ -2940,9 +4018,16 @@
     ],
     "explanation": "Regra protetiva recente na matéria urgente: disponibilizado o parecer do Relator de Plenário às emendas, o Presidente aguarda 10 minutos antes de abrir a votação.",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 90,
-    "source_ref": "Aula 08 (Resumo Mestre, p. 90)",
-    "is_hot_update": false
+    "source_page": 43,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.1632,
+      0.8809,
+      0.2737
+    ],
+    "source_snippet": "§ 5º A realização de diligência nos projetos em regime de urgência não implica dilação dos prazos para sua apreciação. § 6º Quando o parecer às emendas de plenário for oferecido no decorrer da..."
   },
   {
     "id": "ricd-a08-014",
@@ -2959,9 +4044,16 @@
     ],
     "explanation": "Trava anti-obstrução na preferência (art. 160): havendo mais de 5 requerimentos de preferência sobre a OD, o Presidente consulta previamente o Plenário sobre se aceita modificar a Ordem do Dia.",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 91,
-    "source_ref": "Aula 08 (Resumo Mestre, p. 91)",
-    "is_hot_update": false
+    "source_page": 52,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.5813,
+      0.3798,
+      0.9515,
+      0.4867
+    ],
+    "source_snippet": "1. Qualquer Deputado; 2. Antes de iniciar a OD; 3. Preferência no mesmo grupo; 4. Se mais de 5 Requerimentos: • Presidente → consulta prévia sobre"
   },
   {
     "id": "ricd-a08-015",
@@ -2978,9 +4070,16 @@
     ],
     "explanation": "Memorize a escada 5–25–50–75! Bancadas com menos de 5 Deputados não têm cota própria de destaque de bancada; de 5 a 24 = 1; 25 a 49 = 2; 50 a 74 = 3; 75 ou mais = 4 destaques.",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 92,
-    "source_ref": "Aula 08 (Resumo Mestre, p. 92)",
-    "is_hot_update": false
+    "source_page": 57,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.2579,
+      0.401,
+      0.692,
+      0.4613
+    ],
+    "source_snippet": "De 5 até 24 Deputados 1 destaque De 25 até 49 Deputados 2 destaques De 50 até 74 Deputados"
   },
   {
     "id": "ricd-a08-016",
@@ -2997,9 +4096,16 @@
     ],
     "explanation": "Compare a admissibilidade dos destaques (arts. 161 e 162): DVS ou destaque de emenda/subemenda -> automático se de bancada (na cota), mas exige UNANIMIDADE DOS LÍDERES POR ESCRITO se individual! Já destaque para constituir projeto autônomo ou de preferência depende sempre de deliberação do Plenário.",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 93,
-    "source_ref": "Aula 08 (Resumo Mestre, pp. 91-93)",
-    "is_hot_update": false
+    "source_page": 59,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.0821,
+      0.8809,
+      0.1759
+    ],
+    "source_snippet": "sobre o destaque (texto da proposição ou a emenda destacada). Pela nova redação, o destaque individual para votação em separado de parte de proposição ou votação de emenda, subemenda, parte de..."
   },
   {
     "id": "ricd-a08-017",
@@ -3016,9 +4122,16 @@
     ],
     "explanation": "Exceção clássica: o destaque para projeto em separado precede a votação da matéria principal, não cabe em disposição de projeto do Senado e, aprovado pelo Plenário, o Autor tem 2 sessões para oferecer o texto do novo projeto.",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 92,
-    "source_ref": "Aula 08 (Resumo Mestre, p. 92)",
-    "is_hot_update": false
+    "source_page": 54,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.5746,
+      0.8808,
+      0.7025
+    ],
+    "source_snippet": "IX - não se admitirá destaque para projeto em separado quando a disposição a destacar seja de projeto do Senado, ou se a matéria for insuscetível de constituir proposição de curso autônomo; X..."
   },
   {
     "id": "ricd-a08-018",
@@ -3035,9 +4148,16 @@
     ],
     "explanation": "No destaque, o encaminhamento pelo Autor é ônus de manutenção: se o Autor não encaminhar a votação, o destaque caduca (torna-se insubsistente) e o dispositivo/emenda retorna ao texto/grupo original.",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 92,
-    "source_ref": "Aula 08 (Resumo Mestre, pp. 92-93)",
-    "is_hot_update": false
+    "source_page": 54,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.7979,
+      0.8815,
+      0.9083
+    ],
+    "source_snippet": "XIII - considerar-se-á insubsistente o destaque se, anunciada a votação de dispositivo ou emenda destacada, o Autor do requerimento não pedir a palavra para encaminhá-la, voltando a matéria ao..."
   },
   {
     "id": "ricd-a08-019",
@@ -3054,9 +4174,16 @@
     ],
     "explanation": "Distinção cirúrgica (arts. 163 e 164): Presidente de Comissão declara prejudicialidade no âmbito da Comissão, mas NUNCA arquiva proposição — o despacho de arquivamento é privativo do Presidente da Câmara!",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 93,
-    "source_ref": "Aula 08 (Resumo Mestre, p. 93)",
-    "is_hot_update": false
+    "source_page": 61,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.0821,
+      0.953,
+      0.21
+    ],
+    "source_snippet": "No contexto legislativo, prejudicialidade é o resultado de ocorrência que retira de proposição que se encontrava em tramitação na Casa a possibilidade de continuidade de seu exame e apreciação..."
   },
   {
     "id": "ricd-a08-020",
@@ -3073,9 +4200,16 @@
     ],
     "explanation": "Regra dupla do art. 164, § 2º: prejudicialidade em geral -> recurso em 5 sessões da publicação; prejudicialidade declarada no curso de votação sobre emenda ou dispositivo -> recurso IMEDIATO e parecer oral da CCJC!",
     "source_pdf": "8- Da apreciação das proposições PARTE I RICD_Aula 08 (21-09-2025).pdf",
-    "source_page": 93,
-    "source_ref": "Aula 08 (Resumo Mestre, p. 93)",
-    "is_hot_update": false
+    "source_page": 60,
+    "source_ref": "Aula 08",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.5086,
+      0.8815,
+      0.6024
+    ],
+    "source_snippet": "§ 2º Da declaração de prejudicialidade poderá o Autor da proposição, no prazo de cinco sessões a partir da publicação do despacho, ou imediatamente, na hipótese do parágrafo subsequente, inter..."
   },
   {
     "id": "ricd-a11-001",
@@ -3092,9 +4226,16 @@
     ],
     "explanation": "Imunidade formal relativa ao processo (CF, art. 53, §§ 3º a 5º): só cabe para crimes cometidos APÓS a diplomação (a contra prisão vale também para crimes anteriores!), requerida por partido com representação na Casa, deliberada em até 45 dias do pedido, por maioria absoluta e voto aberto, suspendendo a prescrição.",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
-    "source_page": 70,
-    "source_ref": "Aula 11 (Resumo Mestre, p. 70)",
-    "is_hot_update": false
+    "source_page": 17,
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.5326,
+      0.8815,
+      0.6604
+    ],
+    "source_snippet": "§ 3º Recebida a denúncia contra o Senador ou Deputado, por crime ocorrido após a diplomação, o Supremo Tribunal Federal dará ciência à Casa respectiva, que, por iniciativa de partido político..."
   },
   {
     "id": "ricd-a11-002",
@@ -3111,9 +4252,16 @@
     ],
     "explanation": "A suspensão de imunidades no estado de sítio é um dos raros quóruns constitucionais de 2/3 (342 Deputados) na Câmara (CF, art. 53, § 8º; RICD, art. 231), e a Mesa aguarda a efetiva decretação do estado de sítio antes de remeter o pedido à CCJC.",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
-    "source_page": 70,
-    "source_ref": "Aula 11 (Resumo Mestre, p. 70)",
-    "is_hot_update": false
+    "source_page": 6,
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.3377,
+      0.8808,
+      0.4141
+    ],
+    "source_snippet": "Art. 233. As imunidades constitucionais dos Deputados subsistirão durante o estado de sítio, só podendo ser suspensas mediante o voto de dois terços dos membros da Casa, em escrutínio secreto,..."
   },
   {
     "id": "ricd-a11-003",
@@ -3130,9 +4278,16 @@
     ],
     "explanation": "Atenção ao comando da questão na prova: segundo o STF/doutrina, o afastamento para o Executivo afasta as imunidades (mantendo o foro no STF para crimes no mandato e aplicando-se as incompatibilidades/decoro); porém, pela literalidade expressa do art. 231, § 7º, do RICD, 'as imunidades parlamentares subsistirão'!",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
-    "source_page": 5,
-    "source_ref": "Aula 11 (Corpo, p. 5; Resumo Mestre, p. 70)",
-    "is_hot_update": false
+    "source_page": 16,
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.6566,
+      0.8808,
+      0.7323
+    ],
+    "source_snippet": "Art. 231. § 7º As imunidades parlamentares subsistirão quando os Deputados forem investidos nos cargos previstos no inciso I do art. 56 da Constituição Federal."
   },
   {
     "id": "ricd-a11-004",
@@ -3149,9 +4304,16 @@
     ],
     "explanation": "Compare as 3 competências para conceder licenças a Deputados: (1) Regra geral -> Presidente da Câmara; (2) Missão temporária diplomática ou cultural -> Mesa Diretora; (3) Incorporação às Forças Armadas -> a própria Casa (Plenário, com exame da CCJC)!",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
-    "source_page": 74,
-    "source_ref": "Aula 11 (Resumo Mestre, pp. 71 e 74; Corpo, p. 53)",
-    "is_hot_update": false
+    "source_page": 29,
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.5742,
+      0.9531,
+      0.7021
+    ],
+    "source_snippet": "A Constituição Federal prevê que a incorporação às forças armadas de deputados ou senadores, mesmo que militares e ainda que em tempo de guerra, dependerá de prévia licença da respectiva Casa..."
   },
   {
     "id": "ricd-a11-005",
@@ -3168,9 +4330,16 @@
     ],
     "explanation": "Macete infalível do art. 54 da CF: DESDE A DIPLOMAÇÃO (inciso I) = apenas 2 alíneas ('firmar/manter contrato salvo cláusulas uniformes' e 'aceitar/exercer cargo, função ou emprego REMUNERADO, inclusive ad nutum'). DESDE A POSSE (inciso II) = 4 alíneas (proprietário/controlador/diretor de empresa com favor; ocupar ad nutum mesmo sem remuneração; patrocinar causa; titular de mais de um mandato eletivo).",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
-    "source_page": 30,
-    "source_ref": "Aula 11 (Corpo da Aula, pp. 5 e 30-31)",
-    "is_hot_update": false
+    "source_page": 5,
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.6064,
+      0.8808,
+      0.6785
+    ],
+    "source_snippet": "CF: art. 54, I, a. b) aceitar ou exercer cargo, função ou emprego remunerado, inclusive os de que sejam demissíveis ad nutum, nas entidades constantes da alínea anterior;"
   },
   {
     "id": "ricd-a11-006",
@@ -3187,9 +4356,16 @@
     ],
     "explanation": "Divisão sagrada do art. 55 da CF: PLENÁRIO DECIDE (juízo político, maioria absoluta, voto ABERTO após EC 76/2013, provocação da Mesa ou partido no CN) -> I (incompatibilidades), II (decoro) e VI (condenação criminal transitada em julgado). MESA DECLARA (ato vinculado, de ofício ou provocação de membro ou partido no CN) -> III (faltas a 1/3 das SOs), IV (direitos políticos) e V (Justiça Eleitoral).",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
-    "source_page": 72,
-    "source_ref": "Aula 11 (Resumo Mestre, pp. 71-72)",
-    "is_hot_update": false
+    "source_page": 10,
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.1118,
+      0.8815,
+      0.2179
+    ],
+    "source_snippet": "§ 2º Nos casos previstos nos incisos III a V, a perda do mandato será declarada pela Mesa, de ofício ou mediante provocação de qualquer Deputado, ou de Partido com representação no Congresso N..."
   },
   {
     "id": "ricd-a11-007",
@@ -3206,9 +4382,16 @@
     ],
     "explanation": "Desde a EC nº 76/2013, aboliu-se o voto secreto na perda de mandato parlamentar (e na apreciação de veto): o Plenário decide por maioria absoluta (257 votos) em votação aberta!",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
-    "source_page": 72,
-    "source_ref": "Aula 11 (Resumo Mestre, p. 72)",
-    "is_hot_update": false
+    "source_page": 35,
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.3263,
+      0.953,
+      0.4203
+    ],
+    "source_snippet": "político com representação no Congresso Nacional. Iniciado o processo que vise à perda do mandato, o parlamentar desfavorecido poderá exercer o direito à ampla defesa. Após o prazo para defesa..."
   },
   {
     "id": "ricd-a11-008",
@@ -3225,9 +4408,16 @@
     ],
     "explanation": "Nos termos do RICD (art. 239) e do art. 55, § 4º, da CF, a renúncia torna-se efetiva e irretratável com a leitura no expediente OU disponibilização no DCD (o que ocorrer primeiro), salvo suspensão de efeitos quando já submetido a processo de perda de mandato.",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
-    "source_page": 72,
-    "source_ref": "Aula 11 (Resumo Mestre, p. 72)",
-    "is_hot_update": false
+    "source_page": 33,
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.5109,
+      0.8815,
+      0.5875
+    ],
+    "source_snippet": "Art. 239. A declaração de renúncia do Deputado ao mandato deve ser dirigida por escrito à Mesa e independe de aprovação da Câmara, mas somente se tornará efetiva e irretratável depois de lida..."
   },
   {
     "id": "ricd-a11-009",
@@ -3244,9 +4434,16 @@
     ],
     "explanation": "Pelo art. 230, § 3º, do RICD, exonerado do cargo no Executivo, o Deputado tem 15 dias para reassumir o mandato (enquanto não fizer a comunicação com o ato de exoneração, o suplente em exercício continua participando normalmente dos debates e votações).",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
-    "source_page": 73,
-    "source_ref": "Aula 11 (Resumo Mestre, p. 73; Corpo, p. 4)",
-    "is_hot_update": false
+    "source_page": 44,
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.6856,
+      0.9531,
+      0.7795
+    ],
+    "source_snippet": "Na Câmara dos Deputados, para se afastar do exercício do mandato para exercer qualquer desses cargos, o Deputado deverá comunicar por escrito à Câmara e apresentar o ato de nomeação e o termo..."
   },
   {
     "id": "ricd-a11-010",
@@ -3264,8 +4461,15 @@
     "explanation": "Regras dos arts. 228 e 229: (1) sair do território nacional -> basta dar PRÉVIA CIÊNCIA à Câmara por intermédio da Presidência (natureza e duração estimada); (2) declaração de bens e fontes de renda à Mesa -> na posse E antes do término do mandato (a omissão importa infração ao Código de Ética).",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
     "source_page": 4,
-    "source_ref": "Aula 11 (Corpo da Aula, p. 4)",
-    "is_hot_update": false
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.2784,
+      0.8809,
+      0.4063
+    ],
+    "source_snippet": "Art. 228. Para afastar-se do território nacional, o Deputado deverá dar prévia ciência à Câmara, por intermédio da Presidência, indicando a natureza do afastamento e sua duração estimada. Art...."
   },
   {
     "id": "ricd-a11-011",
@@ -3283,8 +4487,15 @@
     "explanation": "Contraste campeão de prova (arts. 236 vs. 237): na LICENÇA PARA TRATAMENTO DE SAÚDE -> laudo de 3 integrantes DO CORPO MÉDICO DA CÂMARA; já na INCAPACIDADE CIVIL ABSOLUTA -> junta nomeada pela Mesa com ao menos 3 médicos idôneos que NÃO pertençam aos serviços da Câmara nem do Senado!",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
     "source_page": 54,
-    "source_ref": "Aula 11 (Corpo, p. 54; Resumo Mestre, pp. 73 e 75)",
-    "is_hot_update": false
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.5103,
+      0.9531,
+      0.6043
+    ],
+    "source_snippet": "A licença para tratamento de saúde será concedida ao Deputado que, por motivo de doença comprovada, não tenha condições de atender aos deveres decorrentes do mandato parlamentar. Nesse caso, p..."
   },
   {
     "id": "ricd-a11-012",
@@ -3302,8 +4513,15 @@
     "explanation": "Detalhe preciosíssimo do art. 237 do RICD: na incapacidade civil absoluta, a suspensão do exercício do mandato ocorre SEM perda da remuneração; e, havendo recusa ao exame médico, o Plenário delibera pela maioria absoluta em VOTAÇÃO SECRETA!",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
     "source_page": 54,
-    "source_ref": "Aula 11 (Corpo, p. 54; Resumo Mestre, p. 75)",
-    "is_hot_update": false
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.644,
+      0.9531,
+      0.7498
+    ],
+    "source_snippet": "mandato, sem perda da remuneração, enquanto durarem os seus efeitos. A junta médica será composta de, pelo menos, três médicos de reputada idoneidade profissional e que não pertençam aos servi..."
   },
   {
     "id": "ricd-a11-013",
@@ -3320,9 +4538,16 @@
     ],
     "explanation": "O limite constitucional e regimental da licença para interesse particular (sem remuneração) é de 120 dias por SESSÃO LEGISLATIVA (podendo, em tese, somar períodos contínuos na virada de duas sessões legislativas, o que ensejaria convocação de Suplente se > 120 dias).",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
-    "source_page": 73,
-    "source_ref": "Aula 11 (Resumo Mestre, p. 73; Corpo, p. 54)",
-    "is_hot_update": false
+    "source_page": 49,
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.583,
+      0.8815,
+      0.6768
+    ],
+    "source_snippet": "A licença para tratar de interesse particular pode ser concedida por, no máximo, 120 dias, por sessão legislativa nos termos da CF/88. O RICD não admite a concessão de LTS ou LIT durante os pe..."
   },
   {
     "id": "ricd-a11-014",
@@ -3339,9 +4564,16 @@
     ],
     "explanation": "Cuidado: licença de EXATAMENTE 120 dias (como a licença-gestante de 120 dias) NÃO enseja convocação de Suplente! Exige-se licença SUPERIOR a 120 dias (desde o prazo original na licença de saúde), convocando a Mesa o Suplente em 48 horas.",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
-    "source_page": 74,
-    "source_ref": "Aula 11 (Resumo Mestre, pp. 73-74)",
-    "is_hot_update": false
+    "source_page": 50,
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.0821,
+      0.953,
+      0.1238
+    ],
+    "source_snippet": "De acordo com o art. 241 do RICD, na Câmara dos Deputados, cabe à Mesa, no prazo de 48 horas, convocar o Suplente de Deputado."
   },
   {
     "id": "ricd-a11-015",
@@ -3358,9 +4590,16 @@
     ],
     "explanation": "Pelo art. 56, § 2º, da CF (e art. 242 do RICD), sem Suplente só há nova eleição se faltarem MAIS de 15 meses para o fim do mandato; se faltarem 15 meses ou menos, a cadeira permanece vaga até o final da legislatura.",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
-    "source_page": 74,
-    "source_ref": "Aula 11 (Resumo Mestre, p. 74)",
-    "is_hot_update": false
+    "source_page": 47,
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0873,
+      0.837,
+      0.9329,
+      0.8916
+    ],
+    "source_snippet": "➢ Faltam mais de 15 meses para o término do mandato → nova eleição. ➢ O Presidente da Câmara comunica o fato à Justiça Eleitoral (CF, art. 56, § 2º; e RICD, art. 242);"
   },
   {
     "id": "ricd-a11-016",
@@ -3377,9 +4616,16 @@
     ],
     "explanation": "Suplente em caráter de substituição pode integrar Comissões e relatar matérias normalmente, mas é proibido de ocupar a Mesa/Suplência, Presidência/Vice de Comissão, Procuradoria Parlamentar, Ouvidoria, Corregedoria, Procuradoria/Coordenadoria da Mulher e o Conselho de Ética!",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
-    "source_page": 74,
-    "source_ref": "Aula 11 (Resumo Mestre, p. 74)",
-    "is_hot_update": false
+    "source_page": 51,
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0573,
+      0.2382,
+      0.5019,
+      0.3363
+    ],
+    "source_snippet": "✓ Corregedor ou Corregedor Substituto; ✓ Procuradora da Mulher ou Procuradora Adjunta; ✓ Coordenadora-Geral dos Direitos da Mulher ou Coordenadoras Adjuntas; ✓ Conselho de Ética e Decoro Parla..."
   },
   {
     "id": "ricd-a11-017",
@@ -3396,9 +4642,16 @@
     ],
     "explanation": "As três ressalvas que preservam a suplência caso o Suplente não assuma (art. 241): (1) declaração de impossibilidade de assumir; (2) doença comprovada; ou (3) investidura nos cargos do art. 56, I, da CF.",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
-    "source_page": 74,
-    "source_ref": "Aula 11 (Resumo Mestre, p. 74)",
-    "is_hot_update": false
+    "source_page": 51,
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.4189,
+      0.9531,
+      0.5406
+    ],
+    "source_snippet": "O Suplente convocado não é obrigado a assumir o exercício do mandato, tendo o direito de se declarar impossibilidado para tal. Porém, se não assumir, perderá o direito à suplência, salvo nas s..."
   },
   {
     "id": "ricd-a11-018",
@@ -3415,9 +4668,16 @@
     ],
     "explanation": "Regra geral do art. 232 do RICD: mudou de bancada, perde os cargos/vagas ocupados em razão dela (inclusive eletivos). Exceção expressa do art. 21-E, § 2º: no Conselho de Ética, a mudança de legenda NÃO acarreta perda da vaga nem dos cargos de Presidente ou Vice!",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
-    "source_page": 74,
-    "source_ref": "Aula 11 (Resumo Mestre, p. 74)",
-    "is_hot_update": false
+    "source_page": 52,
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.6738,
+      0.8815,
+      0.8017
+    ],
+    "source_snippet": "Essa perda de cargos ou funções se aplica, inclusive, aos cargos eletivos como membro da Mesa ou Presidente de Comissão. Exceção única: não se aplica a membro do Conselho de Ética e Decoro Par..."
   },
   {
     "id": "ricd-a11-019",
@@ -3434,9 +4694,16 @@
     ],
     "explanation": "Pela literalidade do art. 235, § 2º, do RICD, no recesso efetivo não se concedem licenças para tratamento de saúde nem para interesse particular (podendo ser concedidas licença-gestante, paternidade, missão diplomática/cultural e investidura no art. 56, I, da CF).",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
-    "source_page": 54,
-    "source_ref": "Aula 11 (Corpo, pp. 53-54; Resumo Mestre, pp. 74-75)",
-    "is_hot_update": false
+    "source_page": 49,
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.1231,
+      0.4968,
+      0.8815,
+      0.6073
+    ],
+    "source_snippet": "A licença para tratamento de saúde somente implicará a convocação de suplente se o prazo original for superior a 120 dias. O Regimento Interno da Câmara dos Deputados veda a soma de períodos p..."
   },
   {
     "id": "ricd-a11-020",
@@ -3453,8 +4720,15 @@
     ],
     "explanation": "Síntese jurisprudencial da Aula 11 (pp. 71-72): (1) o foro no STF para crimes praticados no cargo e em razão das funções subsiste mesmo após cessado o mandato; (2) a quebra de decoro alcança atos da legislatura anterior (não anteriores ao mandato) e aplica-se também a licenciados no Executivo; (3) Vereadores só têm imunidade material e na circunscrição do Município.",
     "source_pdf": "12- Dos Deputados TITULO VII RICD_Aula 11 (21-12-2025).pdf",
-    "source_page": 71,
-    "source_ref": "Aula 11 (Resumo Mestre, pp. 71-72)",
-    "is_hot_update": false
+    "source_page": 39,
+    "source_ref": "Aula 11",
+    "is_hot_update": false,
+    "source_rect": [
+      0.0515,
+      0.3679,
+      0.9531,
+      0.4833
+    ],
+    "source_snippet": "que ocorridos no curso de anterior legislatura, desde que, já então, o infrator ostentasse a condição de membro do Parlamento.” (MS 24.458, Relator Min. Celso de Mello) Segundo a jurisprudênci..."
   }
 ]
