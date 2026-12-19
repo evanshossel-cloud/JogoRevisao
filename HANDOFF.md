@@ -1,6 +1,6 @@
 # HANDOFF — Sniper de Lacunas (Jogo Revisão · Câmara dos Deputados)
 
-> **Estado atualizado em 2026-12-13:** Visualizador **PDF.js de precisão cirúrgica** implementado com mapeamento `PyMuPDF` da página didática exata + coordenadas `[x0, y0, x1, y1]` do trecho em todas as **335 questões** (rolagem automática e grifo amarelo direto no local exato da apostila, eliminando o travamento de `#page=` em `<iframe>`). Deploy de Produção na Vercel ativo em `https://jogo-revisao.vercel.app` com persistência em **Vercel Blob Privado** (`sniper-lacunas-usuarios`, região `gru1`) e perfis isolados **Evans** e **Carla**.
+> **Estado atualizado em 2026-12-19:** Nova matéria **Licitação e Contratos (Lei nº 14.133/2021)** adicionada com **158 questões** (`data/cards_licitacoes.json`, totalizando **493 questões** nos **15 PDFs** de `Materiais/`), todas com página exata e coordenadas `[x0, y0, x1, y1]` no visualizador **PDF.js**, **zero alteração de esquema no banco de dados** e **100% de preservação dos progressos** de **Evans** e **Carla** (local e nuvem). Deploy de Produção na Vercel ativo em `https://jogo-revisao.vercel.app` com persistência em **Vercel Blob Privado** (`sniper-lacunas-usuarios`, região `gru1`).
 
 > **Documento de passagem de contexto completo para IAs e desenvolvedores.**
 > - Última atualização: `2026-12-12`
@@ -14,10 +14,11 @@
 
 **Sniper de Lacunas** é um sistema gamificado de **evocação ativa e repetição espaçada** desenvolvido sob medida para as revisões até a prova da **Câmara dos Deputados (`17/01/2027`)** — cargo *Analista Legislativo (Registro e Redação / CEBRASPE)*.
 
-- **Regra Inegociável de Conteúdo (Zero Extrapolação):** 100% das **335 questões** foram extraídas exclusivamente dos **14 PDFs locais** da pasta `Materiais/`, com citação exata da página e botão **`📖 Ver no PDF`** que abre o documento original direto em `#page=N`.
+- **Regra Inegociável de Conteúdo (Zero Extrapolação):** 100% das **493 questões** foram extraídas exclusivamente dos **15 PDFs locais** da pasta `Materiais/`, com citação exata da página e botão **`📖 Ver no PDF`** que abre o documento original com rolagem automática e grifo amarelo no trecho exato.
 - **Matérias Separadas:**
   1. **Regimento Interno da Câmara dos Deputados (RICD):** `182` cartões validados (`data/cards_ricd.json`) cobrindo as Aulas `01` a `08`, `12 (Aula 11)` e as 3 atualizações regimentais (`2.2`, `4.1`, `7.1`).
   2. **Reconhecimento de Fala, Transcrição e Inteligência Artificial:** `153` cartões validados (`data/cards_fala_ia.json`) cobrindo os 12 capítulos da Apostila Definitiva e o material complementar de revisão.
+  3. **Licitação e Contratos (Lei nº 14.133/2021):** `158` cartões validados (`data/cards_licitacoes.json`) cobrindo todos os 9 módulos (Arts. 1º a 194, partes vetadas promulgadas e atualizações das Leis nº 14.628/2023 e nº 14.770/2023) de `LEI 14133_21 LICITAÇÃO E CONTRATOS - Google Docs.pdf`.
 - **Repositório GitHub:** `https://github.com/evanshossel-cloud/JogoRevisao`
 - **URL de Produção (Vercel):** `https://jogo-revisao.vercel.app`
 - **ID do Projeto Vercel:** `prj_SWFEKFmx86ydlb7FZKDgt3aZ6eSS` (Team: `team_EqmYsdojEX1OatGfgRmoFBVR` / `evanshossel-2253s-projects`)
@@ -67,8 +68,9 @@ Jogo Revisão/
 │   └── index.py               # Entrypoint Serverless Python da Vercel (handler -> SniperRequestHandler)
 ├── data/
 │   ├── cards_ricd.json        # 182 questões de lacuna validadas de Regimento Interno
-│   └── cards_fala_ia.json     # 153 questões de lacuna validadas de Fala, Transcrição e IA
-├── Materiais/                 # 14 PDFs originais do estudo (fonte única, zero extrapolação)
+│   ├── cards_fala_ia.json     # 153 questões de lacuna validadas de Fala, Transcrição e IA
+│   └── cards_licitacoes.json  # 158 questões de lacuna validadas de Licitação e Contratos (Lei 14.133/21)
+├── Materiais/                 # 15 PDFs originais do estudo (fonte única, zero extrapolação)
 ├── static/
 │   ├── index.html             # Interface de 4 abas + Arena Sniper + Modais nativos <dialog>
 │   ├── styles.css             # Layout responsivo, Bento Grid e Arena (sem overflow)

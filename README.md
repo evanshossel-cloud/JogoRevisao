@@ -1,8 +1,9 @@
 # 🎯 Sniper de Lacunas — Câmara dos Deputados (`17/01/2027`)
 
-Sistema rápido, objetivo e gamificado de **Revisão Espaçada** focado 100% nos PDFs da pasta `Materiais/` (**zero extrapolação externa**), dividido em duas matérias independentes:
+Sistema rápido, objetivo e gamificado de **Revisão Espaçada** focado 100% nos PDFs da pasta `Materiais/` (**zero extrapolação externa**), dividido em três matérias independentes (**493 questões** no total):
 1. **Regimento Interno da Câmara dos Deputados (RICD)** — `182` questões de lacuna validadas
 2. **Reconhecimento de Fala, Transcrição e Inteligência Artificial** — `153` questões de lacuna validadas
+3. **Licitação e Contratos (Lei nº 14.133/2021)** — `158` questões de lacuna validadas
 
 ---
 

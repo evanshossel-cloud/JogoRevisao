@@ -30,24 +30,28 @@ def build_alert_summary() -> Dict[str, Any]:
     stats = engine.get_dashboard_stats()
     ricd = stats["subjects"]["ricd"]
     fala = stats["subjects"]["fala_ia"]
+    lic = stats["subjects"].get("licitacoes")
 
     days = stats["days_remaining"]
     ricd_pend = max(0, ricd["due_today"])
     fala_pend = max(0, fala["due_today"])
+    lic_pend = max(0, lic["due_today"]) if lic else 0
     ricd_rec = ricd["recommended_today"]
     fala_rec = fala["recommended_today"]
-    rev_today = ricd["reviewed_today"] + fala["reviewed_today"]
+    lic_rec = lic["recommended_today"] if lic else 0
+    rev_today = ricd["reviewed_today"] + fala["reviewed_today"] + (lic["reviewed_today"] if lic else 0)
 
     title = f"🎯 Sniper Câmara — Faltam {days} dias (17/01/27)"
-    if ricd_pend + fala_pend > 0:
+    if ricd_pend + fala_pend + lic_pend > 0:
         body = (
-            f"Revisões vencendo hoje: {ricd_pend} de RICD e {fala_pend} de Fala/IA "
-            f"(Meta do dia: {ricd_rec + fala_rec} tiros). Mantenha sua ofensiva de {stats['streak_days']}d!"
+            f"Revisões vencendo hoje: {ricd_pend} de RICD, {fala_pend} de Fala/IA e {lic_pend} de Licitações "
+            f"(Meta do dia: {ricd_rec + fala_rec + lic_rec} tiros). Mantenha sua ofensiva de {stats['streak_days']}d!"
         )
     else:
+        lic_unseen = min(15, lic["unseen_cards"]) if lic else 0
         body = (
             f"Fila vencida zerada hoje ({rev_today} tiros feitos)! "
-            f"Avance +{min(15, ricd['unseen_cards'])} inéditos de RICD e +{min(15, fala['unseen_cards'])} de Fala/IA."
+            f"Avance +{min(15, ricd['unseen_cards'])} inéditos de RICD, +{min(15, fala['unseen_cards'])} de Fala/IA e +{lic_unseen} de Licitações."
         )
 
     return {
@@ -56,7 +60,8 @@ def build_alert_summary() -> Dict[str, Any]:
         "days_remaining": days,
         "ricd_due": ricd_pend,
         "fala_due": fala_pend,
-        "total_recommended": ricd_rec + fala_rec,
+        "licitacoes_due": lic_pend,
+        "total_recommended": ricd_rec + fala_rec + lic_rec,
         "reviewed_today": rev_today,
     }
 

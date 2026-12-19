@@ -376,7 +376,11 @@ def start_server(open_browser: bool = True, port: int = PORT) -> None:
     url = f"http://{HOST}:{port}"
     print("=" * 68)
     print("  SNIPER DE LACUNAS — CÂMARA DOS DEPUTADOS (PROVA: 17/01/2027)")
-    print(f"  Cartões carregados -> RICD: {counts.get('ricd', 0)} | Fala & IA: {counts.get('fala_ia', 0)}")
+    print(
+        f"  Cartões carregados -> RICD: {counts.get('ricd', 0)} | "
+        f"Fala & IA: {counts.get('fala_ia', 0)} | "
+        f"Licitação e Contratos: {counts.get('licitacoes', 0)}"
+    )
     print(f"  Acesse localmente: {url}")
     print("  (Mantenha esta janela aberta enquanto joga. Ctrl+C para encerrar.)")
     print("=" * 68)

@@ -110,6 +110,7 @@ ACHIEVEMENTS_CATALOG = [
     {"id": "streak_14", "title": "Memória de Longo Prazo (14d)", "desc": "Manteve 14 dias seguidos rumo a 17/01.", "icon": "🏆"},
     {"id": "cover_ricd_100", "title": "Edital Fechado: RICD", "desc": "Revisou 100% dos cartões de Regimento Interno.", "icon": "🏛️"},
     {"id": "cover_fala_100", "title": "Edital Fechado: Fala & IA", "desc": "Revisou 100% dos cartões de Fala, Transcrição e IA.", "icon": "🎙️"},
+    {"id": "cover_licitacoes_100", "title": "Edital Fechado: Licitações", "desc": "Revisou 100% dos cartões de Licitação e Contratos.", "icon": "📜"},
 ]
 
 
@@ -545,9 +546,10 @@ def _load_cards_into_raw_uid(uid: str) -> Dict[str, int]:
     files = [
         ("ricd", DATA_DIR / "cards_ricd.json"),
         ("fala_ia", DATA_DIR / "cards_fala_ia.json"),
+        ("licitacoes", DATA_DIR / "cards_licitacoes.json"),
         ("extra", DATA_DIR / "cards_extra_sync.json"),
     ]
-    counts = {"ricd": 0, "fala_ia": 0, "extra": 0}
+    counts = {"ricd": 0, "fala_ia": 0, "licitacoes": 0, "extra": 0}
     with _raw_conn(uid) as conn:
         for key, path in files:
             if not path.exists():
@@ -619,7 +621,7 @@ def _load_cards_into_raw_uid(uid: str) -> Dict[str, int]:
 def load_json_cards_into_db(user_id: Optional[str] = None) -> Dict[str, int]:
     """Carrega/atualiza cartões dos JSONs locais em data/ nos perfis sem nunca apagar progresso."""
     targets = [user_id] if (user_id and user_id in USERS_CATALOG) else list(USERS_CATALOG.keys())
-    last_counts = {"ricd": 0, "fala_ia": 0, "extra": 0}
+    last_counts = {"ricd": 0, "fala_ia": 0, "licitacoes": 0, "extra": 0}
     for uid in targets:
         _init_single_user_db(uid)
         last_counts = _load_cards_into_raw_uid(uid)
@@ -1421,6 +1423,15 @@ def _check_and_unlock_achievements(
     ).fetchone()["c"]
     total_fala = conn.execute("SELECT COUNT(*) AS c FROM cards WHERE subject = 'fala_ia'").fetchone()["c"]
 
+    unseen_lic = conn.execute(
+        """
+        SELECT COUNT(*) AS c FROM cards c
+        JOIN card_progress p ON p.card_id = c.id
+        WHERE c.subject = 'licitacoes' AND p.total_reviews = 0
+        """
+    ).fetchone()["c"]
+    total_lic = conn.execute("SELECT COUNT(*) AS c FROM cards WHERE subject = 'licitacoes'").fetchone()["c"]
+
     conditions = {
         "first_shot": total_revs >= 1,
         "combo_10": best_combo >= 10,
@@ -1433,6 +1444,7 @@ def _check_and_unlock_achievements(
         "streak_14": streak >= 14,
         "cover_ricd_100": total_ricd > 0 and unseen_ricd == 0,
         "cover_fala_100": total_fala > 0 and unseen_fala == 0,
+        "cover_licitacoes_100": total_lic > 0 and unseen_lic == 0,
     }
 
     now_iso = now_brt().isoformat(timespec="seconds")
@@ -1463,6 +1475,7 @@ def get_dashboard_stats() -> Dict[str, Any]:
         for subj, label, short_label in [
             ("ricd", "Regimento Interno da Câmara dos Deputados", "Regimento Interno"),
             ("fala_ia", "Reconhecimento de Fala, Transcrição e IA", "Fala, Transcrição & IA"),
+            ("licitacoes", "Licitação e Contratos (Lei nº 14.133/2021)", "Licitação e Contratos"),
         ]:
             agg = conn.execute(
                 """

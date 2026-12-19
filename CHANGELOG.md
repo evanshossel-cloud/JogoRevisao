@@ -4,6 +4,14 @@ Todas as mudanças relevantes deste projeto são documentadas neste arquivo.
 
 ---
 
+## [1.4.0] — 2026-12-19 — Nova Matéria: Licitação e Contratos (Lei nº 14.133/2021)
+### Adicionado
+- Inclusão da 3ª matéria independente **`Licitação e Contratos`** (`subject: "licitacoes"`) a partir de `Materiais/LEI 14133_21 LICITAÇÃO E CONTRATOS - Google Docs.pdf` (99 páginas, zero extrapolação).
+- **158 novas questões** em `data/cards_licitacoes.json` organizadas em 9 módulos completos (Arts. 1º a 194, crimes dos arts. 337-E a 337-P do CP, partes vetadas promulgadas e atualizações das Leis nº 14.628/2023 e nº 14.770/2023), todas com coordenadas exatas `[x0, y0, x1, y1]` para abertura e grifo automático no **PDF.js** (cobrindo 86 páginas distintas do PDF e sinalizando automaticamente os trechos destacados em cores no documento original).
+- Seletor da 3ª matéria no cabeçalho desktop e no menu mobile com responsividade ajustada sem quebrar linha nem alterar nada do esquema SQLite ou dos progressos salvos de **Evans** e **Carla**.
+
+---
+
 ## [1.3.0] — 2026-12-13 — Visualizador PDF.js com Rolagem e Grifo no Local Exato
 ### Adicionado
 - Mapeamento com `PyMuPDF` da **página exata da teoria didática** e das **coordenadas exatas das linhas (`source_rect = [x0, y0, x1, y1]`) + trecho literal (`source_snippet`)** para todas as **335 questões** (`154` páginas únicas em RICD e `94` páginas únicas em Fala & IA).

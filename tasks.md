@@ -1,8 +1,17 @@
 # Tasks — Sniper de Lacunas (Jogo Revisão · Câmara dos Deputados)
 
-Última atualização: `2026-12-13`
+Última atualização: `2026-12-19`
 
 Este arquivo acompanha o estado objetivo das entregas, correções e homologações do projeto. Os detalhes arquiteturais e operacionais estão em `HANDOFF.md` e o histórico de versões em `CHANGELOG.md`.
+
+---
+
+## Nova Matéria: Licitação e Contratos (Lei nº 14.133/2021) — 2026-12-19
+
+- [x] Ler integralmente as 99 páginas de `Materiais/LEI 14133_21 LICITAÇÃO E CONTRATOS - Google Docs.pdf` (zero extrapolação externa).
+- [x] Curar e validar **158 questões** em `data/cards_licitacoes.json` distribuídas em 9 módulos (Arts. 1º a 194 + partes vetadas promulgadas + Leis nº 14.628/2023 e nº 14.770/2023), com mapeamento `PyMuPDF` exato de página (`source_page`), retângulo das linhas (`source_rect`) e trecho literal (`source_snippet`).
+- [x] Integrar a 3ª matéria **`Licitação e Contratos`** em `engine.py`, `static/index.html`, `static/app.js`, `static/styles.css`, `alertas_windows.py`, `server.py` e `sync_materiais.py` **sem nenhuma alteração de estrutura no banco de dados** e **preservando 100% dos progressos de `Evans` e `Carla`**.
+- [x] Commitar e publicar em produção na Vercel (`https://jogo-revisao.vercel.app`) validando entrega `200 OK` do novo PDF e integridade intacta dos perfis na nuvem.
 
 ---
 

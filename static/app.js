@@ -236,6 +236,10 @@ function renderTopNav(d) {
   const fPlan = d.subjects.fala_ia.daily_plan?.total ?? d.subjects.fala_ia.due_today;
   $("#pill-count-ricd").textContent = rPlan;
   $("#pill-count-fala").textContent = fPlan;
+  if (d.subjects.licitacoes && $("#pill-count-licitacoes")) {
+    const lPlan = d.subjects.licitacoes.daily_plan?.total ?? d.subjects.licitacoes.due_today;
+    $("#pill-count-licitacoes").textContent = lPlan;
+  }
 
   const uName = d.active_user?.name || "Evans";
   const uId = d.active_user?.id || "evans";
@@ -1411,8 +1415,9 @@ document.addEventListener("DOMContentLoaded", async () => {
       lastFiredAlertMinute = key;
       const rTot = d.subjects?.ricd?.daily_plan?.total || 0;
       const fTot = d.subjects?.fala_ia?.daily_plan?.total || 0;
+      const lTot = d.subjects?.licitacoes?.daily_plan?.total || 0;
       const title = `🎯 Hora da Revisão (${d.active_user?.name || "Sniper"})`;
-      const body = `Treino pronto: ${rTot} de Regimento Interno e ${fTot} de Fala & IA!`;
+      const body = `Treino pronto: ${rTot} de Regimento Interno, ${fTot} de Fala & IA e ${lTot} de Licitação e Contratos!`;
       fireBrowserAlert(title, body);
       showToast(`${title} — ${body}`, 6500);
     }

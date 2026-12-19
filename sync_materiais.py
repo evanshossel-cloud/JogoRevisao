@@ -67,7 +67,7 @@ TARGET_PATTERNS = [
 
 def get_covered_pdfs() -> Set[str]:
     covered: Set[str] = set()
-    for fname in ["cards_ricd.json", "cards_fala_ia.json"]:
+    for fname in ["cards_ricd.json", "cards_fala_ia.json", "cards_licitacoes.json"]:
         p = DATA_DIR / fname
         if p.exists():
             try:
@@ -118,7 +118,8 @@ def sync_new_pdfs() -> Dict[str, Any]:
         doc = pymupdf.open(str(pdf_path))
         lower_name = pdf_path.name.lower()
         is_fala = any(k in lower_name for k in ["fala", "transcri", "whisper", "ia", "audio", "áudio"])
-        subject = "fala_ia" if is_fala else "ricd"
+        is_lic = any(k in lower_name for k in ["licita", "14133", "14.133", "contrato"])
+        subject = "licitacoes" if is_lic else ("fala_ia" if is_fala else "ricd")
         module_title = pdf_path.stem[:65]
 
         # Prioriza páginas de Resumo Mestre se existirem
@@ -189,7 +190,7 @@ def sync_new_pdfs() -> Dict[str, Any]:
         "message": (
             f"{added} novas cartas extraídas de {len(new_pdfs)} novo(s) PDF(s)."
             if new_pdfs
-            else "Todos os 14 PDFs atuais em Materiais/ já estão 100% mapeados no banco principal!"
+            else "Todos os 15 PDFs atuais em Materiais/ já estão 100% mapeados no banco principal!"
         ),
     }
 
