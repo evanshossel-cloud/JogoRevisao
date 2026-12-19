@@ -3,7 +3,7 @@
 > **Estado atualizado em 2026-12-19:** Nova matéria **Licitação e Contratos (Lei nº 14.133/2021)** adicionada com **158 questões** (`data/cards_licitacoes.json`, totalizando **493 questões** nos **15 PDFs** de `Materiais/`), todas com página exata e coordenadas `[x0, y0, x1, y1]` no visualizador **PDF.js**, **zero alteração de esquema no banco de dados** e **100% de preservação dos progressos** de **Evans** e **Carla** (local e nuvem). Deploy de Produção na Vercel ativo em `https://jogo-revisao.vercel.app` com persistência em **Vercel Blob Privado** (`sniper-lacunas-usuarios`, região `gru1`).
 
 > **Documento de passagem de contexto completo para IAs e desenvolvedores.**
-> - Última atualização: `2026-12-12`
+> - Última atualização: `2026-12-19`
 > - Contexto rápido e regras para agentes: `AGENT_CONTEXT.md`
 > - Tarefas concluídas, homologações e backlog: `tasks.md`
 > - Histórico de versões: `CHANGELOG.md`
@@ -35,12 +35,13 @@
 - **4 Abas:**
   - `01 Hoje`: revisão diária já montada automaticamente em 3 etapas + atalhos para **Desafio 60s** e **O Que Já Errei**.
   - `02 Trilha`: filtro rápido por categoria (Quóruns, Prazos, Órgãos, Fórmulas/WER, Arquiteturas, etc.) e treino individual por Aula/Capítulo.
-  - `03 Desempenho`: patente atual, barra de XP, ofensiva diária, escudos de recesso, previsão de 7 dias e mural de 11 conquistas.
+  - `03 Desempenho`: patente atual, barra de XP, ofensiva diária, escudos de recesso, previsão de 7 dias e mural de 12 conquistas.
   - `04 Revisão & Alertas`: escolha de perfil de repetição espaçada (ou personalização livre dos dias), horários de alerta, aparência visual e sincronização da pasta `Materiais/`.
+- **Contador das Pílulas de Matéria no Topo (`#pill-count-ricd`, `#pill-count-fala`, `#pill-count-licitacoes`):** exibe exclusivamente a **dose diária programada para HOJE** (`daily_plan.total`), calculada a partir das revisões vencendo hoje somadas à cota diária de inéditas (`new_cards_per_day`, padrão `15`), respeitando o teto diário por matéria (`daily_goal_per_subject`, padrão `25`). O total integral do banco (`182` em RICD, `153` em Fala & IA e `158` em Licitação e Contratos = **493 questões**) é exibido por módulo e no acumulado das abas `02 Trilha` e `03 Desempenho`.
 
 ### ✅ Motor de Repetição Espaçada & Lógica Reforçada de Erros (`engine.py`)
 - **Fuso Horário Travado em Brasília (`UTC-3`):** `today_brt()` e `now_brt()` garantem virada de dia à meia-noite de Brasília mesmo rodando em containers Linux UTC na Vercel.
-- **Cota Diária Garantida de Inéditas:** `build_daily_neuro_plan()` reserva cota mínima diária de inéditas (`intro_window = max(1, days_remaining - 14)`) para que 100% das 335 questões entrem a tempo e se repitam em média **5 a 6 vezes** até `17/01/2027` mesmo acertando tudo.
+- **Cota Diária Garantida de Inéditas:** `build_daily_neuro_plan()` reserva cota mínima diária de inéditas (`intro_window = max(1, days_remaining - 14)`) para que 100% das **493 questões** das 3 matérias entrem gradualmente a tempo e se repitam múltiplas vezes até `17/01/2027` sem despejar todo o banco num único dia.
 - **Diferenciação Real entre Acertos, Chutes e Erros:**
   - **Acerto confiante (sem histórico de erro):** segue os degraus configurados (`1 → 3 → 7 → 14 → 21 dias`, com aceleração automática na reta final para `17/01/2027`).
   - **Botão `🤔 Chutei / Fiquei na dúvida` (atalho `D`):** endpoint dedicado `POST /api/hesitate` reclassifica a resposta sem duplicar XP nem inflar revisões, muda o banner para laranja, acende o selo `🛡️ Vai Repetir Mais`, recoloca a questão +4 posições à frente na sessão atual, zera `reps=0`, agenda retorno obrigatório em `+1 dia` e reduz os intervalos futuros para **65%** do normal.
@@ -55,7 +56,7 @@
   - **No Windows Local (`IS_VERCEL=False`):** arquivos isolados `usuarios/evans.db` e `usuarios/carla.db` (protegidos no `.gitignore` para nunca serem sobrescritos por `git pull` ou `Atualizar_Sistema.bat`).
 
 ### ✅ Entrega de PDFs e Alertas
-- **PDFs na Vercel:** `build_vercel.py` copia `static/*` para `public/` e `Materiais/*.pdf` para `public/materiais/` durante o build, servindo todos os 14 PDFs (incluindo a apostila de 25,1 MB) direto pela CDN estática da Vercel (sem esbarrar no limite de 4,5 MB de payload de Serverless Functions) e mantendo a pasta `Materiais/` única no repositório Git.
+- **PDFs na Vercel:** `build_vercel.py` copia `static/*` para `public/` e `Materiais/*.pdf` para `public/materiais/` durante o build, servindo todos os **15 PDFs** (incluindo a apostila de 25,1 MB e a Lei nº 14.133/2021 de 99 páginas) direto pela CDN estática da Vercel (sem esbarrar no limite de 4,5 MB de payload de Serverless Functions) e mantendo a pasta `Materiais/` única no repositório Git.
 - **Alertas:** no Windows local usa Agendador de Tarefas (`schtasks.exe`) + Toast WinRT (`alertas_windows.py`); na versão online dispara Web Notifications nativas do navegador + sinal sonoro nos horários configurados.
 
 ---

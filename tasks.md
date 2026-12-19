@@ -11,7 +11,9 @@ Este arquivo acompanha o estado objetivo das entregas, correções e homologaç�
 - [x] Ler integralmente as 99 páginas de `Materiais/LEI 14133_21 LICITAÇÃO E CONTRATOS - Google Docs.pdf` (zero extrapolação externa).
 - [x] Curar e validar **158 questões** em `data/cards_licitacoes.json` distribuídas em 9 módulos (Arts. 1º a 194 + partes vetadas promulgadas + Leis nº 14.628/2023 e nº 14.770/2023), com mapeamento `PyMuPDF` exato de página (`source_page`), retângulo das linhas (`source_rect`) e trecho literal (`source_snippet`).
 - [x] Integrar a 3ª matéria **`Licitação e Contratos`** em `engine.py`, `static/index.html`, `static/app.js`, `static/styles.css`, `alertas_windows.py`, `server.py` e `sync_materiais.py` **sem nenhuma alteração de estrutura no banco de dados** e **preservando 100% dos progressos de `Evans` e `Carla`**.
-- [x] Commitar e publicar em produção na Vercel (`https://jogo-revisao.vercel.app`) validando entrega `200 OK` do novo PDF e integridade intacta dos perfis na nuvem.
+- [x] Commitar e publicar em produção na Vercel (`https://jogo-revisao.vercel.app`, deploy `dpl_3XgshSYW1HdYc2QaugC5ZPzTzvgb`, commit `6769c41`) validando entrega `200 OK` do novo PDF e integridade intacta dos perfis na nuvem (`Evans`: `387 XP`, `13/182` RICD; `Carla`: `1.426 XP`, `26/182` RICD e `17/153` Fala & IA).
+- [x] Documentar em `HANDOFF.md` e `AGENT_CONTEXT.md` a regra de exibição dos contadores diários do topo (`daily_plan.total`: dose diária de até `15` novas / `25` totais por matéria) vs banco integral (**493 questões**: `182` RICD + `153` Fala & IA + `158` Licitação e Contratos).
+- [x] **Entrega conferida e aprovada pelo proprietário (Evans) em 2026-12-19.**
 
 ---
 

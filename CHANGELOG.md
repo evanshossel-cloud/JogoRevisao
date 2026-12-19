@@ -9,6 +9,10 @@ Todas as mudanças relevantes deste projeto são documentadas neste arquivo.
 - Inclusão da 3ª matéria independente **`Licitação e Contratos`** (`subject: "licitacoes"`) a partir de `Materiais/LEI 14133_21 LICITAÇÃO E CONTRATOS - Google Docs.pdf` (99 páginas, zero extrapolação).
 - **158 novas questões** em `data/cards_licitacoes.json` organizadas em 9 módulos completos (Arts. 1º a 194, crimes dos arts. 337-E a 337-P do CP, partes vetadas promulgadas e atualizações das Leis nº 14.628/2023 e nº 14.770/2023), todas com coordenadas exatas `[x0, y0, x1, y1]` para abertura e grifo automático no **PDF.js** (cobrindo 86 páginas distintas do PDF e sinalizando automaticamente os trechos destacados em cores no documento original).
 - Seletor da 3ª matéria no cabeçalho desktop e no menu mobile com responsividade ajustada sem quebrar linha nem alterar nada do esquema SQLite ou dos progressos salvos de **Evans** e **Carla**.
+- Documentação explícita nos arquivos de governança (`HANDOFF.md`, `AGENT_CONTEXT.md` e `tasks.md`) sobre o total de **493 questões / 15 PDFs** e a distinção entre o contador diário das pílulas do topo (`daily_plan.total`: cota do dia, padrão `15` inéditas / teto `25` por matéria) e o acervo integral disponível nas abas `02 Trilha` e `03 Desempenho`.
+
+### Homologado
+- **Deploy `dpl_3XgshSYW1HdYc2QaugC5ZPzTzvgb` (commit `6769c41`) validado em produção e confirmado pelo proprietário (Evans) em 2026-12-19**, com 0 erros de runtime e preservação integral dos perfis `Evans` (`387 XP`) e `Carla` (`1.426 XP`).
 
 ---
 
