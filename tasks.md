@@ -1,8 +1,18 @@
 # Tasks — Sniper de Lacunas (Jogo Revisão · Câmara dos Deputados)
 
-Última atualização: `2026-12-19`
+Última atualização: `2026-12-20`
 
 Este arquivo acompanha o estado objetivo das entregas, correções e homologações do projeto. Os detalhes arquiteturais e operacionais estão em `HANDOFF.md` e o histórico de versões em `CHANGELOG.md`.
+
+---
+
+## Auditoria Comercial 100% Determinística de Fontes PDF (493/493 Questões) — 2026-12-20
+
+- [x] Auditar linha a linha todas as **493 questões** nos **15 PDFs** (`182` RICD, `153` Fala & IA e `158` Licitação e Contratos), eliminando 100% dos apontamentos por aproximação heurística.
+- [x] Gravar **dupla âncora literal verificável** (`source_anchor` no início da regra/artigo e `source_evidence` na linha/trecho exato que comprova a resposta) em todas as 493 questões, corrigindo **75 páginas em RICD**, **77 páginas em Fala & IA** e **5 páginas + expansão completa de incisos em Licitação e Contratos**.
+- [x] Construir o validador e compilador geométrico **`auditar_fontes_pdf.py`** (bloqueia Capa, Sumário, Lista de Questões, Questões Comentadas, Simulado, Gabarito, blocos `(CESPE`/`(INÉDITA`/`QUESTÃO autoral`, desvios de capítulo e caixas que cortam a resposta; aprovado em **493/493 com 0 erros**).
+- [x] Refinar centralização instantânea + reposicionamento inteligente do selo `🎯 Trecho desta questão` no topo da página no visualizador **PDF.js** (`static/app.js` e `static/styles.css`).
+- [x] Publicar em produção na Vercel (`https://jogo-revisao.vercel.app`) sem tocar no banco de dados e preservando 100% do progresso de `Evans` e `Carla`.
 
 ---
 

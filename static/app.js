@@ -977,7 +977,7 @@ async function getCachedPdfDoc(pdfName) {
   }
 }
 
-function scrollToHighlightedSpot(animatePulse = true) {
+function scrollToHighlightedSpot({ animatePulse = true, smooth = false } = {}) {
   const scrollEl = $("#pdf-scroll-viewport");
   const hl = $("#pdf-highlight-box");
   const stage = $("#pdf-page-stage");
@@ -986,7 +986,11 @@ function scrollToHighlightedSpot(animatePulse = true) {
   const boxTop = stage.offsetTop + hl.offsetTop;
   const boxCenter = boxTop + hl.offsetHeight / 2;
   const targetScroll = Math.max(0, boxCenter - scrollEl.clientHeight * 0.42);
-  scrollEl.scrollTo({ top: targetScroll, behavior: "smooth" });
+  if (smooth) {
+    scrollEl.scrollTo({ top: targetScroll, behavior: "smooth" });
+  } else {
+    scrollEl.scrollTop = targetScroll;
+  }
 
   if (animatePulse) {
     hl.classList.remove("pulse-spot");
@@ -1059,10 +1063,18 @@ async function renderPdfViewerPage({ autoCenterSpot = false } = {}) {
     hl.style.left = `${(x0 * 100).toFixed(2)}%`;
     hl.style.top = `${(y0 * 100).toFixed(2)}%`;
     hl.style.width = `${(Math.max(0.08, x1 - x0) * 100).toFixed(2)}%`;
-    hl.style.height = `${(Math.max(0.025, y1 - y0) * 100).toFixed(2)}%`;
+    hl.style.height = `${(Math.max(0.022, y1 - y0) * 100).toFixed(2)}%`;
+    hl.classList.toggle("badge-bottom", y0 < 0.048);
     hl.hidden = false;
     if (autoCenterSpot) {
-      requestAnimationFrame(() => scrollToHighlightedSpot(true));
+      requestAnimationFrame(() => {
+        scrollToHighlightedSpot({ animatePulse: true, smooth: false });
+        setTimeout(() => {
+          if (myToken === pdfState.requestToken) {
+            scrollToHighlightedSpot({ animatePulse: false, smooth: false });
+          }
+        }, 70);
+      });
     }
   } else {
     hl.hidden = true;
@@ -1096,6 +1108,8 @@ async function openCurrentCardPdf() {
   $("#pdf-page-stage").hidden = true;
   $("#pdf-highlight-box").hidden = true;
   $("#pdf-loading-state").hidden = false;
+  const scrollEl = $("#pdf-scroll-viewport");
+  if (scrollEl) scrollEl.scrollTop = 0;
 
   const dlg = $("#pdf-dialog");
   if (!dlg.open) dlg.showModal();
@@ -1355,7 +1369,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       pdfState.currentPage = pdfState.targetPage;
       await renderPdfViewerPage({ autoCenterSpot: true });
     } else {
-      scrollToHighlightedSpot(true);
+      scrollToHighlightedSpot({ animatePulse: true, smooth: true });
     }
   });
   $("#btn-pdf-zoom-in")?.addEventListener("click", () => {

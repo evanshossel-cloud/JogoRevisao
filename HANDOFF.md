@@ -1,9 +1,9 @@
 # HANDOFF — Sniper de Lacunas (Jogo Revisão · Câmara dos Deputados)
 
-> **Estado atualizado em 2026-12-19:** Nova matéria **Licitação e Contratos (Lei nº 14.133/2021)** adicionada com **158 questões** (`data/cards_licitacoes.json`, totalizando **493 questões** nos **15 PDFs** de `Materiais/`), todas com página exata e coordenadas `[x0, y0, x1, y1]` no visualizador **PDF.js**, **zero alteração de esquema no banco de dados** e **100% de preservação dos progressos** de **Evans** e **Carla** (local e nuvem). Deploy de Produção na Vercel ativo em `https://jogo-revisao.vercel.app` com persistência em **Vercel Blob Privado** (`sniper-lacunas-usuarios`, região `gru1`).
+> **Estado atualizado em 2026-12-20:** Auditoria determinística de nível comercial (**`auditar_fontes_pdf.py`**) implantada com **dupla âncora literal verificável** (`source_anchor` + `source_evidence`) em **100% das 493 questões** nos **15 PDFs** (`182` RICD + `153` Fala & IA + `158` Licitações), corrigindo `157` páginas e recalculando geometricamente todas as caixas `[x0, y0, x1, y1]` no **PDF.js** para eliminar qualquer queda em listas de exercícios, gabaritos, capítulos vizinhos ou corte do inciso da resposta, mantendo **zero alteração de esquema no banco** e **100% dos progressos de Evans e Carla intactos**.
 
 > **Documento de passagem de contexto completo para IAs e desenvolvedores.**
-> - Última atualização: `2026-12-19`
+> - Última atualização: `2026-12-20`
 > - Contexto rápido e regras para agentes: `AGENT_CONTEXT.md`
 > - Tarefas concluídas, homologações e backlog: `tasks.md`
 > - Histórico de versões: `CHANGELOG.md`
@@ -82,6 +82,7 @@ Jogo Revisão/
 ├── usuarios/                  # [Ignorado no Git] Bancos locais evans.db e carla.db
 ├── alertas_windows.py         # Notificações Toast WinRT e tarefas diárias no Windows (schtasks)
 ├── Atualizar_Sistema.bat      # Atualizador local seguro via git pull (preserva usuarios/)
+├── auditar_fontes_pdf.py      # Validador e compilador determinístico comercial de páginas/âncoras PDF (493/493)
 ├── build_vercel.py            # Empacotador de build da Vercel (monta public/ e public/materiais/)
 ├── engine.py                  # Motor SRS, gamificação, perfis isolados e sync Vercel Blob
 ├── Iniciar_Jogo_Revisao.bat   # Inicializador local portátil 1-clique (http://127.0.0.1:8765)

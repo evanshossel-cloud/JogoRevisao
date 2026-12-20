@@ -1997,6 +1997,11 @@ dialog::backdrop {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
 }
 
+.pdf-highlight-box.badge-bottom .pdf-highlight-badge {
+  top: auto;
+  bottom: -25px;
+}
+
 .pdf-fallback-wrap,
 .pdf-frame {
   flex: 1;

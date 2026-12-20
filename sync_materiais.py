@@ -122,14 +122,17 @@ def sync_new_pdfs() -> Dict[str, Any]:
         subject = "licitacoes" if is_lic else ("fala_ia" if is_fala else "ricd")
         module_title = pdf_path.stem[:65]
 
-        # Prioriza páginas de Resumo Mestre se existirem
-        candidate_pages = list(range(len(doc)))
-        resumo_pages = [
-            i for i in range(len(doc)) if "resumo mestre" in doc[i].get_text("text").lower()
-        ]
-        if resumo_pages and resumo_pages[-1] > 10:
-            start = resumo_pages[-1]
-            candidate_pages = list(range(start, min(len(doc), start + 18)))
+        # Filtra apenas páginas de teoria (exclui Sumário inicial e blocos finais de Questões/Gabarito/Resumo)
+        candidate_pages = []
+        for i in range(len(doc)):
+            head = " ".join(doc[i].get_text("text").split())[:220]
+            if i < 2 and re.search(r"SUM[ÁA]RIO", head, re.I):
+                continue
+            if re.search(r"^(?:\d+\s+)?(?:QUEST[ÕO]ES COMENTADAS|LISTA DE QUEST[ÕO]ES|GABARITO|RESUMO MESTRE)", head, re.I):
+                break
+            candidate_pages.append(i)
+        if not candidate_pages:
+            candidate_pages = list(range(len(doc)))
 
         per_pdf_count = 0
         for p_idx in candidate_pages:
@@ -158,6 +161,21 @@ def sync_new_pdfs() -> Dict[str, Any]:
                     if len(distractors) < 3:
                         continue
                     opts = [ans] + distractors[:3]
+                    # Localiza caixa exata (source_rect) na página via busca geométrica
+                    hits = doc[p_idx].search_for(sent[:60]) or doc[p_idx].search_for(ans)
+                    s_rect = []
+                    if hits:
+                        pw, ph = float(doc[p_idx].rect.width), float(doc[p_idx].rect.height)
+                        x0 = min(r.x0 for r in hits) / pw
+                        y0 = min(r.y0 for r in hits) / ph
+                        x1 = max(r.x1 for r in hits) / pw
+                        y1 = max(r.y1 for r in hits) / ph
+                        s_rect = [
+                            round(max(0.0, x0 - 0.01), 4),
+                            round(max(0.0, y0 - 0.006), 4),
+                            round(min(1.0, x1 + 0.01), 4),
+                            round(min(1.0, y1 + 0.02), 4),
+                        ]
                     existing_extra.append(
                         {
                             "id": cid,
@@ -170,7 +188,11 @@ def sync_new_pdfs() -> Dict[str, Any]:
                             "explanation": f"Trecho literal extraído diretamente de {pdf_path.name} (pág. {p_idx + 1}): \"{sent}\"",
                             "source_pdf": pdf_path.name,
                             "source_page": p_idx + 1,
-                            "source_ref": f"{pdf_path.stem} (p. {p_idx + 1})",
+                            "source_ref": f"{pdf_path.stem[:40]}",
+                            "source_anchor": sent[:36],
+                            "source_evidence": ans,
+                            "source_rect": s_rect,
+                            "source_snippet": sent[:220],
                             "is_hot_update": False,
                         }
                     )

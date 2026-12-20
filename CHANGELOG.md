@@ -4,6 +4,20 @@ Todas as mudanças relevantes deste projeto são documentadas neste arquivo.
 
 ---
 
+## [1.5.0] — 2026-12-20 — Precisão Comercial 100% Determinística nos Apontamentos de PDF (493/493)
+### Adicionado
+- **Dupla âncora literal verificável (`source_anchor` + `source_evidence`)** em todas as **493 questões** (`data/cards_ricd.json`, `data/cards_fala_ia.json` e `data/cards_licitacoes.json`), garantindo que a caixa amarela do **PDF.js** enquadre do início da regra/artigo até a linha exata que comprova a resposta.
+- Compilador e validador comercial **`auditar_fontes_pdf.py`** na raiz do projeto, impondo limites estritos de seção teórica/legal por PDF, isolamento por capítulo na Apostila de Fala & IA, bloqueio automático de blocos de exercícios/gabaritos e verificação física via `PyMuPDF` (`clip_box`) em 100% do acervo (`493/493` aprovados com `0` erros).
+- Extração geométrica de `source_rect` e filtro de páginas teóricas incorporados também ao sincronizador local `sync_materiais.py`.
+
+### Corrigido
+- **Regimento Interno (`182` questões):** `75` questões reposicionadas para o artigo/quadro didático exato (incluindo atualizações `2.2` e eliminação de quedas em questões CESPE/CEBRASPE ou Resumo Mestre) e `107` caixas ajustadas com citações `source_ref` padronizadas.
+- **Fala, Transcrição & IA (`153` questões):** `77` questões reposicionadas (eliminando quedas no Glossário pág. 174, exercícios `(INÉDITA/2026)` págs. 48–69 do material complementar, caixas `QUESTÃO autoral C/E`, checklists `[ ]` e desvios entre capítulos; experimentos do Cap. 12 apontados diretamente para suas linhas na `Tabela 12 — Soluções dos experimentos` da pág. 162) e `153` citações `source_ref` padronizadas.
+- **Licitação e Contratos (`158` questões):** `5` remissões movidas para o artigo principal da resposta (ex.: `Art. 113` pág. 69 e `Art. 18, § 3º` pág. 18), vetos promulgados ancorados no corpo principal da Lei e todas as caixas multi-incisos expandidas até a linha final da resposta.
+- **Visualizador PDF.js (`static/app.js` / `static/styles.css`):** reset imediato de rolagem entre perguntas consecutivas, centralização instantânea confirmada pós-layout e ajuste automático `.badge-bottom` quando o trecho destacado está no topo da página.
+
+---
+
 ## [1.4.0] — 2026-12-19 — Nova Matéria: Licitação e Contratos (Lei nº 14.133/2021)
 ### Adicionado
 - Inclusão da 3ª matéria independente **`Licitação e Contratos`** (`subject: "licitacoes"`) a partir de `Materiais/LEI 14133_21 LICITAÇÃO E CONTRATOS - Google Docs.pdf` (99 páginas, zero extrapolação).

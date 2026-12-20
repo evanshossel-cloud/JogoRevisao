@@ -16,7 +16,7 @@ Leia antes de alterar qualquer coisa:
 4. `README.md`
 
 Regras obrigatórias para futuros agentes:
-- **Zero Extrapolação de Conteúdo + Coordenadas PDF.js:** Nunca adicionar perguntas, conceitos, prazos ou fórmulas de fontes externas. Todo cartão em `data/cards_*.json` deve existir literalmente nos PDFs de `Materiais/` com `source_pdf`, `source_page`, `source_rect` (`[x0, y0, x1, y1]` normalizado `0..1`) e `source_snippet` exatos para rolagem e grifo amarelo no visualizador **PDF.js**.
+- **Zero Extrapolação de Conteúdo + Coordenadas PDF.js Auditáveis (`auditar_fontes_pdf.py`):** Nunca adicionar perguntas, conceitos, prazos ou fórmulas de fontes externas. Todo cartão em `data/cards_*.json` deve existir literalmente nos PDFs de `Materiais/` com `source_pdf`, `source_page` (estritamente dentro da seção teórica/legal), dupla âncora literal (`source_anchor` no início da regra e `source_evidence` na linha da resposta), `source_rect` (`[x0, y0, x1, y1]` normalizado `0..1` cobrindo de `source_anchor` até `source_evidence`) e `source_snippet` exatos. **Sempre executar `.\.venv\Scripts\python.exe auditar_fontes_pdf.py` antes de qualquer commit/deploy (exigido `493/493` aprovados com `0` erros).**
 - **Proteção Absoluta do Banco e do Progresso (`Evans` e `Carla`):** Nunca alterar o esquema das tabelas SQLite de forma destrutiva nem misturar, resetar ou sobrescrever o progresso de `evans` ou `carla` (nem em `usuarios/*.db` localmente, nem nos snapshots `sniper-state/{uid}/` do Vercel Blob). Novas matérias usam a coluna genérica `cards.subject` já existente.
 - **Linguagem Simples na Interface:** Manter todos os textos de interface claros, objetivos e autoexplicativos para qualquer pessoa leiga (sem jargões acadêmicos).
 - **Paridade Híbrida (Local + Vercel):** Qualquer mudança em `engine.py`, `server.py` ou `static/*` deve continuar funcionando tanto localmente via `Iniciar_Jogo_Revisao.bat` (`127.0.0.1:8765`) quanto na Vercel (`api/index.py` + `build_vercel.py` -> `public/`).
@@ -25,6 +25,7 @@ Regras obrigatórias para futuros agentes:
 
 Comandos úteis:
 - Rodar local: `Iniciar_Jogo_Revisao.bat` ou `.\.venv\Scripts\python.exe server.py`
+- Auditar 100% das fontes e coordenadas PDF (padrão comercial): `.\.venv\Scripts\python.exe auditar_fontes_pdf.py` (ou `--recompute` após editar âncoras)
 - Validar sintaxe JS: `node --check static/app.js` e `node --check static/efeitos.js`
 - Testar empacotamento Vercel localmente: `.\.venv\Scripts\python.exe build_vercel.py` (remover `public/` depois do teste)
 - Publicar atualização online: `git push origin main` (deploy automático na Vercel)
